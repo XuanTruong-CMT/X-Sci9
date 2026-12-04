@@ -81,25 +81,19 @@
 
       const cx = 240, cy = 120, sc = 4.2, objH = 38;
       const ox = Math.max(18, cx - d * sc);
-      const ix = atFocus ? 468 : Math.min(468, Math.max(18, cx + dPrime * sc));
-      const imgH = atFocus ? 0 : Math.min(96, Math.max(8, objH * kMag));
-      const iy = isReal ? cy + imgH : cy - imgH;
+      const ixRaw = atFocus ? Infinity : cx + dPrime * sc;
+      const imgHRaw = atFocus ? 0 : objH * kMag;
+      const iyRaw = isReal ? cy + imgHRaw : cy - imgHRaw;
+      const inView = !atFocus && ixRaw >= 14 && ixRaw <= 466 && iyRaw >= 12 && iyRaw <= 228;
       const fxL = cx - f * sc, fxR = cx + f * sc;
-      const rightX = 468;
+      const leftX = 12, rightX = 468;
 
-      // Tính tia ló thực tế sang nửa phải của thấu kính (x = cx → rightX)
-      const slopeCenter = objH / (cx - ox); // tia qua quang tâm O đi xuống về bên phải
+      const slopeCenter = objH / (cx - ox);
       const ray2EndY = cy + slopeCenter * (rightX - cx);
-      let ray1EndY;
-      if (kind === 'conv') {
-        // Qua F' (fxR, cy): từ (cx, cy - objH) qua (fxR, cy)
-        const slope1 = objH / (fxR - cx);
-        ray1EndY = (cy - objH) + slope1 * (rightX - cx);
-      } else {
-        // Phân kì: đường kéo dài đi qua F (fxL, cy), tia ló đi chếch lên sang phải
-        const slope1 = -objH / (cx - fxL);
-        ray1EndY = (cy - objH) + slope1 * (rightX - cx);
-      }
+      const slope1 = kind === 'conv'
+        ? (objH / (fxR - cx))
+        : (-objH / (cx - fxL));
+      const ray1EndY = (cy - objH) + slope1 * (rightX - cx);
 
       const lensArrows = kind === 'conv'
         ? `<polyline points="${cx-9},30 ${cx},18 ${cx+9},30" fill="none" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -108,26 +102,34 @@
            <polyline points="${cx-9},224 ${cx},212 ${cx+9},224" fill="none" stroke="#7c3aed" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`;
 
       let raysHtml = '';
-      // Tia 1 tới song song trục chính + tia ló thực
       raysHtml += `<line x1="${ox.toFixed(1)}" y1="${cy-objH}" x2="${cx}" y2="${cy-objH}" stroke="#ef4444" stroke-width="2"/>`;
       raysHtml += `<line x1="${cx}" y1="${cy-objH}" x2="${rightX}" y2="${ray1EndY.toFixed(1)}" stroke="#ef4444" stroke-width="2"/>`;
-      // Tia 2 đi thẳng qua quang tâm O từ vật sang hết nửa phải
       raysHtml += `<line x1="${ox.toFixed(1)}" y1="${cy-objH}" x2="${rightX}" y2="${ray2EndY.toFixed(1)}" stroke="#f59e0b" stroke-width="2"/>`;
 
       if (!atFocus && !isReal) {
-        // Đường kéo dài nét đứt cho ảnh ảo
         if (kind === 'conv') {
-          raysHtml += `<line x1="${cx}" y1="${cy-objH}" x2="${ix.toFixed(1)}" y2="${iy.toFixed(1)}" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="4,3"/>`;
-          raysHtml += `<line x1="${ox.toFixed(1)}" y1="${cy-objH}" x2="${ix.toFixed(1)}" y2="${iy.toFixed(1)}" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="4,3"/>`;
+          const tx = inView ? ixRaw : leftX;
+          const r1BackY = (cy - objH) + slope1 * (tx - cx);
+          const r2BackY = cy + slopeCenter * (tx - cx);
+          raysHtml += `<line x1="${cx}" y1="${cy-objH}" x2="${tx.toFixed(1)}" y2="${r1BackY.toFixed(1)}" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="4,3"/>`;
+          raysHtml += `<line x1="${ox.toFixed(1)}" y1="${cy-objH}" x2="${tx.toFixed(1)}" y2="${r2BackY.toFixed(1)}" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="4,3"/>`;
         } else {
           raysHtml += `<line x1="${cx}" y1="${cy-objH}" x2="${fxL.toFixed(1)}" y2="${cy}" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="4,3"/>`;
         }
       }
 
-      const imgHtml = !atFocus ? `
-        <line x1="${ix.toFixed(1)}" y1="${cy}" x2="${ix.toFixed(1)}" y2="${iy.toFixed(1)}" stroke="#dc2626" stroke-width="4" stroke-dasharray="${isReal?'':'5,3'}"/>
-        <text x="${ix.toFixed(1)}" y="${isReal?cy-6:cy+15}" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="800">A'</text>
-        <text x="${ix.toFixed(1)}" y="${isReal?(iy+13).toFixed(1):(iy-6).toFixed(1)}" text-anchor="middle" fill="#991b1b" font-size="11" font-weight="900">B'</text>` : '';
+      let imgHtml = '';
+      if (!atFocus && inView) {
+        imgHtml = `
+          <line x1="${ixRaw.toFixed(1)}" y1="${cy}" x2="${ixRaw.toFixed(1)}" y2="${iyRaw.toFixed(1)}" stroke="#dc2626" stroke-width="4" stroke-dasharray="${isReal?'':'5,3'}"/>
+          <text x="${ixRaw.toFixed(1)}" y="${isReal?cy-6:cy+15}" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="800">A'</text>
+          <text x="${ixRaw.toFixed(1)}" y="${isReal?(iyRaw+13).toFixed(1):(iyRaw-6).toFixed(1)}" text-anchor="middle" fill="#991b1b" font-size="11" font-weight="900">B'</text>`;
+      } else if (!atFocus && !inView) {
+        const msg = isReal
+          ? `Ảnh thật ở rất xa bên phải (d' = ${dPrime.toFixed(1)} cm)`
+          : `← Ảnh ảo ở rất xa ngoài khung (|d'| = ${Math.abs(dPrime).toFixed(1)} cm)`;
+        imgHtml = `<rect x="14" y="10" width="250" height="22" rx="6" fill="#fef2f2" stroke="#fca5a5"/><text x="22" y="25" fill="#991b1b" font-size="10.5" font-weight="800">${msg}</text>`;
+      }
 
       container.innerHTML = `
         <div class="grid grid-cols-1 md:grid-cols-12 gap-4 text-xs">

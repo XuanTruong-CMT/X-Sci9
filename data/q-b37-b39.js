@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 6 (Gói 5.13): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 37, Bài 38, Bài 39)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 6 (Gói 5.13): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 37, Bài 38, Bài 39)
  * Đường dẫn: data/q-b37-b39.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -16,7 +16,7 @@
         "Cả 2 allele $A$ và $a$ cùng lúc",
         "Không nhận allele nào",
         "Chỉ nhận allele trội $A$, không nhận allele lặn $a$",
-        "Chỉ 1 trong 2 allele của cặp ($50\\%\\; A : 50\\%\\; a$)"
+        "Chỉ 1 trong 2 allele của cặp"
       ],
       "ans": 3,
       "exp": "Mỗi nhân tố di truyền (allele) trong cặp phân li đồng đều về mỗi giao tử: $50\\%\\; A$ và $50\\%\\; a$.",
@@ -48,7 +48,7 @@
         "Cá thể khác loài",
         "Cá thể mang tính trạng trội bất kì",
         "Cá thể dị hợp $Aa$",
-        "Cá thể mang tính trạng lặn (đồng hợp lặn $aa$)"
+        "Cá thể mang tính trạng lặn"
       ],
       "ans": 3,
       "exp": "Lai phân tích ($A\\_ \\times aa$) dùng để kiểm tra kiểu gene của cá thể trội là thuần chủng ($AA$) hay dị hợp ($Aa$)."
@@ -62,7 +62,7 @@
       "opts": [
         "$1 : 2 : 1$",
         "$3\\text{ Vàng, trơn} : 1\\text{ Xanh, nhăn}$",
-        "$9\\text{ Vàng, trơn} : 3\\text{ Vàng, nhăn} : 3\\text{ Xanh, trơn} : 1\\text{ Xanh, nhăn}$",
+        "$9 : 3 : 3 : 1$",
         "$1 : 1 : 1 : 1$"
       ],
       "ans": 2,
@@ -79,7 +79,7 @@
         "Hai cặp allele phải giống hệt nhau",
         "Hai cặp allele cùng nằm trên 1 nhiễm sắc thể",
         "Cơ thể phải là thể đồng hợp lặn",
-        "Hai cặp allele phải nằm trên 2 cặp nhiễm sắc thể tương đồng khác nhau"
+        "Nằm trên 2 cặp NST tương đồng khác nhau"
       ],
       "ans": 3,
       "exp": "Phân li độc lập xảy ra khi mỗi cặp gene nằm trên một cặp NST tương đồng khác nhau."
@@ -122,7 +122,7 @@
       "q": "Cơ thể có kiểu gene $AaBb$ (các cặp gene phân li độc lập) khi giảm phân bình thường tạo ra mấy loại giao tử?",
       "opts": [
         "8 loại giao tử",
-        "4 loại giao tử ($AB, Ab, aB, ab$) với tỉ lệ bằng nhau",
+        "4 loại giao tử với tỉ lệ bằng nhau",
         "1 loại giao tử duy nhất",
         "2 loại giao tử ($AB, ab$)"
       ],
@@ -136,7 +136,7 @@
       "lvl": "TH",
       "q": "Khi thực hiện phép lai phân tích một cây đậu hạt vàng ($A\\_$) với cây hạt xanh ($aa$), thu được đời con gồm $51$ cây hạt vàng và $49$ cây hạt xanh. Kết luận nào sau đây đúng?",
       "opts": [
-        "Cây hạt vàng đem lai có kiểu gene dị hợp $Aa$ (không thuần chủng)",
+        "Cây hạt vàng đem lai có kiểu gene dị hợp $Aa$",
         "Cây hạt vàng đem lai có kiểu gene đồng hợp $AA$ (thuần chủng)",
         "Phép lai không tuân theo quy luật Mendel",
         "Tính trạng hạt xanh trội hơn hạt vàng"
@@ -182,7 +182,7 @@
       "q": "Bản chất của <strong>biến dị tổ hợp</strong> được giải thích theo quy luật phân li độc lập là gì?",
       "opts": [
         "Chỉ xảy ra trong sinh sản vô tính",
-        "Không tạo ra gene mới mà chỉ tổ hợp lại các allele vốn có của bố mẹ qua giảm phân và thụ tinh",
+        "Chỉ tổ hợp lại các allele sẵn có qua giảm phân, thụ tinh",
         "Luôn tạo ra các gene đột biến hoàn toàn mới",
         "Làm mất vĩnh viễn các allele lặn ở thế hệ $F_2$"
       ],
@@ -249,6 +249,81 @@
       ],
       "ans": 1,
       "exp": "Xét riêng từng cặp: Đỏ : Vàng $\\approx 403 : 397 \\approx 1:1 \\Rightarrow Aa \\times aa$; Cao : Thấp $\\approx 599 : 201 \\approx 3:1 \\Rightarrow Bb \\times Bb$. Ghép lại: $AaBb \\times aaBb$."
+    },
+    {
+      "id": "b37_mc17",
+      "lessonId": "b37",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi lai phân tích một cá thể mang tính trạng trội ($A\\_ \\times aa$) mà thu được đời con đồng tính ($100\\%$ kiểu hình trội) thì kiểu gene của cá thể đem lai là:",
+      "opts": [
+        "Đồng hợp lặn $aa$",
+        "Không thể xác định",
+        "Đồng hợp trội $AA$",
+        "Dị hợp $Aa$"
+      ],
+      "ans": 2,
+      "exp": "$AA \\times aa \\to 100\\%\\; Aa$ (đồng tính trội)."
+    },
+    {
+      "id": "b37_mc18",
+      "lessonId": "b37",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Theo quy luật phân li độc lập, cơ thể có kiểu gene đồng hợp $AABB$ khi giảm phân bình thường tạo ra mấy loại giao tử?",
+      "opts": [
+        "$2$ loại giao tử $A$ và $B$",
+        "$4$ loại giao tử $AB, Ab, aB, ab$",
+        "$16$ loại giao tử",
+        "$1$ loại giao tử duy nhất là $AB$"
+      ],
+      "ans": 3,
+      "exp": "Cơ thể thuần chủng $AABB$ có 0 cặp dị hợp nên chỉ tạo $2^0 = 1$ loại giao tử là $AB$."
+    },
+    {
+      "id": "b37_mc19",
+      "lessonId": "b37",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong phép lai $Aa \\times aa$ (trội hoàn toàn), tỉ lệ kiểu gene và tỉ lệ kiểu hình ở đời con lần lượt là:",
+      "opts": [
+        "KG: $3Aa : 1aa$; KH: $3:1$",
+        "KG: $100\\%\\; Aa$; KH: $100\\%$ trội",
+        "KG: $1AA : 2Aa : 1aa$; KH: $3:1$",
+        "KG: $1Aa : 1aa$; KH: $1\\text{ trội} : 1\\text{ lặn}$"
+      ],
+      "ans": 3,
+      "exp": "Giao tử $(1A:1a) \\times (1a) \\to 1Aa : 1aa$ (tỉ lệ KH $1\\text{ trội} : 1\\text{ lặn}$)."
+    },
+    {
+      "id": "b37_mc20",
+      "lessonId": "b37",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Phép lai nào sau đây (2 cặp gene phân li độc lập, trội hoàn toàn) cho đời con có đúng $4$ tổ hợp giao tử?",
+      "opts": [
+        "$AaBb \\times Aabb$",
+        "$AABb \\times aaBb$",
+        "$AABB \\times aabb$",
+        "$AaBb \\times AaBb$"
+      ],
+      "ans": 1,
+      "exp": "$AABb$ cho 2 loại giao tử ($AB, Ab$) và $aaBb$ cho 2 loại ($aB, ab$) $\\Rightarrow 2 \\times 2 = 4$ tổ hợp."
+    },
+    {
+      "id": "b37_mc21",
+      "lessonId": "b37",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Cho phép lai $AaBb \\times Aabb$ (phân li độc lập, trội hoàn toàn). Xác suất xuất hiện cá thể mang kiểu hình <strong>lặn về cả hai tính trạng ($aabb$)</strong> ở đời con bằng bao nhiêu?",
+      "opts": [
+        "$\\frac{1}{8}$ ($12,5\\%$)",
+        "$\\frac{1}{4}$ ($25\\%$)",
+        "$\\frac{3}{8}$ ($37,5\\%$)",
+        "$\\frac{1}{16}$ ($6,25\\%$)"
+      ],
+      "ans": 0,
+      "exp": "Tách từng cặp: $P(aa) = \\frac{1}{4}$, $P(bb) = \\frac{1}{2} \\Rightarrow P(aabb) = \\frac{1}{4} \\cdot \\frac{1}{2} = \\frac{1}{8} = 12,5\\%$."
     },
     {
       "id": "b37_tf01",
@@ -516,7 +591,7 @@
         "Glucose và Saccharose",
         "Protein và Lipid",
         "Tinh bột và Cellulose",
-        "Deoxyribonucleic acid (DNA) và Ribonucleic acid (RNA)"
+        "DNA và RNA"
       ],
       "ans": 3,
       "exp": "Nucleic acid gồm 2 loại là DNA và RNA, cấu tạo theo nguyên tắc đa phân từ các đơn phân nucleotide."
@@ -562,7 +637,7 @@
       "opts": [
         "Cao $10\\text{ \\AA}$, gồm $20$ cặp nucleotide",
         "Cao $3,4\\text{ \\AA}$, gồm $100$ cặp nucleotide",
-        "Cao $34\\text{ \\AA}$, gồm $10$ cặp nucleotide ($20$ nucleotide), đường kính $20\\text{ \\AA}$",
+        "Cao $34\\text{ \\AA}$, $10$ cặp nu, đường kính $20\\text{ \\AA}$",
         "Cao $20\\text{ \\AA}$, gồm $34$ cặp nucleotide"
       ],
       "ans": 2,
@@ -591,7 +666,7 @@
       "lvl": "NB",
       "q": "<strong>Gene</strong> được định nghĩa là gì?",
       "opts": [
-        "Một đoạn của phân tử DNA lưu giữ thông tin quy định một loại sản phẩm xác định (chuỗi polypeptide hoặc RNA)",
+        "Một đoạn DNA mã hóa một sản phẩm xác định",
         "Toàn bộ tế bào chất của sinh vật",
         "Một loại lipid cấu tạo màng nhân",
         "Một phân tử protein hoàn chỉnh"
@@ -640,7 +715,7 @@
         "Vì phân tử DNA chỉ dài đúng 10 nucleotide",
         "Vì DNA chỉ có mặt ở tế bào máu, không có ở tế bào khác",
         "Vì DNA của mọi người trên Trái Đất đều giống hệt nhau 100%",
-        "Vì DNA có tính đa dạng và đặc thù rất cao ở mỗi loài và mỗi cá thể (trừ sinh đôi cùng trứng)"
+        "Vì DNA có tính đa dạng và đặc thù rất cao ở mỗi loài và mỗi cá thể"
       ],
       "ans": 3,
       "exp": "Trình tự sắp xếp các nucleotide trong DNA là đặc trưng riêng của từng cá thể và được truyền từ bố mẹ sang con."
@@ -670,7 +745,7 @@
         "$A + T = G + C$",
         "$A + U = G + C$",
         "$A = G$ và $T = C$",
-        "$A + G = T + C = \\frac{N}{2}$ và $\\%A + \\%G = 50\\%$"
+        "$A + G = T + C = \\frac{N}{2}$"
       ],
       "ans": 3,
       "exp": "Do $A = T$ và $G = C$ nên $A + G = T + C = \\frac{N}{2}$ (tức $\\%A + \\%G = 50\\%$)."
@@ -683,7 +758,7 @@
       "q": "Hai phân tử DNA có cùng tổng số nucleotide $N = 2400$. DNA thứ nhất có $30\\%$ loại G, DNA thứ hai có $20\\%$ loại G. So sánh độ bền nhiệt của hai phân tử DNA này:",
       "opts": [
         "DNA thứ hai bền nhiệt hơn DNA thứ nhất",
-        "DNA thứ nhất bền nhiệt hơn DNA thứ hai vì có số cặp G–C (3 liên kết H) nhiều hơn",
+        "DNA thứ nhất bền nhiệt hơn DNA thứ hai vì có số cặp G–C nhiều hơn",
         "Độ bền nhiệt không liên quan đến cặp G–C",
         "Hai phân tử DNA có số liên kết hydrogen bằng nhau"
       ],
@@ -697,7 +772,7 @@
       "lvl": "TH",
       "q": "Điểm khác biệt cơ bản về cấu trúc không gian giữa <strong>DNA</strong> và <strong>RNA</strong> là gì?",
       "opts": [
-        "DNA gồm 2 mạch xoắn kép song song, còn RNA thường chỉ gồm 1 mạch đơn polynucleotide",
+        "DNA có 2 mạch xoắn kép, RNA chỉ có 1 mạch đơn",
         "DNA có 1 mạch đơn, RNA có 2 mạch xoắn kép",
         "Cả DNA và RNA đều có 3 mạch xoắn vào nhau",
         "RNA luôn dài hơn và nặng hơn DNA rất nhiều"
@@ -749,6 +824,81 @@
       ],
       "ans": 2,
       "exp": "$N = \\frac{2L}{3,4} = \\frac{10200}{3,4} = 3000 \\Rightarrow G = \\frac{3000}{2} - 600 = 900 \\Rightarrow H = 2A + 3G = 2\\cdot 600 + 3\\cdot 900 = 3900$."
+    },
+    {
+      "id": "b38_mc17",
+      "lessonId": "b38",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Loại nucleotide nào chỉ có trong phân tử <strong>DNA</strong> mà <strong>không có</strong> trong phân tử RNA?",
+      "opts": [
+        "Cytosine (C)",
+        "Adenine (A)",
+        "Guanine (G)",
+        "Thymine (T)"
+      ],
+      "ans": 3,
+      "exp": "DNA có T (A, T, G, C), còn RNA dùng U thay cho T (A, U, G, C)."
+    },
+    {
+      "id": "b38_mc18",
+      "lessonId": "b38",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Đường kính của vòng xoắn kép phân tử DNA (theo mô hình Watson – Crick) bằng bao nhiêu?",
+      "opts": [
+        "$20\\text{ \\AA}$",
+        "$3,4\\text{ \\AA}$",
+        "$10\\text{ \\AA}$",
+        "$34\\text{ \\AA}$"
+      ],
+      "ans": 0,
+      "exp": "DNA có đường kính $20\\text{ \\AA}$, mỗi chu kì xoắn cao $34\\text{ \\AA}$ gồm 10 cặp nu (mỗi cặp cách nhau $3,4\\text{ \\AA}$)."
+    },
+    {
+      "id": "b38_mc19",
+      "lessonId": "b38",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một đoạn phân tử DNA có tỉ lệ nucleotide loại $A = 30\\%$. Tỉ lệ phần trăm của nucleotide loại $G$ trong đoạn DNA đó bằng bao nhiêu?",
+      "opts": [
+        "$20\\%$",
+        "$70\\%$",
+        "$30\\%$",
+        "$40\\%$"
+      ],
+      "ans": 0,
+      "exp": "Trong DNA mạch kép luôn có $\\%A + \\%G = 50\\% \\Rightarrow \\%G = 50\\% - 30\\% = 20\\%$."
+    },
+    {
+      "id": "b38_mc20",
+      "lessonId": "b38",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi phân tích mẫu tế bào thực vật, một nhà sinh học phát hiện đại phân tử X có cấu trúc mạch đơn, chứa 4 loại đơn phân A, U, G, C và không chứa T. Phân tử X thuộc nhóm nào?",
+      "opts": [
+        "Phân tử tinh bột",
+        "Phân tử RNA",
+        "Phân tử DNA mạch kép",
+        "Phân tử chất béo"
+      ],
+      "ans": 1,
+      "exp": "RNA có cấu trúc 1 mạch đơn và chứa đơn phân Uracil (U) thay cho Thymine (T) của DNA."
+    },
+    {
+      "id": "b38_mc21",
+      "lessonId": "b38",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một gene có tổng số $120$ chu kì xoắn ($C = 120$). Tổng số nucleotide ($N$) và chiều dài ($L$) của gene này lần lượt là:",
+      "opts": [
+        "$N = 600$ nu và $L = 1020\\text{ \\AA}$",
+        "$N = 2400$ nu và $L = 4080\\text{ \\AA}$",
+        "$N = 1200$ nu và $L = 2040\\text{ \\AA}$",
+        "$N = 2400$ nu và $L = 8160\\text{ \\AA}$"
+      ],
+      "ans": 1,
+      "exp": "$N = 20C = 20 \\cdot 120 = 2400$ nu; $L = 34C = 34 \\cdot 120 = 4080\\text{ \\AA}$."
     },
     {
       "id": "b38_tf01",
@@ -1010,7 +1160,7 @@
       "q": "Quá trình <strong>tái bản (nhân đôi) DNA</strong> ở tế bào sinh vật nhân thực diễn ra chủ yếu ở đâu và vào thời điểm nào?",
       "opts": [
         "Ở ngoài màng tế bào sau khi phân chia xong",
-        "Trong nhân tế bào, trước khi tế bào bước vào phân chia (kì trung gian)",
+        "Trong nhân tế bào, trước khi tế bào bước vào phân chia",
         "Tại ribosome trong tế bào chất",
         "Chỉ diễn ra khi tế bào đã chết"
       ],
@@ -1024,7 +1174,7 @@
       "lvl": "NB",
       "q": "Quá trình tái bản DNA diễn ra theo <strong>hai nguyên tắc</strong> cơ bản nào?",
       "opts": [
-        "Nguyên tắc bổ sung (A–T, G–C) và nguyên tắc bán bảo toàn (giữ lại một nửa)",
+        "Nguyên tắc bổ sung và nguyên tắc bán bảo toàn",
         "Chỉ theo nguyên tắc bảo toàn hoàn toàn",
         "Nguyên tắc ngẫu nhiên không cần mạch khuôn",
         "Nguyên tắc bổ sung A–U, G–C"
@@ -1040,7 +1190,7 @@
       "lvl": "NB",
       "q": "Kết quả của <strong>1 lần tái bản</strong> từ 1 phân tử DNA mẹ là tạo ra:",
       "opts": [
-        "2 phân tử DNA con giống hệt nhau và giống hệt DNA mẹ ban đầu",
+        "2 phân tử DNA con giống nhau và giống mẹ",
         "2 phân tử RNA mạch đơn",
         "4 phân tử DNA con khác hẳn DNA mẹ",
         "1 phân tử DNA và 1 chuỗi polypeptide"
@@ -1055,7 +1205,7 @@
       "lvl": "NB",
       "q": "<strong>Phiên mã</strong> là quá trình sinh học nào sau đây?",
       "opts": [
-        "Tổng hợp phân tử RNA dựa trên mạch khuôn của gene (DNA)",
+        "Tổng hợp phân tử RNA dựa trên mạch khuôn của gene",
         "Phân giải protein thành amino acid",
         "Tổng hợp chuỗi polypeptide tại ribosome",
         "Nhân đôi phân tử DNA tạo 2 DNA con"
@@ -1103,7 +1253,7 @@
       "opts": [
         "Kĩ thuật chưng cất phân đoạn",
         "Kĩ thuật điện phân nóng chảy",
-        "Kĩ thuật PCR (Polymerase Chain Reaction)",
+        "Kĩ thuật PCR",
         "Kĩ thuật tráng bạc"
       ],
       "ans": 2,
@@ -1119,7 +1269,7 @@
         "Tái bản chỉ dùng 1 mạch; phiên mã dùng cả 2 mạch",
         "Cả hai quá trình đều chỉ dùng 1 mạch",
         "Cả hai quá trình đều không cần mạch khuôn",
-        "Tái bản DNA dùng CẢ 2 MẠCH của DNA làm khuôn; phiên mã chỉ dùng 1 MẠCH GỐC của gene làm khuôn"
+        "Tái bản dùng 2 mạch; phiên mã chỉ dùng 1 mạch gốc"
       ],
       "ans": 3,
       "exp": "Tái bản tạo 2 DNA mạch kép nên dùng cả 2 mạch khuôn; phiên mã tạo RNA mạch đơn nên chỉ dùng 1 mạch gốc."
@@ -1146,7 +1296,7 @@
       "lvl": "TH",
       "q": "Ý nghĩa sinh học quan trọng nhất của quá trình <strong>tái bản DNA</strong> là gì?",
       "opts": [
-        "Đảm bảo truyền đạt chính xác và ổn định thông tin di truyền qua các thế hệ tế bào và cơ thể",
+        "Truyền đạt chính xác, ổn định TTDT qua các thế hệ",
         "Giảm số lượng DNA trong tế bào đi một nửa",
         "Làm thay đổi hoàn toàn cấu trúc gene qua mỗi lần phân bào",
         "Chuyển hóa DNA thành chất béo dự trữ"
@@ -1193,7 +1343,7 @@
       "opts": [
         "Ribosome trượt dọc theo phân tử DNA",
         "Phân tử DNA bị cắt vụn thành các phân tử đường",
-        "Enzyme phá vỡ các liên kết hydrogen giữa hai mạch đơn làm phân tử DNA tháo xoắn và tách dần thành 2 mạch đơn (tạo chạc chữ Y)",
+        "Enzyme cắt liên kết H làm DNA tháo xoắn tách 2 mạch",
         "Các amino acid nối với nhau tạo chuỗi polypeptide"
       ],
       "ans": 2,
@@ -1244,6 +1394,81 @@
       ],
       "ans": 2,
       "exp": "Mỗi phân tử mRNA có $rN = N/2 = 1200$ nu. Phiên mã 4 lần tạo 4 mRNA $\\Rightarrow rN_{mt} = 4 \\cdot 1200 = 4800$ nu."
+    },
+    {
+      "id": "b39_mc17",
+      "lessonId": "b39",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong quá trình <strong>phiên mã</strong>, phân tử nào sau đây được tổng hợp trực tiếp từ mạch gốc của gene?",
+      "opts": [
+        "Chuỗi polypeptide",
+        "Phân tử RNA",
+        "Chất béo dự trữ",
+        "Phân tử DNA mạch kép mới"
+      ],
+      "ans": 1,
+      "exp": "Phiên mã là quá trình tổng hợp phân tử RNA mạch đơn từ 1 mạch gốc của gene."
+    },
+    {
+      "id": "b39_mc18",
+      "lessonId": "b39",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Sau khi hoàn thành quá trình <strong>phiên mã</strong>, phân tử mRNA ở tế bào nhân thực di chuyển đi đâu để thực hiện dịch mã?",
+      "opts": [
+        "Rời khỏi nhân tế bào đi ra tế bào chất",
+        "Thoát ra hẳn bên ngoài màng tế bào",
+        "Ở lại mãi trong tâm động NST",
+        "Phân hủy ngay thành đường glucose"
+      ],
+      "ans": 0,
+      "exp": "mRNA được tổng hợp trong nhân rồi đi qua lỗ màng nhân ra tế bào chất gắn vào ribosome để dịch mã."
+    },
+    {
+      "id": "b39_mc19",
+      "lessonId": "b39",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Điểm giống nhau cơ bản giữa quá trình <strong>tái bản DNA</strong> và quá trình <strong>phiên mã tạo RNA</strong> ở sinh vật nhân thực là gì?",
+      "opts": [
+        "Đều tạo ra sản phẩm cuối cùng là hai phân tử DNA mạch kép",
+        "Đều sử dụng cả hai mạch của DNA làm mạch khuôn tổng hợp",
+        "Diễn ra trong nhân và tuân theo nguyên tắc bổ sung",
+        "Đều sử dụng đơn phân Thymine (T) để lắp ghép mạch mới"
+      ],
+      "ans": 2,
+      "exp": "Cả tái bản DNA và phiên mã ở sinh vật nhân thực đều diễn ra trong nhân dựa trên khuôn DNA và tuân theo nguyên tắc bổ sung."
+    },
+    {
+      "id": "b39_mc20",
+      "lessonId": "b39",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một phân tử DNA mẹ tiến hành tái bản liên tiếp $5$ lần. Tổng số phân tử DNA con tạo thành là bao nhiêu?",
+      "opts": [
+        "$25$ phân tử",
+        "$10$ phân tử",
+        "$32$ phân tử",
+        "$64$ phân tử"
+      ],
+      "ans": 2,
+      "exp": "Số phân tử DNA con $= 2^k = 2^5 = 32$ phân tử."
+    },
+    {
+      "id": "b39_mc21",
+      "lessonId": "b39",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Vì sao sau quá trình tái bản DNA, hai phân tử DNA con tạo thành luôn có trình tự nucleotide giống hệt nhau và giống hệt phân tử DNA mẹ ban đầu?",
+      "opts": [
+        "Nhờ phân tử DNA mẹ tự đứt đôi thành hai đoạn ngắn bằng nhau",
+        "Nhờ tuân theo nguyên tắc bổ sung và bán bảo toàn",
+        "Nhờ enzyme RNA polymerase chỉ sao chép một mạch duy nhất",
+        "Nhờ ribosome trực tiếp lắp ghép các amino acid lên mạch cũ"
+      ],
+      "ans": 1,
+      "exp": "Nguyên tắc bổ sung (A–T, G–C) và bán bảo toàn đảm bảo thông tin di truyền được sao chép chính xác sang cả 2 DNA con."
     },
     {
       "id": "b39_tf01",

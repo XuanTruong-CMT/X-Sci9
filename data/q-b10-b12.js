@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 1 (Gói 5.4): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 10, Bài 11, Bài 12)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 1 (Gói 5.4): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 10, Bài 11, Bài 12)
  * Đường dẫn: data/q-b10-b12.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -15,7 +15,7 @@
       "opts": [
         "Một lăng kính tam giác đều",
         "Một gương cầu lồi có bán kính nhỏ",
-        "Một thấu kính hội tụ có tiêu cự ngắn (thường $f < 25\\text{ cm}$)",
+        "Một thấu kính hội tụ có tiêu cự ngắn",
         "Một thấu kính phân kì có tiêu cự ngắn"
       ],
       "ans": 2,
@@ -45,7 +45,7 @@
       "opts": [
         "Ngoài khoảng $2f$ ($d > 2f$)",
         "Trong khoảng $f < d < 2f$",
-        "Trong khoảng tiêu cự của kính ($d < f$)",
+        "Trong khoảng tiêu cự của kính",
         "Đúng tại vị trí $d = 2f$"
       ],
       "ans": 2,
@@ -122,7 +122,7 @@
         "Chữ in nhỏ trên tem thư hoặc bản đồ",
         "Gân lá và bộ phận hoa nhỏ",
         "Các chi tiết bánh răng trong đồng hồ đeo tay",
-        "Vi khuẩn có kích thước vài micrômét ($\\mu\\text{m}$)"
+        "Vi khuẩn có kích thước vài micrômét"
       ],
       "ans": 3,
       "exp": "Kính lúp chỉ phóng đại vài lần đến vài chục lần nên không quan sát được vi khuẩn (cần kính hiển vi)."
@@ -181,7 +181,7 @@
       "opts": [
         "Kính tạo ảnh ảo lớn hơn vật rất rõ nét",
         "Không có tia sáng nào đi qua kính",
-        "Kính tạo ảnh thật ngược chiều ở phía sau kính, mắt đặt sát kính sẽ thấy hình bị nhòe/lộn ngược",
+        "Tạo ảnh thật ngược chiều, nhìn gần bị nhòe ngược",
         "Kính tạo ảnh ảo nhỏ hơn vật"
       ],
       "ans": 2,
@@ -246,6 +246,81 @@
       ],
       "ans": 0,
       "exp": "Ảnh thật cao bằng nửa vật $\\Rightarrow d' = \\frac{d}{2}$. Thay vào $\\frac{1}{12} = \\frac{1}{d} + \\frac{2}{d} = \\frac{3}{d} \\Rightarrow d = 36\\text{ cm}$."
+    },
+    {
+      "id": "b10_mc17",
+      "lessonId": "b10",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Số $25$ xuất hiện trong công thức tính số bội giác của kính lúp $G = \\frac{25}{f\\text{ (cm)}}$ ứng với đại lượng quang học nào của mắt thường?",
+      "opts": [
+        "Đường kính mặt kính lúp ($25\\text{ cm}$)",
+        "Khoảng cực cận chuẩn của mắt người bình thường",
+        "Độ dày của thấu kính ($25\\text{ mm}$)",
+        "Chiều cao tiêu chuẩn của vật ($25\\text{ cm}$)"
+      ],
+      "ans": 1,
+      "exp": "Số $25\\text{ cm}$ là khoảng nhìn rõ ngắn nhất (điểm cực cận chuẩn) của mắt người bình thường."
+    },
+    {
+      "id": "b10_mc18",
+      "lessonId": "b10",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi sử dụng kính lúp cầm tay để đọc dòng chữ nhỏ trên trang sách, thao tác nào giúp mắt nhìn thấy dòng chữ rõ nét và không bị mỏi?",
+      "opts": [
+        "Đặt sách trong khoảng tiêu cự rồi chỉnh rõ nét",
+        "Chiếu đèn laser thẳng qua kính lúp xuống trang sách",
+        "Đặt trang sách cách kính lúp lớn hơn hai lần tiêu cự",
+        "Đặt kính sát mắt rồi để sách cách xa hai mét"
+      ],
+      "ans": 0,
+      "exp": "Đặt vật trong khoảng $d < f$ để thu ảnh ảo cùng chiều lớn hơn vật nằm trong giới hạn nhìn rõ của mắt."
+    },
+    {
+      "id": "b10_mc19",
+      "lessonId": "b10",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một kính lúp có tiêu cự $f = 8\\text{ cm}$. Muốn nhìn thấy ảnh ảo phóng đại của một con tem nhỏ thì khoảng cách đặt tem trước kính phải thỏa mãn điều kiện nào?",
+      "opts": [
+        "$d = 16\\text{ cm}$",
+        "$8\\text{ cm} < d < 16\\text{ cm}$",
+        "$d > 25\\text{ cm}$",
+        "$d < 8\\text{ cm}$"
+      ],
+      "ans": 3,
+      "exp": "Kính lúp chỉ tạo ảnh ảo, cùng chiều, lớn hơn vật khi đặt vật trong khoảng tiêu cự ($d < f = 8\\text{ cm}$)."
+    },
+    {
+      "id": "b10_mc20",
+      "lessonId": "b10",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "So sánh 2 kính lúp: Kính A ghi $3\\times$ và Kính B ghi $5\\times$. Nhận xét nào sau đây đúng?",
+      "opts": [
+        "Tiêu cự của Kính A lớn hơn tiêu cự của Kính B",
+        "Hai kính có cùng tiêu cự",
+        "Kính A phóng đại mạnh hơn Kính B",
+        "Tiêu cự của Kính B lớn hơn tiêu cự của Kính A"
+      ],
+      "ans": 0,
+      "exp": "$f_A = 25/3 \\approx 8,33\\text{ cm} > f_B = 25/5 = 5\\text{ cm}$."
+    },
+    {
+      "id": "b10_mc21",
+      "lessonId": "b10",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Dùng một kính lúp có số bội giác $G = 2,5\\times$ để quan sát một vật nhỏ đặt cách kính $d = 5\\text{ cm}$. Ảnh ảo thu được lớn gấp mấy lần vật?",
+      "opts": [
+        "Gấp $5$ lần",
+        "Gấp $2,5$ lần",
+        "Gấp $2$ lần",
+        "Bằng vật"
+      ],
+      "ans": 2,
+      "exp": "$f = 25/2,5 = 10\\text{ cm}$. $\\frac{1}{d'} = \\frac{1}{5} - \\frac{1}{10} = \\frac{1}{10} \\Rightarrow d' = 10\\text{ cm} \\Rightarrow \\frac{h'}{h} = \\frac{10}{5} = 2$ lần."
     },
     {
       "id": "b10_tf01",
@@ -609,7 +684,7 @@
       "q": "<strong>Biến trở</strong> mắc trong mạch điện dùng để làm gì?",
       "opts": [
         "Ngắt mạch tự động khi sét đánh",
-        "Điều chỉnh cường độ dòng điện trong mạch bằng cách thay đổi điện trở",
+        "Điều chỉnh cường độ dòng điện trong mạch",
         "Tạo ra hiệu điện thế xoay chiều",
         "Đo cường độ dòng điện chạy qua mạch"
       ],
@@ -735,6 +810,81 @@
       ],
       "ans": 2,
       "exp": "Chiều dài giảm 2 lần ($l' = l/2$) và tiết diện tăng 2 lần ($S' = 2S$) $\\Rightarrow R' = \\rho\\frac{l/2}{2S} = \\frac{R}{4} = \\frac{16}{4} = 4\\ \\Omega$."
+    },
+    {
+      "id": "b11_mc17",
+      "lessonId": "b11",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong mạch điện thí nghiệm kiểm chứng Định luật Ohm, vôn kế và ampe kế lần lượt được mắc như thế nào với điện trở cần đo?",
+      "opts": [
+        "Cả hai đều mắc song song",
+        "Cả hai đều mắc nối tiếp",
+        "Vôn kế mắc song song, Ampe kế mắc nối tiếp",
+        "Vôn kế mắc nối tiếp, Ampe kế mắc song song"
+      ],
+      "ans": 2,
+      "exp": "Ampe kế luôn mắc nối tiếp để đo dòng qua vật dẫn; vôn kế luôn mắc song song hai đầu vật dẫn."
+    },
+    {
+      "id": "b11_mc18",
+      "lessonId": "b11",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Vật liệu nào sau đây có <strong>điện trở suất rất lớn</strong> nên thường được dùng làm dây đốt nóng trong bàn là, bếp điện?",
+      "opts": [
+        "Đồng (Cu)",
+        "Hợp kim Nicrôm",
+        "Bạc (Ag)",
+        "Nhôm (Al)"
+      ],
+      "ans": 1,
+      "exp": "Nicrôm có điện trở suất lớn hơn đồng khoảng 65 lần và chịu nhiệt tốt nên làm dây đốt nóng rất hiệu quả."
+    },
+    {
+      "id": "b11_mc19",
+      "lessonId": "b11",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một dây dẫn khi đặt hiệu điện thế $U = 9\\text{ V}$ thì có dòng điện $I = 0,45\\text{ A}$ chạy qua. Điện trở của dây dẫn này bằng bao nhiêu?",
+      "opts": [
+        "$0,05\\ \\Omega$",
+        "$20\\ \\Omega$",
+        "$45\\ \\Omega$",
+        "$4,05\\ \\Omega$"
+      ],
+      "ans": 1,
+      "exp": "$R = \\frac{U}{I} = \\frac{9}{0,45} = 20\\ \\Omega$."
+    },
+    {
+      "id": "b11_mc20",
+      "lessonId": "b11",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Nếu cắt bỏ một nửa chiều dài của một sợi dây dẫn đồng chất (giữ nguyên tiết diện) thì điện trở của nửa sợi dây còn lại thay đổi thế nào?",
+      "opts": [
+        "Giảm đi 4 lần",
+        "Không thay đổi",
+        "Giảm đi một nửa",
+        "Tăng gấp đôi"
+      ],
+      "ans": 2,
+      "exp": "Vì $R = \\rho l/S$ tỉ lệ thuận với chiều dài $l$, khi $l$ giảm 2 lần thì $R$ giảm 2 lần."
+    },
+    {
+      "id": "b11_mc21",
+      "lessonId": "b11",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong thực tế, khi kéo dây điện dẫn nguồn từ cột điện vào nhà có chiều dài khá lớn, thợ điện phải chọn dây lõi đồng có tiết diện lớn hơn thay vì dây quá mảnh vì lí do nào?",
+      "opts": [
+        "Ngăn dòng điện xoay chiều đổi chiều trong dây dẫn",
+        "Giảm điện trở dây, hạn chế sụt áp và tỏa nhiệt",
+        "Tăng hiệu điện thế nguồn từ $220\\text{ V}$ lên $440\\text{ V}$",
+        "Tăng điện trở suất của đồng lên mức lớn nhất"
+      ],
+      "ans": 1,
+      "exp": "Theo $R = \\rho\\frac{l}{S}$, dây dài có $l$ lớn nên cần tăng tiết diện $S$ để giữ điện trở $R$ nhỏ, tránh nóng chảy và hao phí điện."
     },
     {
       "id": "b11_tf01",
@@ -1104,7 +1254,7 @@
         "Tăng lên",
         "Bằng tổng các điện trở",
         "Không thay đổi",
-        "Giảm đi (nhỏ hơn từng điện trở thành phần)"
+        "Giảm đi"
       ],
       "ans": 3,
       "exp": "Mắc song song làm tăng tiết diện dẫn điện tương đương nên $R_{tđ}$ luôn giảm và nhỏ hơn điện trở nhỏ nhất trong mạch."
@@ -1228,6 +1378,81 @@
       ],
       "ans": 1,
       "exp": "Trong mạch nối tiếp, khi một bóng đèn bị đứt dây tóc thì dòng điện trong cả mạch bị ngắt nên bóng còn lại tắt hẳn."
+    },
+    {
+      "id": "b12_mc17",
+      "lessonId": "b12",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong đoạn mạch gồm hai điện trở $R_1$ và $R_2$ mắc <strong>nối tiếp</strong>, tỉ số hiệu điện thế $\\frac{U_1}{U_2}$ giữa hai đầu mỗi điện trở thỏa mãn hệ thức nào?",
+      "opts": [
+        "$\\frac{U_1}{U_2} = \\frac{R_2}{R_1}$",
+        "$\\frac{U_1}{U_2} = \\frac{R_1}{R_2}$",
+        "$U_1 \\cdot U_2 = R_1 \\cdot R_2$",
+        "$U_1 = U_2$ với mọi $R_1, R_2$"
+      ],
+      "ans": 1,
+      "exp": "Do $I_1 = I_2 = I$ nên $U_1 = IR_1, U_2 = IR_2 \\Rightarrow \\frac{U_1}{U_2} = \\frac{R_1}{R_2}$."
+    },
+    {
+      "id": "b12_mc18",
+      "lessonId": "b12",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong đoạn mạch gồm hai điện trở $R_1$ và $R_2$ mắc <strong>song song</strong>, tỉ số cường độ dòng điện $\\frac{I_1}{I_2}$ chạy qua hai nhánh thỏa mãn hệ thức nào?",
+      "opts": [
+        "$I_1 = I_2$ với mọi $R_1, R_2$",
+        "$\\frac{I_1}{I_2} = \\frac{R_1}{R_2}$",
+        "$I_1 + I_2 = R_1 + R_2$",
+        "$\\frac{I_1}{I_2} = \\frac{R_2}{R_1}$"
+      ],
+      "ans": 3,
+      "exp": "Do $U_1 = U_2 = U$ nên $I_1 R_1 = I_2 R_2 \\Rightarrow \\frac{I_1}{I_2} = \\frac{R_2}{R_1}$."
+    },
+    {
+      "id": "b12_mc19",
+      "lessonId": "b12",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trên một dây đèn trang trí cây thông Noel gồm nhiều bóng nhỏ mắc nối tiếp, nếu một bóng bị cháy đứt dây tóc thì hiện tượng nào xảy ra?",
+      "opts": [
+        "Điện trở tương đương của dây đèn giảm về bằng không",
+        "Các bóng còn lại sáng mạnh hơn gấp đôi bình thường",
+        "Toàn bộ các bóng còn lại trên dây đều tắt hẳn",
+        "Chỉ riêng bóng bị cháy tắt, các bóng khác vẫn sáng"
+      ],
+      "ans": 2,
+      "exp": "Mạch nối tiếp chỉ có một đường dẫn dòng điện duy nhất nên một bóng đứt sẽ làm hở cả mạch."
+    },
+    {
+      "id": "b12_mc20",
+      "lessonId": "b12",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong gia đình, khi bật đồng thời thêm nhiều thiết bị điện (quạt, tivi, nồi cơm) vào mạng điện song song $220\\text{ V}$, đại lượng nào sau đây của mạch chính sẽ <strong>giảm đi</strong>?",
+      "opts": [
+        "Số đếm hiển thị tăng thêm trên công tơ điện",
+        "Tổng công suất điện tiêu thụ của cả gia đình",
+        "Điện trở tương đương của toàn mạch điện gia đình",
+        "Cường độ dòng điện tổng chạy qua dây dẫn chính"
+      ],
+      "ans": 2,
+      "exp": "Mắc song song thêm nhánh làm điện trở tương đương $R_{tđ}$ giảm, dẫn đến cường độ dòng điện tổng và tổng công suất đều tăng."
+    },
+    {
+      "id": "b12_mc21",
+      "lessonId": "b12",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Mắc song song hai điện trở $R_1 = 10\\ \\Omega$ và $R_2$ chưa biết vào hiệu điện thế $U = 12\\text{ V}$, đo được cường độ dòng điện mạch chính là $I = 1,8\\text{ A}$. Giá trị của $R_2$ bằng bao nhiêu?",
+      "opts": [
+        "$10\\ \\Omega$",
+        "$6\\ \\Omega$",
+        "$20\\ \\Omega$",
+        "$15\\ \\Omega$"
+      ],
+      "ans": 2,
+      "exp": "$I_1 = 12/10 = 1,2\\text{ A} \\Rightarrow I_2 = 1,8 - 1,2 = 0,6\\text{ A} \\Rightarrow R_2 = 12/0,6 = 20\\ \\Omega$."
     },
     {
       "id": "b12_tf01",

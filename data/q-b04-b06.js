@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Chặng 5.2: Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 4, Bài 5, Bài 6)
+ * X-Sci 9 Pro — Nhóm 5, Chặng 5.2: Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 4, Bài 5, Bài 6)
  * Đường dẫn: data/q-b04-b06.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  * Tự động lazy-load khi người dùng mở Drawer Bài tập hoặc Phòng thi Chương I–II.
  */
 (function () {
@@ -184,7 +184,7 @@
         "Thời gian làm việc của máy B gấp đôi máy A",
         "Hai máy mất thời gian làm việc bằng nhau",
         "Máy A luôn làm việc nhanh hơn máy B",
-        "Thời gian làm việc của máy B bằng một nửa thời gian của máy A"
+        "Thời gian máy B bằng một nửa máy A"
       ],
       "ans": 3,
       "exp": "Cùng công $A$, $t = \\frac{A}{\\mathcal{P}}$ tỉ lệ nghịch với công suất. Vì $\\mathcal{P}_B = 1000\\text{ W} = 2\\mathcal{P}_A$ nên $t_B = \\frac{1}{2}t_A$."
@@ -248,6 +248,81 @@
       ],
       "ans": 2,
       "exp": "$A = \\mathcal{P}t = 1500 \\cdot 240 = 360\\,000\\text{ J}$. $P = \\frac{A}{h} = \\frac{360\\,000}{12} = 30\\,000\\text{ N} \\Rightarrow m = 3000\\text{ kg} = 3\\text{ m}^3$."
+    },
+    {
+      "id": "b04_mc17",
+      "lessonId": "b04",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trên một động cơ ghi công suất $1500\\text{ W}$. Con số này có ý nghĩa là gì?",
+      "opts": [
+        "Động cơ chỉ hoạt động được đúng $1500$ giây",
+        "Mỗi giây động cơ thực hiện công bằng $1500\\text{ J}$",
+        "Lực kéo của động cơ bằng $1500\\text{ N}$",
+        "Động cơ thực hiện $1500\\text{ J}$ trong 1 giờ"
+      ],
+      "ans": 1,
+      "exp": "Công suất $1500\\text{ W} = 1500\\text{ J/s}$ nghĩa là thực hiện công $1500\\text{ J}$ trong mỗi giây."
+    },
+    {
+      "id": "b04_mc18",
+      "lessonId": "b04",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Một người dùng tay đẩy chiếc xe nôi đi được $10\\text{ m}$ với lực đẩy không đổi $30\\text{ N}$ cùng chiều chuyển động. Công cơ học của lực đẩy bằng bao nhiêu?",
+      "opts": [
+        "$150\\text{ J}$",
+        "$40\\text{ J}$",
+        "$300\\text{ J}$",
+        "$3\\text{ J}$"
+      ],
+      "ans": 2,
+      "exp": "$A = F\\cdot s = 30 \\cdot 10 = 300\\text{ J}$."
+    },
+    {
+      "id": "b04_mc19",
+      "lessonId": "b04",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một thang máy nâng đều hành khách có tổng trọng lượng $4000\\text{ N}$ lên cao $12\\text{ m}$ trong thời gian $16\\text{ s}$. Công suất của động cơ thang máy là bao nhiêu?",
+      "opts": [
+        "$3000\\text{ W}$",
+        "$2000\\text{ W}$",
+        "$6000\\text{ W}$",
+        "$48\\,000\\text{ W}$"
+      ],
+      "ans": 0,
+      "exp": "$A = 4000 \\cdot 12 = 48\\,000\\text{ J} \\Rightarrow \\mathcal{P} = 48\\,000 / 16 = 3000\\text{ W}$."
+    },
+    {
+      "id": "b04_mc20",
+      "lessonId": "b04",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong các trường hợp sau, trường hợp nào <strong>trọng lực</strong> đang thực hiện công cơ học khác $0$?",
+      "opts": [
+        "Học sinh xách xô nước đi đều trên sàn phẳng ngang",
+        "Quả táo rụng từ trên cành cây rơi xuống mặt đất",
+        "Quyển sách nằm yên trên mặt bàn",
+        "Xe ô tô chạy đều trên đường thẳng nằm ngang"
+      ],
+      "ans": 1,
+      "exp": "Khi quả táo rơi thẳng đứng, trọng lực cùng hướng dịch chuyển nên sinh công $A = Ph > 0$."
+    },
+    {
+      "id": "b04_mc21",
+      "lessonId": "b04",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một cần cẩu có công suất $5\\text{ kW}$ nâng đều vật nặng $1\\text{ tấn}$ ($P = 10\\,000\\text{ N}$) lên cao $15\\text{ m}$. Thời gian tối thiểu để hoàn thành công việc là bao nhiêu giây?",
+      "opts": [
+        "$3\\text{ s}$",
+        "$60\\text{ s}$",
+        "$30\\text{ s}$",
+        "$15\\text{ s}$"
+      ],
+      "ans": 2,
+      "exp": "$A = 10\\,000 \\cdot 15 = 150\\,000\\text{ J} \\Rightarrow t = \\frac{150\\,000}{5000} = 30\\text{ s}$."
     },
     {
       "id": "b04_tf01",
@@ -509,7 +584,7 @@
       "opts": [
         "Truyền thẳng không đổi phương trong mọi trường hợp",
         "Quay ngược hoàn toàn trở lại môi trường cũ",
-        "Gãy khúc (đổi phương) tại mặt phân cách giữa hai môi trường",
+        "Gãy khúc tại mặt phân cách giữa hai môi trường",
         "Tắt hẳn ngay tại mặt phân cách"
       ],
       "ans": 2,
@@ -598,7 +673,7 @@
       "lvl": "NB",
       "q": "Khi chiếu tia sáng <strong>vuông góc</strong> với mặt phân cách giữa không khí và nước ($i = 0^\\circ$) thì góc khúc xạ $r$ bằng bao nhiêu?",
       "opts": [
-        "$0^\\circ$ (tia sáng truyền thẳng)",
+        "$0^\\circ$",
         "$30^\\circ$",
         "$90^\\circ$",
         "$45^\\circ$"
@@ -630,7 +705,7 @@
       "opts": [
         "$r = 90^\\circ$",
         "$r = i$",
-        "$r < i$ (tia khúc xạ lệch lại gần pháp tuyến)",
+        "$r < i$",
         "$r > i$ (tia khúc xạ lệch ra xa pháp tuyến)"
       ],
       "ans": 2,
@@ -741,6 +816,81 @@
       ],
       "ans": 1,
       "exp": "$n_{21} = \\frac{n_2}{n_1} = \\frac{3/2}{4/3} = \\frac{9}{8} = 1,125$."
+    },
+    {
+      "id": "b05_mc17",
+      "lessonId": "b05",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Đại lượng nào sau đây <strong>không có đơn vị</strong> (là số không thứ nguyên) trong quang học?",
+      "opts": [
+        "Tốc độ ánh sáng $v$",
+        "Tiêu cự $f$",
+        "Chiết suất tuyệt đối $n$",
+        "Góc tới $i$"
+      ],
+      "ans": 2,
+      "exp": "Chiết suất $n = c/v$ là tỉ số giữa hai tốc độ cùng đơn vị nên không có đơn vị."
+    },
+    {
+      "id": "b05_mc18",
+      "lessonId": "b05",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi ánh sáng truyền từ chân không vào bất kì môi trường trong suốt nào (nước, thủy tinh, nhựa...), tốc độ truyền ánh sáng thay đổi thế nào?",
+      "opts": [
+        "Không bao giờ đổi",
+        "Luôn giảm đi ($v < c$)",
+        "Giảm về $0\\text{ m/s}$",
+        "Luôn tăng lên ($v > c$)"
+      ],
+      "ans": 1,
+      "exp": "Vì $n = c/v > 1$ trong mọi môi trường vật chất nên tốc độ ánh sáng $v = c/n$ luôn nhỏ hơn $c$."
+    },
+    {
+      "id": "b05_mc19",
+      "lessonId": "b05",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Chiếu một tia sáng từ không khí ($n_1 = 1$) vào môi trường nước ($n_2 = 1,333$) với góc tới $i = 30^\\circ$. Nhận xét nào sau đây đúng về góc khúc xạ $r$?",
+      "opts": [
+        "$0^\\circ < r < 30^\\circ$",
+        "$r = 30^\\circ$",
+        "$r = 0^\\circ$",
+        "$30^\\circ < r < 90^\\circ$"
+      ],
+      "ans": 0,
+      "exp": "Đi từ không khí vào nước ($n_1 < n_2$) thì tia khúc xạ lệch gần pháp tuyến nên $0^\\circ < r < i = 30^\\circ$."
+    },
+    {
+      "id": "b05_mc20",
+      "lessonId": "b05",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Chiếu một tia sáng truyền xiên góc từ không khí vào nước, biết góc hợp bởi tia tới và mặt nước bằng $50^\\circ$. Góc tới $i$ bằng bao nhiêu độ?",
+      "opts": [
+        "$50^\\circ$",
+        "$90^\\circ$",
+        "$40^\\circ$",
+        "$130^\\circ$"
+      ],
+      "ans": 2,
+      "exp": "Góc tới hợp với pháp tuyến (vuông góc mặt nước): $i = 90^\\circ - 50^\\circ = 40^\\circ$."
+    },
+    {
+      "id": "b05_mc21",
+      "lessonId": "b05",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Tốc độ ánh sáng trong một khối đá quý trong suốt đo được là $v = 1,5\\cdot 10^8\\text{ m/s}$ (biết $c = 3\\cdot 10^8\\text{ m/s}$). Chiết suất tuyệt đối của khối đá quý này bằng bao nhiêu?",
+      "opts": [
+        "$2,0$",
+        "$4,5$",
+        "$1,5$",
+        "$0,5$"
+      ],
+      "ans": 0,
+      "exp": "$n = \\frac{c}{v} = \\frac{3\\cdot 10^8}{1,5\\cdot 10^8} = 2,0$."
     },
     {
       "id": "b05_tf01",
@@ -999,7 +1149,7 @@
         "Toàn bộ tia sáng tới truyền thẳng sang môi trường thứ hai",
         "Một nửa tia sáng bị phản xạ, một nửa bị khúc xạ",
         "Ánh sáng bị hấp thụ hoàn toàn tại mặt phân cách",
-        "Toàn bộ tia sáng tới bị phản xạ trở lại môi trường ban đầu tại mặt phân cách, không còn tia khúc xạ"
+        "Toàn bộ tia tới phản xạ lại, không còn tia khúc xạ"
       ],
       "ans": 3,
       "exp": "Phản xạ toàn phần xảy ra khi toàn bộ chùm sáng tới bị hắt ngược lại môi trường thứ nhất, không có tia khúc xạ.",
@@ -1105,7 +1255,7 @@
       "opts": [
         "Sấm sét khi có giông",
         "Nhật thực toàn phần",
-        "Ảo ảnh vũng nước trên mặt đường nhựa nắng nóng hoặc sa mạc",
+        "Ảo ảnh vũng nước trên đường nhựa nắng nóng",
         "Cầu vồng sau cơn mưa"
       ],
       "ans": 2,
@@ -1148,7 +1298,7 @@
       "lvl": "TH",
       "q": "Khi tia sáng đi từ nước ra không khí với góc tới $i = 40^\\circ$ (nhỏ hơn $i_{th} = 48,6^\\circ$) thì sẽ quan sát thấy gì tại mặt nước?",
       "opts": [
-        "Có cả tia khúc xạ (rất sáng) và tia phản xạ một phần (mờ hơn)",
+        "Có cả tia khúc xạ và tia phản xạ một phần",
         "Không có tia phản xạ nào",
         "Chỉ có tia phản xạ toàn phần",
         "Tia sáng đi thẳng không lệch"
@@ -1166,7 +1316,7 @@
         "Vì trong lõi sợi quang có chứa chất dẫn điện bằng đồng",
         "Vì ánh sáng tự uốn cong theo từ trường Trái Đất",
         "Vì ánh sáng không thể đi qua lớp vỏ nhựa màu đen",
-        "Vì ánh sáng bị phản xạ toàn phần liên tiếp nhiều lần trên thành phân cách giữa lõi và vỏ"
+        "Ánh sáng phản xạ toàn phần liên tiếp trong lõi"
       ],
       "ans": 3,
       "exp": "Tia sáng gặp mặt phân cách lõi – vỏ dưới góc tới lớn hơn $i_{th}$ nên liên tục phản xạ toàn phần dọc theo chiều dài sợi cáp."
@@ -1179,7 +1329,7 @@
       "q": "Một viên kim cương lấp lánh rực rỡ hơn rất nhiều so với mảnh thủy tinh cùng hình dạng chủ yếu là do đâu?",
       "opts": [
         "Kim cương có chiết suất nhỏ hơn nước",
-        "Chiết suất kim cương rất lớn ($n \\approx 2,417$) nên góc tới hạn $i_{th}$ rất nhỏ ($\\approx 24,4^\\circ$), ánh sáng rất dễ phản xạ toàn phần nhiều lần bên trong",
+        "Chiết suất lớn, góc tới hạn nhỏ nên dễ PXTP nhiều lần",
         "Kim cương hấp thụ toàn bộ ánh sáng Mặt Trời",
         "Kim cương tự phát ra ánh sáng như bóng đèn"
       ],
@@ -1230,6 +1380,81 @@
       ],
       "ans": 1,
       "exp": "$\\sin i_{th} = \\frac{1,333}{1,5} \\approx 0,8887 \\Rightarrow i_{th} \\approx 62,7^\\circ$. Do đó chỉ $i = 65^\\circ > 62,7^\\circ$ mới xảy ra phản xạ toàn phần."
+    },
+    {
+      "id": "b06_mc17",
+      "lessonId": "b06",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi xảy ra hiện tượng phản xạ toàn phần tại mặt phân cách giữa hai môi trường trong suốt thì cường độ của tia khúc xạ bằng bao nhiêu?",
+      "opts": [
+        "Bằng $50\\%$ tia tới",
+        "Lớn gấp đôi tia tới",
+        "Bằng $100\\%$ tia tới",
+        "Bằng $0$"
+      ],
+      "ans": 3,
+      "exp": "Toàn bộ năng lượng chùm sáng tới bị phản xạ trở lại môi trường ban đầu nên không còn tia khúc xạ."
+    },
+    {
+      "id": "b06_mc18",
+      "lessonId": "b06",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong y học hiện đại, thiết bị nào sử dụng bó sợi cáp quang dựa trên hiện tượng phản xạ toàn phần để quan sát bên trong dạ dày, đại tràng?",
+      "opts": [
+        "Ống nội soi y học",
+        "Máy đo huyết áp cơ",
+        "Ống nghe tim phổi",
+        "Nhiệt kế thủy ngân"
+      ],
+      "ans": 0,
+      "exp": "Ống nội soi dùng bó sợi quang mềm dẫn ánh sáng chiếu sáng và truyền hình ảnh bên trong cơ thể ra ngoài."
+    },
+    {
+      "id": "b06_mc19",
+      "lessonId": "b06",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "So sánh hai môi trường nước ($n = 1,333$) và thủy tinh ($n = 1,50$) khi ánh sáng truyền ra không khí ($n_2 = 1$), môi trường nào có góc tới hạn $i_{th}$ nhỏ hơn?",
+      "opts": [
+        "Thủy tinh",
+        "Hai môi trường có $i_{th}$ bằng nhau",
+        "Cả hai đều có $i_{th} = 90^\\circ$",
+        "Nước có $i_{th}$ nhỏ hơn"
+      ],
+      "ans": 0,
+      "exp": "Từ $\\sin i_{th} = 1/n_1$, chiết suất $n_1$ càng lớn thì $i_{th}$ càng nhỏ."
+    },
+    {
+      "id": "b06_mc20",
+      "lessonId": "b06",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Chiếu tia sáng từ thủy tinh ($i_{th} \\approx 41,8^\\circ$) ra không khí với góc tới $i = 45^\\circ$. Góc phản xạ $i'$ bằng bao nhiêu?",
+      "opts": [
+        "$41,8^\\circ$",
+        "$0^\\circ$",
+        "$45^\\circ$",
+        "$90^\\circ$"
+      ],
+      "ans": 2,
+      "exp": "Vì $i = 45^\\circ > i_{th}$ nên xảy ra phản xạ toàn phần tuân theo định luật phản xạ ánh sáng: $i' = i = 45^\\circ$."
+    },
+    {
+      "id": "b06_mc21",
+      "lessonId": "b06",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Chiếu tia sáng từ một chất lỏng trong suốt ra không khí ($n_2 = 1$). Để góc tới hạn phản xạ toàn phần đúng bằng $60^\\circ$ thì chiết suất $n_1$ của chất lỏng phải gần nhất với giá trị nào?",
+      "opts": [
+        "$2,000$",
+        "$1,732$",
+        "$1,155$",
+        "$0,866$"
+      ],
+      "ans": 2,
+      "exp": "$n_1 = \\frac{1}{\\sin 60^\\circ} = \\frac{2}{\\sqrt{3}} \\approx 1,155$."
     },
     {
       "id": "b06_tf01",

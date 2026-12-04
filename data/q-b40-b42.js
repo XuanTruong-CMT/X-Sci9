@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 6 (Gói 5.14): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 40, Bài 41, Bài 42)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 6 (Gói 5.14): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 40, Bài 41, Bài 42)
  * Đường dẫn: data/q-b40-b42.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -29,7 +29,7 @@
       "q": "Trong bảng mã di truyền gồm $64$ bộ ba (codon), có bao nhiêu bộ ba thực sự <strong>mã hóa cho các amino acid</strong>?",
       "opts": [
         "Cả $64$ bộ ba",
-        "$61$ bộ ba (trừ 3 bộ ba kết thúc)",
+        "$61$ bộ ba",
         "$3$ bộ ba",
         "$20$ bộ ba"
       ],
@@ -91,7 +91,7 @@
       "opts": [
         "rRNA",
         "DNA mạch kép",
-        "tRNA (RNA vận chuyển)",
+        "tRNA",
         "Lipid màng"
       ],
       "ans": 2,
@@ -106,7 +106,7 @@
       "q": "Sơ đồ nào biểu diễn đúng <strong>dòng thông tin di truyền</strong> từ gene đến tính trạng?",
       "opts": [
         "$\\text{Tính trạng} \\to \\text{Protein} \\to \\text{mRNA} \\to \\text{DNA}$",
-        "$\\text{Gene (DNA)} \\xrightarrow{\\text{phiên mã}} \\text{mRNA} \\xrightarrow{\\text{dịch mã}} \\text{Protein} \\longrightarrow \\text{Tính trạng}$",
+        "$\\text{Gene (DNA)} \\to \\text{mRNA} \\to \\text{Protein} \\to \\text{Tính trạng}$",
         "$\\text{Protein} \\to \\text{mRNA} \\to \\text{Gene (DNA)} \\to \\text{Tính trạng}$",
         "$\\text{mRNA} \\to \\text{Gene (DNA)} \\to \\text{Tính trạng} \\to \\text{Protein}$"
       ],
@@ -152,7 +152,7 @@
       "q": "Khi ribosome trượt dọc trên mRNA và gặp bộ ba <strong><code>UAG</code></strong> thì điều gì sẽ xảy ra?",
       "opts": [
         "Chuỗi polypeptide được nhân đôi thành 2 chuỗi",
-        "Quá trình dịch mã dừng lại, ribosome tách khỏi mRNA và giải phóng chuỗi polypeptide",
+        "Dịch mã dừng, giải phóng chuỗi polypeptide",
         "tRNA mang Methionine tiếp tục gắn vào",
         "mRNA lập tức biến đổi ngược thành DNA"
       ],
@@ -169,7 +169,7 @@
         "Do tất cả các cá thể đều có trình tự DNA giống hệt nhau",
         "Do mỗi loài dùng một bảng mã di truyền hoàn toàn khác nhau",
         "Do các loài không có ribosome",
-        "Sự khác nhau về trình tự sắp xếp nucleotide trong gene $\\to$ khác trình tự mRNA $\\to$ khác cấu trúc protein $\\to$ biểu hiện kiểu hình khác nhau"
+        "Khác trình tự nu trên gene dẫn đến khác cấu trúc protein"
       ],
       "ans": 3,
       "exp": "Sự sai khác trình tự nucleotide trên gene dẫn đến sai khác trình tự amino acid trong protein và tạo nên sự đa dạng kiểu hình."
@@ -184,7 +184,7 @@
         "Không bao giờ chịu ảnh hưởng của môi trường",
         "Chỉ phụ thuộc vào khối lượng của nước",
         "Chỉ phụ thuộc duy nhất vào số lượng ribosome",
-        "Các yếu tố môi trường (nhiệt độ, ánh sáng, dinh dưỡng...)"
+        "Các yếu tố môi trường"
       ],
       "ans": 3,
       "exp": "Kiểu hình là kết quả của sự tương tác giữa kiểu gene và điều kiện môi trường (VD: hoa cẩm tú cầu đổi màu theo độ pH đất)."
@@ -199,7 +199,7 @@
         "Giảm tốc độ dịch mã xuống thấp nhất",
         "Tạo ra nhiều loại protein hoàn toàn khác nhau từ 1 mRNA",
         "Làm hỏng phân tử mRNA nhanh hơn",
-        "Tăng hiệu suất tổng hợp protein (tạo ra nhiều chuỗi polypeptide giống hệt nhau trong cùng một khoảng thời gian ngắn)"
+        "Tăng hiệu suất tổng hợp protein"
       ],
       "ans": 3,
       "exp": "Nhiều ribosome cùng trượt trên 1 mRNA giúp tế bào sản xuất nhanh một lượng lớn cùng loại protein cần thiết."
@@ -248,6 +248,81 @@
       ],
       "ans": 3,
       "exp": "Gồm 5 bộ ba: <code>AUG</code> (Met) – <code>GCU</code> (Ala) – <code>UUU</code> (Phe) – <code>GGA</code> (Gly) – <code>UAA</code> (Kết thúc, không mã hóa aa) $\\Rightarrow 4$ amino acid."
+    },
+    {
+      "id": "b40_mc17",
+      "lessonId": "b40",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong bảng mã di truyền, bộ ba <code>AUG</code> trên mRNA mang chức năng kép nào?",
+      "opts": [
+        "Không mã hóa cho amino acid nào",
+        "Vừa là mã mở đầu vừa mã hóa Methionine",
+        "Chỉ nằm trên phân tử DNA",
+        "Là mã kết thúc dịch mã"
+      ],
+      "ans": 1,
+      "exp": "<code>AUG</code> là codon mở đầu quá trình dịch mã, mã hóa amino acid Methionine."
+    },
+    {
+      "id": "b40_mc18",
+      "lessonId": "b40",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Đơn phân trực tiếp được các phân tử tRNA vận chuyển tới ribosome để lắp ghép tạo thành chuỗi polypeptide là gì?",
+      "opts": [
+        "Các nucleotide loại T",
+        "Các amino acid",
+        "Các phân tử tinh bột",
+        "Các nguyên tử sắt"
+      ],
+      "ans": 1,
+      "exp": "tRNA mang đặc hiệu từng loại amino acid đến ribosome khớp anticodon với codon trên mRNA."
+    },
+    {
+      "id": "b40_mc19",
+      "lessonId": "b40",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong quá trình dịch mã tổng hợp chuỗi polypeptide, liên kết hóa học nào nối các đơn phân amino acid liên tiếp lại với nhau tạo mạch dài?",
+      "opts": [
+        "Liên kết đôi C=C của alkene",
+        "Liên kết peptide",
+        "Liên kết hydrogen giữa A và T",
+        "Liên kết ion giữa kim loại và phi kim"
+      ],
+      "ans": 1,
+      "exp": "Các amino acid được nối nối tiếp nhau tại ribosome bằng liên kết peptide tạo chuỗi polypeptide."
+    },
+    {
+      "id": "b40_mc20",
+      "lessonId": "b40",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Cho một đoạn mRNA mã hóa gồm $300$ nucleotide (từ mã mở đầu đến hết mã kết thúc). Đoạn mRNA này gồm tất cả bao nhiêu bộ ba (codon)?",
+      "opts": [
+        "$900$ bộ ba",
+        "$150$ bộ ba",
+        "$300$ bộ ba",
+        "$100$ bộ ba"
+      ],
+      "ans": 3,
+      "exp": "Mỗi bộ ba gồm 3 nu liên tiếp $\\Rightarrow$ số bộ ba $= \\frac{300}{3} = 100$ bộ ba."
+    },
+    {
+      "id": "b40_mc21",
+      "lessonId": "b40",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một phân tử mRNA có $rN = 450$ nucleotide tiến hành dịch mã 1 lần tạo chuỗi polypeptide hoàn chỉnh (đã cắt bỏ amino acid mở đầu). Số amino acid trong phân tử protein hoàn chỉnh là bao nhiêu?",
+      "opts": [
+        "$149$ amino acid",
+        "$298$ amino acid",
+        "$150$ amino acid",
+        "$148$ amino acid"
+      ],
+      "ans": 3,
+      "exp": "Số bộ ba $= 450/3 = 150$. Trừ 1 mã kết thúc và 1 Met mở đầu $\\Rightarrow 150 - 2 = 148$ amino acid."
     },
     {
       "id": "b40_tf01",
@@ -503,7 +578,7 @@
       "lvl": "NB",
       "q": "<strong>Đột biến gene</strong> được định nghĩa là gì?",
       "opts": [
-        "Những biến đổi trong cấu trúc của gene, liên quan đến một hoặc một số cặp nucleotide",
+        "Biến đổi cấu trúc gene ở một hay vài cặp nu",
         "Sự thay đổi số lượng nhiễm sắc thể trong tế bào",
         "Quá trình phiên mã bình thường tạo mRNA",
         "Sự thay đổi kiểu hình tạm thời do thiếu ánh sáng mà không đổi DNA"
@@ -552,7 +627,7 @@
       "opts": [
         "Phân li, phân li độc lập và liên kết",
         "Mất đoạn NST, lặp đoạn NST và đảo đoạn NST",
-        "Mất 1 cặp nucleotide, thêm 1 cặp nucleotide và thay thế 1 cặp nucleotide",
+        "Mất, thêm và thay thế 1 cặp nucleotide",
         "Tam bội, tứ bội và lệch bội"
       ],
       "ans": 2,
@@ -595,7 +670,7 @@
       "lvl": "NB",
       "q": "<strong>Bệnh thiếu máu hồng cầu hình liềm</strong> ở người là ví dụ kinh điển của dạng đột biến điểm nào?",
       "opts": [
-        "Thay thế 1 cặp nucleotide (T–A thành A–T ở gene $\\beta$-globin làm đổi Glu thành Val)",
+        "Thay thế 1 cặp nucleotide",
         "Thêm 2 cặp nucleotide ở đầu gene",
         "Mất 100 cặp nucleotide",
         "Thừa 1 nhiễm sắc thể số 21"
@@ -610,7 +685,7 @@
       "lvl": "NB",
       "q": "Đa số đột biến gene phát sinh trong tự nhiên thường là gene lặn và có tính chất nào đối với bản thân sinh vật?",
       "opts": [
-        "Thường có hại (một số trung tính hoặc có lợi tùy điều kiện môi trường)",
+        "Thường có hại",
         "Luôn $100\\%$ có lợi cho mọi sinh vật",
         "Không bao giờ di truyền được cho đời sau",
         "Luôn làm tăng tuổi thọ sinh vật gấp đôi"
@@ -628,7 +703,7 @@
         "Thay thế 1 cặp nu luôn làm dịch khung đọc mã",
         "Thay thế 1 cặp nucleotide (chỉ ảnh hưởng tối đa 1 bộ ba)",
         "Cả ba dạng luôn ảnh hưởng nhẹ như nhau",
-        "Mất 1 cặp nucleotide hoặc thêm 1 cặp nucleotide (vì gây dịch toàn bộ khung đọc mã di truyền từ điểm đột biến trở về sau)"
+        "Mất 1 cặp nucleotide hoặc thêm 1 cặp nucleotide"
       ],
       "ans": 3,
       "exp": "Mất hoặc thêm 1 cặp nu làm lệch toàn bộ các bộ ba phía sau (đột biến dịch khung), biến đổi hàng loạt amino acid."
@@ -673,7 +748,7 @@
         "Vì đột biến thay thế không bao giờ được phiên mã sang mRNA",
         "Vì ribosome bỏ qua các bộ ba bị đột biến",
         "Vì gene không quy định protein",
-        "Do tính thoái hóa của mã di truyền: nhiều bộ ba khác nhau có thể cùng mã hóa cho một loại amino acid (đột biến đồng nghĩa)"
+        "Do nhiều bộ ba cùng mã hóa một loại amino acid"
       ],
       "ans": 3,
       "exp": "VD: Đổi <code>GCU</code> thành <code>GCC</code> thì cả hai bộ ba đều cùng mã hóa amino acid Alanine nên protein không đổi."
@@ -685,7 +760,7 @@
       "lvl": "TH",
       "q": "Vai trò tích cực quan trọng của đột biến gene trong <strong>chọn giống cây trồng</strong> (ví dụ giống lúa CM5, giống đậu tương đột biến DT84) là gì?",
       "opts": [
-        "Tạo ra các allele mới quy định đặc tính quý (chịu hạn, chịu mặn, năng suất cao, kháng sâu bệnh, ngắn ngày)",
+        "Tạo ra các allele mới quy định đặc tính quý",
         "Làm tất cả cây trồng ngừng sinh trưởng",
         "Loại bỏ hoàn toàn nước trong hạt lúa",
         "Thay thế hoàn toàn quá trình quang hợp"
@@ -733,10 +808,85 @@
         "Chỉ thay đổi duy nhất 1 amino acid ở vị trí cuối cùng",
         "Chuỗi polypeptide dài gấp đôi bình thường",
         "Chuỗi polypeptide không bị ảnh hưởng gì",
-        "Chuỗi polypeptide bị ngắn lại đột ngột (dừng dịch mã sớm ngay tại vị trí bộ ba thứ 3, chỉ còn 2 amino acid), thường làm mất hoàn toàn chức năng protein"
+        "Chuỗi polypeptide bị ngắn lại, thường mất chức năng"
       ],
       "ans": 3,
       "exp": "Tạo codon kết thúc sớm (<code>UAA</code>) gọi là đột biến vô nghĩa, làm chuỗi polypeptide bị cắt cụt và mất hoạt tính sinh học."
+    },
+    {
+      "id": "b41_mc17",
+      "lessonId": "b41",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Loại tác nhân nào sau đây thuộc nhóm <strong>tác nhân hóa học</strong> có thể gây phát sinh đột biến gene?",
+      "opts": [
+        "Thuốc trừ sâu độc hại, chất độc dioxin",
+        "Virus gây bệnh",
+        "Tia X và tia phóng xạ",
+        "Tia cực tím (UV)"
+      ],
+      "ans": 0,
+      "exp": "Hóa chất độc hại, thuốc bảo vệ thực vật, dioxin là tác nhân hóa học; tia UV/X là vật lí; virus là sinh học."
+    },
+    {
+      "id": "b41_mc18",
+      "lessonId": "b41",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi một gene bị đột biến <strong>mất 1 cặp A–T</strong> thì chiều dài của gene thay đổi như thế nào?",
+      "opts": [
+        "Tăng thêm $3,4\\text{ \\AA}$",
+        "Giảm đi $3,4\\text{ \\AA}$",
+        "Giảm đi $6,8\\text{ \\AA}$",
+        "Không thay đổi"
+      ],
+      "ans": 1,
+      "exp": "Mỗi cặp nu ứng với chiều dài $3,4\\text{ \\AA}$, nên mất 1 cặp nu làm chiều dài gene giảm $3,4\\text{ \\AA}$."
+    },
+    {
+      "id": "b41_mc19",
+      "lessonId": "b41",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi một gene bị đột biến <strong>thêm 1 cặp G–C</strong> thì tổng số nucleotide ($N$) và số liên kết hydrogen ($H$) của gene thay đổi thế nào?",
+      "opts": [
+        "$N$ giảm $2$ và $H$ giảm $3$",
+        "$N$ tăng thêm $2$ nucleotide và $H$ tăng thêm $3$ liên kết",
+        "$N$ tăng thêm $1$ nucleotide và $H$ tăng thêm $2$ liên kết",
+        "$N$ không đổi và $H$ tăng thêm $1$ liên kết"
+      ],
+      "ans": 1,
+      "exp": "Thêm 1 cặp G–C (gồm 2 nucleotide, nối bằng 3 LK H) làm $N$ tăng 2 và $H$ tăng 3."
+    },
+    {
+      "id": "b41_mc20",
+      "lessonId": "b41",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Dạng đột biến điểm nào sau đây làm <strong>thay đổi thành phần nucleotide nhưng giữ nguyên cả chiều dài lẫn số liên kết hydrogen</strong> của gene?",
+      "opts": [
+        "Thay thế 1 cặp A–T bằng 1 cặp T–A",
+        "Thêm 1 cặp G–C",
+        "Mất 1 cặp A–T",
+        "Thay thế 1 cặp A–T bằng 1 cặp G–C"
+      ],
+      "ans": 0,
+      "exp": "Đổi A–T thành T–A (hoặc G–C thành C–G) không đổi tổng số cặp nu và không đổi tổng số liên kết H."
+    },
+    {
+      "id": "b41_mc21",
+      "lessonId": "b41",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Vì sao một đột biến gene xảy ra trong <strong>tế bào da</strong> của người trưởng thành (do phơi nắng tia UV quá mức) thường <strong>không di truyền</strong> cho thế hệ con cái?",
+      "opts": [
+        "Vì tia UV chỉ đổi màu da mà không tác động lên DNA",
+        "Vì tế bào da ở người trưởng thành không chứa phân tử DNA",
+        "Vì mọi đột biến gene đều tự sửa chữa hoàn toàn sau 24 giờ",
+        "Vì đột biến tế bào sinh dưỡng không truyền qua giao tử"
+      ],
+      "ans": 3,
+      "exp": "Chỉ đột biến phát sinh trong tế bào sinh dục (hoặc tế bào mầm tạo giao tử) mới truyền qua thụ tinh cho thế hệ con."
     },
     {
       "id": "b41_tf01",
@@ -1029,7 +1179,7 @@
       "opts": [
         "4 phân tử RNA tách rời nhau",
         "3 chromatid xếp thành hình tròn",
-        "2 chromatid chị em giống hệt nhau gắn với nhau tại tâm động",
+        "2 chromatid chị em dính nhau tại tâm động",
         "Chỉ có 1 tâm động không có cánh NST"
       ],
       "ans": 2,
@@ -1043,7 +1193,7 @@
       "lvl": "NB",
       "q": "<strong>Bộ nhiễm sắc thể lưỡng bội ($2n$)</strong> có đặc điểm nào sau đây?",
       "opts": [
-        "Các NST tồn tại thành từng cặp tương đồng (1 chiếc từ bố, 1 chiếc từ mẹ), có trong tế bào sinh dưỡng",
+        "Các NST tồn tại thành từng cặp tương đồng, có trong tế bào sinh dưỡng",
         "Chỉ chứa 1 NST của mỗi cặp tương đồng, có trong giao tử",
         "Chỉ có ở vi khuẩn nhân sơ",
         "Không mang gene quy định tính trạng"
@@ -1058,7 +1208,7 @@
       "lvl": "NB",
       "q": "<strong>Bộ nhiễm sắc thể đơn bội ($n$)</strong> tồn tại trong loại tế bào nào của cơ thể sinh vật lưỡng bội?",
       "opts": [
-        "Trong giao tử (tinh trùng, tế bào trứng)",
+        "Trong giao tử",
         "Trong tế bào da và tế bào cơ",
         "Trong tế bào hợp tử",
         "Trong tế bào rễ và lá cây"
@@ -1121,7 +1271,7 @@
         "Cà chua và lúa nước thực chất là cùng một loài",
         "Số lượng $2n = 24$ chứng tỏ chúng không có tính đặc trưng của bộ NST",
         "Chúng có chung một bộ NST hoàn toàn giống hệt nhau",
-        "Chúng có bộ NST khác nhau vì khác nhau về hình dạng, kích thước và cấu trúc (trình tự gene) trên NST"
+        "Chúng có bộ NST khác nhau vì khác nhau về hình dạng, kích thước và cấu trúc trên NST"
       ],
       "ans": 3,
       "exp": "Bẫy SGK kinh điển: Tính đặc trưng của bộ NST mỗi loài thể hiện ở cả 3 yếu tố: SỐ LƯỢNG, HÌNH DẠNG và CẤU TRÚC (gene)."
@@ -1135,7 +1285,7 @@
       "opts": [
         "Con người có ít gene hơn gà",
         "Gà tiến hóa cao hơn con người",
-        "Số lượng NST nhiều hay ít KHÔNG phản ánh trình độ tiến hóa cao hay thấp của loài",
+        "Số lượng NST không phản ánh trình độ tiến hóa",
         "Bộ NST ở động vật luôn nhỏ hơn thực vật"
       ],
       "ans": 2,
@@ -1148,7 +1298,7 @@
       "lvl": "TH",
       "q": "Cặp <strong>nhiễm sắc thể tương đồng</strong> là cặp NST có đặc điểm nào sau đây?",
       "opts": [
-        "Gồm 2 NST giống nhau về hình dạng, kích thước (trừ cặp XY) và chứa các cặp allele tương ứng, 1 chiếc có nguồn gốc từ bố và 1 chiếc từ mẹ",
+        "Gồm 2 NST giống hình thái (1 từ bố, 1 từ mẹ)",
         "Cả 2 chiếc đều có nguồn gốc duy nhất từ mẹ",
         "Chỉ tồn tại trong tinh trùng và trứng",
         "Gồm 2 NST khác hẳn nhau về kích thước ở mọi cặp"
@@ -1163,7 +1313,7 @@
       "lvl": "TH",
       "q": "Tại sao trong nghiên cứu tế bào học, người ta thường quan sát và chụp ảnh bộ NST (lập nhiễm sắc thể đồ) ở <strong>kì giữa</strong> của quá trình phân bào?",
       "opts": [
-        "Vì ở kì giữa các NST đóng xoắn cực đại nên có hình dạng, kích thước đặc trưng và rõ nét nhất dưới kính hiển vi",
+        "Ở kì giữa NST đóng xoắn cực đại, rõ hình thái nhất",
         "Vì ở kì giữa số lượng NST tăng gấp 4 lần",
         "Vì ở kì giữa các NST duỗi xoắn hoàn toàn thành sợi mảnh",
         "Vì ở kì giữa màng nhân dày nhất"
@@ -1180,7 +1330,7 @@
       "opts": [
         "Các gene di chuyển ngẫu nhiên sang các NST khác mỗi ngày",
         "Gene chỉ nằm ở tâm động của NST",
-        "Mỗi NST mang rất nhiều gene xếp dọc theo chiều dài NST tại những vị trí xác định (locus)",
+        "Mỗi NST mang nhiều gene xếp dọc tại vị trí xác định",
         "Mỗi NST chỉ mang duy nhất 1 gene"
       ],
       "ans": 2,
@@ -1230,6 +1380,81 @@
       ],
       "ans": 1,
       "exp": "Mỗi NST kép có 1 tâm động và 2 chromatid $\\Rightarrow 46$ NST kép có $46$ tâm động và $46 \\cdot 2 = 92$ chromatid."
+    },
+    {
+      "id": "b42_mc17",
+      "lessonId": "b42",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Bộ nhiễm sắc thể lưỡng bội của <strong>Lúa nước</strong> và <strong>Cà chua</strong> cùng có số lượng là bao nhiêu?",
+      "opts": [
+        "$2n = 24$",
+        "$2n = 46$",
+        "$2n = 14$",
+        "$2n = 8$"
+      ],
+      "ans": 0,
+      "exp": "Cà chua và Lúa nước đều có $2n = 24$, nhưng khác nhau về hình dạng, kích thước và cấu trúc gene."
+    },
+    {
+      "id": "b42_mc18",
+      "lessonId": "b42",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Bộ phận nào trên nhiễm sắc thể kép kì giữa là điểm gắn kết hai chromatid chị em và là nơi đính vào sợi tơ của thoi phân bào?",
+      "opts": [
+        "Ribosome",
+        "Tâm động",
+        "Màng nhân",
+        "Lục lạp"
+      ],
+      "ans": 1,
+      "exp": "Tâm động gắn kết 2 chromatid chị em và giúp NST trượt về 2 cực tế bào khi phân bào."
+    },
+    {
+      "id": "b42_mc19",
+      "lessonId": "b42",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong một tế bào trứng (giao tử cái) bình thường của loài <strong>Ngô ($2n = 20$)</strong> có chứa bao nhiêu nhiễm sắc thể?",
+      "opts": [
+        "$20$ nhiễm sắc thể",
+        "$10$ nhiễm sắc thể",
+        "$40$ nhiễm sắc thể",
+        "$5$ nhiễm sắc thể"
+      ],
+      "ans": 1,
+      "exp": "Giao tử mang bộ NST đơn bội $n = 20/2 = 10$ NST."
+    },
+    {
+      "id": "b42_mc20",
+      "lessonId": "b42",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong tế bào sinh dưỡng của một loài sinh vật lưỡng bội, các cặp NST thường giống nhau ở hai giới được gọi là gì?",
+      "opts": [
+        "Thể cực",
+        "Giao tử đơn bội",
+        "Nhiễm sắc thể giới tính",
+        "Nhiễm sắc thể thường"
+      ],
+      "ans": 3,
+      "exp": "Tế bào sinh dưỡng gồm các cặp NST thường (giống nhau 2 giới) và cặp NST giới tính."
+    },
+    {
+      "id": "b42_mc21",
+      "lessonId": "b42",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong phòng thí nghiệm tế bào học, để quan sát rõ hình thái đặc trưng (hình hạt, hình que, chữ V) của bộ nhiễm sắc thể ở một loài cây trồng, cần chọn các tế bào đang ở vị trí mô và thời điểm nào?",
+      "opts": [
+        "Tế bào đỉnh sinh trưởng rễ đang ở kì giữa nguyên phân",
+        "Tế bào gỗ đã hóa bần ở vỏ thân cây già ngừng phân chia",
+        "Tế bào đang ở kì trung gian khi NST duỗi xoắn cực đại",
+        "Tế bào lá già đã rụng xuống đất khô héo nhiều ngày"
+      ],
+      "ans": 0,
+      "exp": "Đỉnh sinh trưởng rễ phân bào mạnh và kì giữa là lúc NST đóng xoắn cực đại, hiện rõ hình dạng nhất."
     },
     {
       "id": "b42_tf01",

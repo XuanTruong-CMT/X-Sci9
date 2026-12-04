@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 2 (Gói 5.6): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 16, Bài 17, Bài 18)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 2 (Gói 5.6): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 16, Bài 17, Bài 18)
  * Đường dẫn: data/q-b16-b18.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -46,7 +46,7 @@
         "Từ phản ứng phân hạch hạt nhân trong khí quyển",
         "Từ sự đóng băng của nước biển ở hai cực",
         "Từ việc con người đốt gỗ cây trồng thành than trong vài ngày",
-        "Từ xác động thực vật bị vùi lấp hàng trăm triệu năm dưới lòng đất ở nhiệt độ và áp suất cao"
+        "Xác sinh vật bị vùi lấp hàng trăm triệu năm"
       ],
       "ans": 3,
       "exp": "Nhiên liệu hóa thạch tích lũy năng lượng Mặt Trời cổ đại từ xác sinh vật phân hủy kị khí qua hàng trăm triệu năm."
@@ -105,7 +105,7 @@
       "opts": [
         "Có thể tự tái tạo lại chỉ sau vài ngày sử dụng",
         "Chi phí khai thác bằng 0",
-        "Sẵn có với trữ lượng khai thác công nghiệp lớn, dễ vận chuyển, dễ dự trữ và công nghệ sử dụng phổ biến",
+        "Trữ lượng công nghiệp sẵn có, dễ dự trữ và vận chuyển",
         "Hoàn toàn không gây phát thải khí nhà kính khi đốt"
       ],
       "ans": 2,
@@ -133,7 +133,7 @@
       "lvl": "TH",
       "q": "Chuỗi chuyển hóa năng lượng nào mô tả đúng <strong>vòng tuần hoàn nước</strong> dẫn tới hoạt động của nhà máy thủy điện?",
       "opts": [
-        "Quang năng Mặt Trời $\\to$ Nhiệt năng làm bốc hơi nước $\\to$ Thế năng mây/nước hồ cao $\\to$ Động năng nước chảy $\\to$ Điện năng",
+        "Quang năng $\\to$ Nhiệt $\\to$ Thế năng $\\to$ Động năng $\\to$ Điện",
         "Hóa năng của nước $\\to$ Nhiệt năng $\\to$ Điện năng",
         "Năng lượng hạt nhân $\\to$ Động năng nước $\\to$ Điện năng",
         "Điện năng $\\to$ Quang năng $\\to$ Thế năng nước"
@@ -150,7 +150,7 @@
       "q": "Vì sao năng lượng hóa thạch được xếp vào nhóm <strong>năng lượng không tái tạo</strong>?",
       "opts": [
         "Vì chúng không có nguồn gốc từ Mặt Trời",
-        "Vì thời gian hình thành kéo dài hàng trăm triệu năm, tốc độ tái tạo vô cùng chậm so với tốc độ khai thác của con người",
+        "Hình thành hàng trăm triệu năm, rất chậm so với tốc độ dùng",
         "Vì đốt cháy xong không thu lại được nhiệt năng",
         "Vì con người không thể khai thác được nữa"
       ],
@@ -181,7 +181,7 @@
       "opts": [
         "Thế năng của than $\\to$ Điện năng",
         "Điện năng $\\to$ Hóa năng của than",
-        "Hóa năng của than $\\to$ Nhiệt năng (đun hơi nước) $\\to$ Cơ năng (quay tuabin) $\\to$ Điện năng",
+        "Hóa năng $\\to$ Nhiệt năng $\\to$ Cơ năng $\\to$ Điện năng",
         "Quang năng $\\to$ Điện năng trực tiếp"
       ],
       "ans": 2,
@@ -195,7 +195,7 @@
       "q": "Trong chuỗi thức ăn: <em>Cỏ $\\to$ Thỏ $\\to$ Cáo</em>, năng lượng hóa học truyền từ mắt xích này sang mắt xích kế tiếp có đặc điểm gì?",
       "opts": [
         "Tăng dần gấp đôi sau mỗi mắt xích",
-        "Giảm dần qua mỗi bậc dinh dưỡng vì một phần năng lượng bị tiêu hao cho hô hấp, vận động và tỏa nhiệt",
+        "Giảm dần qua mỗi bậc do tiêu hao nhiệt và hô hấp",
         "Giữ nguyên $100\\%$ không bị thất thoát chút nào",
         "Không liên quan đến năng lượng Mặt Trời"
       ],
@@ -246,6 +246,81 @@
       ],
       "ans": 0,
       "exp": "Giá nhiên liệu hóa thạch chịu tác động trực tiếp từ chi phí khai thác (~50%), vận chuyển, chế biến, thuế phí và cung – cầu thị trường."
+    },
+    {
+      "id": "b16_mc17",
+      "lessonId": "b16",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Dạng nhiên liệu hóa thạch nào tồn tại ở <strong>thể khí</strong> trong điều kiện thường?",
+      "opts": [
+        "Nhựa đường",
+        "Than đá",
+        "Khí thiên nhiên",
+        "Dầu thô"
+      ],
+      "ans": 2,
+      "exp": "Ba nhiên liệu hóa thạch tương ứng 3 thể: than đá (rắn), dầu mỏ (lỏng), khí thiên nhiên (khí)."
+    },
+    {
+      "id": "b16_mc18",
+      "lessonId": "b16",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Quá trình đốt cháy nhiên liệu hóa thạch giải phóng trực tiếp dạng năng lượng nào từ hóa năng tích trữ bên trong?",
+      "opts": [
+        "Thế năng trọng trường",
+        "Nhiệt năng",
+        "Năng lượng hạt nhân",
+        "Năng lượng gió"
+      ],
+      "ans": 1,
+      "exp": "Phản ứng cháy chuyển hóa năng của nhiên liệu hóa thạch thành nhiệt năng."
+    },
+    {
+      "id": "b16_mc19",
+      "lessonId": "b16",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong vòng năng lượng trên Trái Đất, gió thổi trong khí quyển có nguồn gốc trực tiếp từ hiện tượng nào do Mặt Trời gây ra?",
+      "opts": [
+        "Mặt Trời đốt nóng không đều gây chênh lệch khí áp",
+        "Sức hút của Mặt Trăng kéo không khí",
+        "Sự đốt cháy than đá trong lòng đất",
+        "Cây xanh thổi ra gió khi quang hợp"
+      ],
+      "ans": 0,
+      "exp": "Sự hấp thụ nhiệt Mặt Trời không đều giữa các vùng tạo chênh lệch nhiệt độ và khí áp sinh ra gió."
+    },
+    {
+      "id": "b16_mc20",
+      "lessonId": "b16",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "So với đốt than đá, việc đốt <strong>khí thiên nhiên</strong> trong các nhà máy điện khí có ưu điểm môi trường nào nổi bật hơn?",
+      "opts": [
+        "Không cần oxygen để cháy",
+        "Hoàn toàn không phát thải khí $\\ce{CO2}$",
+        "Cháy sạch hơn, ít bụi mịn và khí $\\ce{SO2}$ hơn",
+        "Là nguồn năng lượng tái tạo vô tận"
+      ],
+      "ans": 2,
+      "exp": "Khí thiên nhiên vẫn là nhiên liệu hóa thạch và vẫn sinh $\\ce{CO2}$, nhưng sạch hơn than đá vì rất ít tạp chất S và tro bụi."
+    },
+    {
+      "id": "b16_mc21",
+      "lessonId": "b16",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Đốt cháy hoàn toàn $2\\text{ kg}$ than đá có năng suất tỏa nhiệt $27\\text{ MJ/kg}$ trong một lò hơi có hiệu suất $50\\%$. Nhiệt lượng có ích mà lò hơi thu được bằng bao nhiêu MJ?",
+      "opts": [
+        "$54\\text{ MJ}$",
+        "$108\\text{ MJ}$",
+        "$27\\text{ MJ}$",
+        "$13,5\\text{ MJ}$"
+      ],
+      "ans": 2,
+      "exp": "$Q_{\\text{tp}} = 2 \\cdot 27 = 54\\text{ MJ} \\Rightarrow Q_{\\text{ci}} = 54 \\cdot 50\\% = 27\\text{ MJ}$."
     },
     {
       "id": "b16_tf01",
@@ -498,7 +573,7 @@
       "q": "<strong>Năng lượng tái tạo</strong> là nguồn năng lượng có đặc điểm cốt lõi nào sau đây?",
       "opts": [
         "Chỉ sử dụng được duy nhất một lần rồi hết vĩnh viễn",
-        "Có khả năng tự bổ sung liên tục trong tự nhiên trong thời gian ngắn so với đời người",
+        "Tự bổ sung liên tục trong thời gian ngắn",
         "Luôn phát thải rất nhiều khí $\\ce{CO2}$ khi vận hành",
         "Chỉ khai thác được bằng cách đốt cháy than đá"
       ],
@@ -514,7 +589,7 @@
       "opts": [
         "Điện gió, than đá, khí đốt",
         "Pin Mặt Trời, xăng dầu, khí gas LPG",
-        "Năng lượng Mặt Trời, năng lượng gió, năng lượng sóng biển, thủy điện",
+        "Mặt Trời, gió, sóng biển, thủy điện",
         "Than đá, dầu mỏ, khí thiên nhiên"
       ],
       "ans": 2,
@@ -530,7 +605,7 @@
       "opts": [
         "Thế năng trọng trường $\\to$ Điện năng",
         "Năng lượng gió $\\to$ Điện năng",
-        "Quang năng (năng lượng ánh sáng Mặt Trời) $\\to$ Điện năng",
+        "Quang năng $\\to$ Điện năng",
         "Hóa năng $\\to$ Điện năng"
       ],
       "ans": 2,
@@ -561,7 +636,7 @@
         "Quang năng $\\to$ Điện năng",
         "Hóa năng của gió $\\to$ Nhiệt năng",
         "Thế năng $\\to$ Quang năng",
-        "Động năng của gió $\\to$ Cơ năng (quay cánh quạt/rôto) $\\to$ Điện năng"
+        "Động năng của gió $\\to$ Cơ năng $\\to$ Điện năng"
       ],
       "ans": 3,
       "exp": "Gió thổi làm quay cánh tuabin dẫn động máy phát điện: Động năng gió $\\to$ Điện năng."
@@ -621,7 +696,7 @@
         "Vì ngoài khơi không bao giờ có bão",
         "Vì tuabin ngoài khơi không cần máy phát điện",
         "Vì nước biển dẫn điện trực tiếp vào cánh quạt",
-        "Vì trên biển không có vật cản địa hình nên tốc độ gió mạnh hơn và thổi ổn định hơn"
+        "Không có vật cản địa hình nên gió mạnh, ổn định"
       ],
       "ans": 3,
       "exp": "Mặt biển trống trải ít ma sát địa hình nên gió mạnh, đều và ổn định hơn nhiều so với đất liền."
@@ -636,7 +711,7 @@
         "Phát thải nhiều khí $\\ce{CO2}$ hơn nhiệt điện than",
         "Không thể biến đổi thành dòng điện xoay chiều",
         "Nguồn gió và nắng sẽ cạn kiệt hoàn toàn sau 5 năm",
-        "Công suất phát phụ thuộc mạnh vào thời tiết, ngày đêm, mùa nên thiếu ổn định, cần hệ thống pin lưu trữ hoặc nguồn điện nền hỗ trợ"
+        "Phụ thuộc thời tiết và ngày đêm nên thiếu ổn định"
       ],
       "ans": 3,
       "exp": "Tính gián đoạn theo thời tiết/ngày đêm là thách thức lớn nhất, đòi hỏi kết hợp hệ thống lưu trữ năng lượng (BESS) và lưới điện thông minh."
@@ -649,7 +724,7 @@
       "q": "So sánh ưu điểm và hạn chế của <strong>thủy điện</strong>: nhận xét nào sau đây là chính xác?",
       "opts": [
         "Chỉ phát điện được vào ban đêm",
-        "Phát điện ổn định, không phát thải $\\ce{CO2}$ khi vận hành, nhưng xây đập lớn có thể ảnh hưởng hệ sinh thái sông và cần di dời dân cư vùng lòng hồ",
+        "Sạch, ổn định nhưng xây đập lớn ảnh hưởng hệ sinh thái",
         "Gây mưa acid rất nặng do xả khí $\\ce{SO2}$",
         "Hoàn toàn không tốn chi phí xây dựng ban đầu"
       ],
@@ -680,7 +755,7 @@
       "opts": [
         "Mở cửa tủ lạnh thật lâu để làm mát phòng",
         "Ủi quần áo từng chiếc một nhiều lần trong ngày thay vì ủi gộp một lượt",
-        "Tắt đèn, quạt khi ra khỏi phòng; tận dụng ánh sáng và thông gió tự nhiên; rút phích cắm thiết bị không dùng lâu ngày",
+        "Tắt đèn quạt khi ra ngoài, tận dụng ánh sáng tự nhiên",
         "Để máy tính và tivi ở chế độ chờ suốt cả tuần không tắt"
       ],
       "ans": 2,
@@ -730,6 +805,81 @@
       ],
       "ans": 0,
       "exp": "Công suất giảm được: $10 \\cdot (60 - 10) = 500\\text{ W} = 0,5\\text{ kW}$. Điện năng tiết kiệm 30 ngày: $0,5 \\cdot 4 \\cdot 30 = 60\\text{ kWh} \\Rightarrow$ tiết kiệm $60 \\cdot 2500 = 150\\,000\\text{ đồng}$."
+    },
+    {
+      "id": "b17_mc17",
+      "lessonId": "b17",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Nguồn năng lượng nào sau đây <strong>không phải</strong> là năng lượng tái tạo?",
+      "opts": [
+        "Năng lượng Mặt Trời",
+        "Năng lượng gió",
+        "Khí thiên nhiên hóa lỏng",
+        "Năng lượng sóng biển"
+      ],
+      "ans": 2,
+      "exp": "Khí thiên nhiên là nhiên liệu hóa thạch (không tái tạo)."
+    },
+    {
+      "id": "b17_mc18",
+      "lessonId": "b17",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Thiết bị gia đình nào sử dụng trực tiếp <strong>nhiệt năng Mặt Trời</strong> để đun nóng nước sinh hoạt mà không cần tốn điện lưới?",
+      "opts": [
+        "Bình nước nóng năng lượng Mặt Trời",
+        "Ấm đun nước siêu tốc",
+        "Bếp điện từ",
+        "Bình nóng lạnh dùng dây mayso"
+      ],
+      "ans": 0,
+      "exp": "Bình nước nóng năng lượng Mặt Trời hấp thụ trực tiếp bức xạ nhiệt Mặt Trời để làm nóng nước."
+    },
+    {
+      "id": "b17_mc19",
+      "lessonId": "b17",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Tại sao khi lắp đặt các tấm pin Mặt Trời áp mái ở Việt Nam (thuộc Bắc bán cầu), người ta thường đặt tấm pin nghiêng quay về hướng <strong>Nam</strong>?",
+      "opts": [
+        "Vì pin chỉ hoạt động khi đặt nghiêng về hướng Nam mới có điện xoay chiều",
+        "Vì hướng Nam luôn có nhiệt độ $0^\\circ\\text{C}$",
+        "Để đón lượng ánh sáng Mặt Trời chiếu gần vuông góc và nhiều giờ nắng nhất trong cả năm",
+        "Để tránh gió thổi từ hướng Bắc"
+      ],
+      "ans": 2,
+      "exp": "Ở Bắc bán cầu, Mặt Trời di chuyển chủ yếu ở nửa bầu trời phía Nam nên hướng Nam đón bức xạ trung bình năm lớn nhất."
+    },
+    {
+      "id": "b17_mc20",
+      "lessonId": "b17",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Biện pháp nào sau đây giúp sử dụng <strong>tủ lạnh</strong> trong gia đình tiết kiệm điện năng nhất?",
+      "opts": [
+        "Mở hé cửa tủ lạnh cho thoáng khí",
+        "Chỉnh độ lạnh ở mức cực đại suốt mùa đông",
+        "Đặt thoáng tường, không cất đồ nóng, hạn chế mở lâu",
+        "Đặt tủ lạnh sát cạnh bếp gas để tiết kiệm diện tích"
+      ],
+      "ans": 2,
+      "exp": "Giữ tủ lạnh tản nhiệt tốt và hạn chế thất thoát hơi lạnh giúp máy nén chạy ít hơn, giảm đáng kể điện năng tiêu thụ."
+    },
+    {
+      "id": "b17_mc21",
+      "lessonId": "b17",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một gia đình lắp $6$ tấm pin Mặt Trời công suất mỗi tấm $500\\text{ W}$, trung bình phát tương đương $4\\text{ giờ}$ nắng đỉnh mỗi ngày. Sản lượng điện gia đình tạo ra trong $1\\text{ tuần}$ ($7\\text{ ngày}$) bằng bao nhiêu kWh?",
+      "opts": [
+        "$42\\text{ kWh}$",
+        "$12\\text{ kWh}$",
+        "$84\\text{ kWh}$",
+        "$168\\text{ kWh}$"
+      ],
+      "ans": 2,
+      "exp": "Tổng công suất $= 6\\cdot 500 = 3000\\text{ W} = 3\\text{ kW}$. Sản lượng 7 ngày $= 3 \\cdot 4 \\cdot 7 = 84\\text{ kWh}$."
     },
     {
       "id": "b17_tf01",
@@ -1026,7 +1176,7 @@
         "Vonfram (W)",
         "Nhôm (Al)",
         "Sắt (Fe)",
-        "Thủy ngân (Hg)"
+        "Thủy ngân"
       ],
       "ans": 3,
       "exp": "Thủy ngân (Hg) là kim loại duy nhất ở thể lỏng ở nhiệt độ thường (dùng trong nhiệt kế thủy ngân)."
@@ -1039,7 +1189,7 @@
       "q": "Kim loại nào có <strong>nhiệt độ nóng chảy cao nhất</strong> ($3410^\\circ\\text{C}$) nên được dùng làm dây tóc bóng đèn sợi đốt?",
       "opts": [
         "Bạc (Ag)",
-        "Vonfram (W)",
+        "Vonfram",
         "Đồng (Cu)",
         "Chì (Pb)"
       ],
@@ -1115,7 +1265,7 @@
       "q": "Khi đốt nóng dây sắt lò xo rồi đưa vào bình chứa khí <strong>oxygen ($\\ce{O2}$)</strong>, sắt cháy sáng tạo thành oxide nào sau đây?",
       "opts": [
         "$\\ce{FeS}$",
-        "$\\ce{Fe3O4}$ (iron(II,III) oxide)",
+        "$\\ce{Fe3O4}$",
         "$\\ce{Fe(OH)2}$",
         "$\\ce{FeO}$"
       ],
@@ -1132,7 +1282,7 @@
         "Xuất hiện kết tủa màu trắng không tan",
         "Không có hiện tượng gì xảy ra",
         "Có bọt khí không màu thoát ra mãnh liệt",
-        "Có lớp kim loại đồng màu đỏ nâu bám ngoài đinh sắt, màu xanh lam của dung dịch nhạt dần"
+        "Lớp đồng đỏ bám ngoài đinh sắt, màu xanh nhạt dần"
       ],
       "ans": 3,
       "exp": "$\\ce{Fe + CuSO4 -> FeSO4 + Cu v}$: đồng màu đỏ nâu bám lên đinh sắt, dung dịch xanh lam nhạt dần chuyển sang lục nhạt."
@@ -1145,7 +1295,7 @@
       "q": "Cho một mẩu nhỏ kim loại <strong>Natri (Na)</strong> vào cốc nước có nhỏ vài giọt phenolphthalein. Hiện tượng đúng là:",
       "opts": [
         "Mẩu Na chìm xuống đáy cốc và không phản ứng",
-        "Mẩu Na nóng chảy chạy trên mặt nước, sủi bọt khí $\\ce{H2}$ mạnh, dung dịch chuyển sang màu hồng",
+        "Na chạy trên mặt nước, sủi $\\ce{H2}$, dd hóa hồng",
         "Dung dịch chuyển sang màu xanh tím",
         "Xuất hiện kết tủa màu đỏ nâu"
       ],
@@ -1160,7 +1310,7 @@
       "q": "Trong công nghiệp và đời sống, vì sao người ta thường dùng <strong>Đồng (Cu)</strong> làm lõi dây điện dân dụng thay vì dùng Bạc (Ag) dù Bạc dẫn điện tốt hơn?",
       "opts": [
         "Vì Đồng nhẹ hơn Bạc và không dẫn nhiệt",
-        "Vì Đồng dẫn điện rất tốt (chỉ sau Bạc) nhưng giá thành rẻ hơn và trữ lượng dồi dào hơn Bạc rất nhiều",
+        "Đồng dẫn điện tốt nhưng rẻ và phổ biến hơn Bạc",
         "Vì Bạc không kéo thành sợi được",
         "Vì Bạc tan ngay trong nước mưa"
       ],
@@ -1226,6 +1376,81 @@
       ],
       "ans": 1,
       "exp": "$n_{\\ce{CuSO4}} = 0,2 \\cdot 0,5 = 0,1\\text{ mol}$. PTHH: $\\ce{Zn + CuSO4 -> ZnSO4 + Cu v} \\Rightarrow n_{\\ce{Cu}} = 0,1\\text{ mol} \\Rightarrow m_{\\ce{Cu}} = 0,1 \\cdot 64 = 6,4\\text{ g}$."
+    },
+    {
+      "id": "b18_mc17",
+      "lessonId": "b18",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Nhờ tính chất vật lí chung nào mà nhôm (Al) và đồng (Cu) được dát thành lá mỏng hoặc kéo thành sợi mảnh dùng trong kĩ thuật?",
+      "opts": [
+        "Tính từ",
+        "Tính ánh kim",
+        "Tính giòn",
+        "Tính dẻo"
+      ],
+      "ans": 3,
+      "exp": "Kim loại có tính dẻo giúp dễ dàng dát mỏng, uốn cong và kéo sợi."
+    },
+    {
+      "id": "b18_mc18",
+      "lessonId": "b18",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Nhờ tính chất vật lí nổi bật nào mà hợp kim nhôm và inox được sử dụng rộng rãi để chế tạo xoong, nồi, chảo đun nấu?",
+      "opts": [
+        "Tính dẫn nhiệt tốt và bền",
+        "Tính cách nhiệt hoàn toàn",
+        "Tính dễ nóng chảy ở $50^\\circ\\text{C}$",
+        "Tính tan tốt trong nước sôi"
+      ],
+      "ans": 0,
+      "exp": "Kim loại dẫn nhiệt tốt giúp truyền nhiệt nhanh và đều khi đun nấu."
+    },
+    {
+      "id": "b18_mc19",
+      "lessonId": "b18",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi đốt cháy một dải kim loại Magie (Mg) trong khí oxygen ($\\ce{O2}$), hiện tượng quan sát được và sản phẩm tạo thành là:",
+      "opts": [
+        "Không cháy và tạo khí màu vàng lục",
+        "Cháy sáng chói, tạo bột màu trắng $\\ce{MgO}$",
+        "Tạo chất lỏng màu xanh lam",
+        "Tạo kết tủa đỏ nâu là $\\ce{Mg2O3}$"
+      ],
+      "ans": 1,
+      "exp": "PTHH: $\\ce{2Mg + O2 ->[t^\\circ] 2MgO}$ (chất rắn bột trắng)."
+    },
+    {
+      "id": "b18_mc20",
+      "lessonId": "b18",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Thả một mẩu dây nhôm (Al) đã cạo sạch lớp oxide vào ống nghiệm chứa dung dịch $\\ce{H2SO4}$ loãng. Hiện tượng xảy ra là:",
+      "opts": [
+        "Dây nhôm tan dần và sủi bọt khí $\\ce{H2}$",
+        "Xuất hiện kết tủa màu đỏ gạch",
+        "Không có hiện tượng gì",
+        "Dung dịch chuyển sang màu tím đậm"
+      ],
+      "ans": 0,
+      "exp": "PTHH: $\\ce{2Al + 3H2SO4 -> Al2(SO4)3 + 3H2 ^}$."
+    },
+    {
+      "id": "b18_mc21",
+      "lessonId": "b18",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một học sinh dùng giấy nhám đánh sạch bề mặt một mảnh nhôm rồi để ngoài không khí ẩm vài ngày thấy bề mặt mờ đi nhưng lõi nhôm bên trong không bị gỉ nát như sắt. Nguyên nhân là do:",
+      "opts": [
+        "Nhôm phản ứng với khí nitrogen tạo lớp bọc bằng nhựa",
+        "Nhôm đứng sau vàng trong dãy hoạt động hóa học",
+        "Màng $\\ce{Al2O3}$ bền chặt phủ kín bảo vệ lõi nhôm",
+        "Nhôm hoàn toàn không phản ứng với oxygen ở mọi nhiệt độ"
+      ],
+      "ans": 2,
+      "exp": "Nhôm tác dụng nhanh với $\\ce{O2}$ tạo màng $\\ce{Al2O3}$ rất mỏng, sít đặc bám chặt bảo vệ kim loại bên trong."
     },
     {
       "id": "b18_tf01",

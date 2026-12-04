@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 8 (Gói 5.17 — Final): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 49, Bài 50, Bài 51)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 8 (Gói 5.17 — Final): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 49, Bài 50, Bài 51)
  * Đường dẫn: data/q-b49-b51.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -15,7 +15,7 @@
       "opts": [
         "Quá trình tế bào phân chia tạo thành 2 tế bào con giống hệt nhau",
         "Sự thay đổi màu lá cây theo bốn mùa xuân – hạ – thu – đông",
-        "Quá trình biến đổi đặc điểm di truyền của quần thể sinh vật qua nhiều thế hệ, dẫn đến hình thành đặc điểm thích nghi và loài mới từ tổ tiên chung",
+        "Biến đổi vốn gene quần thể qua nhiều thế hệ tạo loài mới",
         "Sự lớn lên về kích thước của một cá thể sinh vật trong suốt vòng đời"
       ],
       "ans": 2,
@@ -45,7 +45,7 @@
       "opts": [
         "Sở thích thẩm mĩ của con người",
         "Nhu cầu thương mại thực phẩm",
-        "Đấu tranh sinh tồn với điều kiện môi trường tự nhiên, vật ăn thịt và dịch bệnh",
+        "Đấu tranh sinh tồn với môi trường, vật ăn thịt, dịch bệnh",
         "Sự can thiệp bằng kĩ thuật ghép cành của nhà nông"
       ],
       "ans": 2,
@@ -58,7 +58,7 @@
       "lvl": "NB",
       "q": "Ví dụ kinh điển nào sau đây minh họa cho kết quả của <strong>Chọn lọc nhân tạo</strong> trên thực vật (theo SGK KHTN 9)?",
       "opts": [
-        "Từ 1 loài cây mù tạc hoang dại (<em>Brassica oleracea</em>) con người chọn lọc tạo ra bắp cải, súp lơ trắng, bông cải xanh, su hào, cải xoăn",
+        "Từ cây mù tạc dại tạo ra bắp cải, súp lơ, su hào",
         "Cây xương rồng sa mạc biến lá thành gai giảm thoát hơi nước",
         "Sự hình thành các loài chim sẻ trên quần đảo Galápagos",
         "Quần thể bướm sâu đo bạch dương hóa đen ở vùng công nghiệp nước Anh"
@@ -74,7 +74,7 @@
       "q": "Ví dụ kinh điển nào sau đây minh họa cho tác động của <strong>Chọn lọc tự nhiên</strong> trong thời hiện đại?",
       "opts": [
         "Việc lai tạo giống hoa lan nhiều màu sắc sặc sỡ",
-        "Sự hóa đen của quần thể bướm sâu đo bạch dương (<em>Biston betularia</em>) ở vùng công nghiệp khói bụi nước Anh và sự xuất hiện vi khuẩn kháng kháng sinh",
+        "Bướm bạch dương hóa đen và vi khuẩn kháng kháng sinh",
         "Việc tạo giống gà siêu thịt và gà siêu trứng trong trang trại",
         "Việc tạo ra nhiều giống chó cảnh (chó Poodle, chó Chihuahua, chó Husky) từ loài sói hoang"
       ],
@@ -91,7 +91,7 @@
         "Các hóa thạch cổ đại dưới đáy biển",
         "Các loài sinh vật hoang dã sống trong rừng sâu",
         "Sự tuyệt chủng của tất cả các giống cây trồng",
-        "Các giống vật nuôi và cây trồng đa dạng thích nghi với nhu cầu của con người"
+        "Các giống vật nuôi, cây trồng đáp ứng nhu cầu người"
       ],
       "ans": 3,
       "exp": "CLNT tạo ra nhiều giống vật nuôi, cây trồng năng suất cao, phẩm chất tốt hoặc đáp ứng thị hiếu thẩm mĩ của con người."
@@ -104,7 +104,7 @@
       "q": "Kết quả của quá trình <strong>Chọn lọc tự nhiên</strong> diễn ra trong thời gian dài là:",
       "opts": [
         "Chỉ làm thay đổi màu sắc của từng cá thể riêng lẻ không di truyền",
-        "Hình thành các quần thể sinh vật mang đặc điểm thích nghi với môi trường sống và dần hình thành loài mới",
+        "Hình thành quần thể thích nghi và loài mới",
         "Tạo ra các giống vật nuôi không thể sống sót ngoài tự nhiên",
         "Giữ cho mọi quần thể sinh vật không bao giờ biến đổi qua hàng triệu năm"
       ],
@@ -137,7 +137,7 @@
         "Thuốc kháng sinh trực tiếp tạo ra đột biến kháng thuốc ở $100\\%$ vi khuẩn tiếp xúc với nó",
         "Vi khuẩn tự học cách chống lại thuốc rồi dạy lại cho thế hệ sau không cần gene",
         "Thuốc kháng sinh cung cấp chất dinh dưỡng giúp vi khuẩn lớn nhanh hơn",
-        "Các biến dị (đột biến) kháng thuốc vốn đã phát sinh ngẫu nhiên từ trước; kháng sinh đóng vai trò tác nhân CLTN tiêu diệt vi khuẩn nhạy cảm và giữ lại chủng kháng thuốc sinh sôi mạnh"
+        "Đột biến kháng có sẵn ngẫu nhiên; kháng sinh chọn giữ lại"
       ],
       "ans": 3,
       "exp": "Bẫy SGK kinh điển: Kháng sinh KHÔNG tạo ra đột biến kháng thuốc; kháng sinh chỉ chọn lọc giữ lại các vi khuẩn đã có sẵn đột biến kháng thuốc!"
@@ -152,7 +152,7 @@
         "Khói bụi bám lên cánh làm bướm trắng biến thành bướm đen và di truyền vết bẩn cho con",
         "Bướm trắng tự đổi màu gene thành bướm đen để trốn chim",
         "Chim ăn sâu đột ngột ngừng ăn bướm",
-        "Chim ăn sâu dễ phát hiện và ăn thịt bướm cánh sáng trên nền thân cây đen, còn bướm cánh đen được ngụy trang tốt hơn nên sống sót và sinh sản nhiều hơn"
+        "Bướm cánh đen ngụy trang tốt hơn trên thân cây đen"
       ],
       "ans": 3,
       "exp": "CLTN thông qua vật ăn thịt (chim) đã loại bỏ mạnh kiểu hình kém ngụy trang (cánh sáng) và giữ lại kiểu hình thích nghi (cánh đen)."
@@ -182,7 +182,7 @@
         "Vì chúng không có DNA trong tế bào",
         "Vì chúng không cần oxygen để hô hấp",
         "Vì CLNT làm chúng bất tử không cần thức ăn",
-        "Vì các đặc điểm được con người chọn lọc có lợi cho nhu cầu con người nhưng thường bất lợi cho khả năng tự kiếm ăn, chạy trốn kẻ thù và sinh tồn ngoài tự nhiên"
+        "Đặc điểm con người chọn thường bất lợi ngoài tự nhiên"
       ],
       "ans": 3,
       "exp": "Đặc điểm có lợi cho con người (ngực gà quá nặng, thân mềm ngon...) thường lại là điểm yếu trước động vật ăn thịt và khắc nghiệt tự nhiên."
@@ -196,7 +196,7 @@
       "opts": [
         "CLNT kéo dài hàng tỉ năm",
         "CLTN luôn nhanh hơn CLNT gấp 1000 lần",
-        "CLNT thường diễn ra nhanh hơn (từ vài chục đến vài trăm năm) do có chủ đích của con người; CLTN thường diễn ra lâu dài qua hàng nghìn đến hàng triệu năm",
+        "CLNT diễn ra nhanh do có chủ đích, CLTN rất lâu dài",
         "Cả hai đều kết thúc chỉ sau 1 thế hệ"
       ],
       "ans": 2,
@@ -211,7 +211,7 @@
       "opts": [
         "Vì vi khuẩn sẽ ngừng phân bào khi hết thuốc",
         "Để tiêu thụ hết lượng thuốc đã mua tránh lãng phí",
-        "Nếu ngừng thuốc sớm, những vi khuẩn có sức đề kháng trung bình/khá chưa bị tiêu diệt hết sẽ sống sót, sinh sôi và tích lũy thêm đột biến tạo thành chủng vi khuẩn đa kháng thuốc nguy hiểm",
+        "Vi khuẩn còn sót dễ sống sót thành chủng đa kháng thuốc",
         "Vì uống thiếu ngày thuốc kháng sinh sẽ biến thành đường glucose"
       ],
       "ans": 2,
@@ -227,7 +227,7 @@
         "Hình dạng mỏ không thay đổi gì vì tất cả ăn chung một kiểu",
         "Tất cả chim sẻ đều có mỏ dẹt giống vịt",
         "Tất cả chim sẻ đều mất hẳn mỏ",
-        "Một dạng có mỏ to, dày, khỏe để cắn vỡ hạt cứng và một dạng có mỏ nhỏ, dài, nhọn để gắp sâu bọ trong kẽ vỏ cây"
+        "Dạng mỏ to cắn hạt cứng và dạng mỏ nhọn gắp sâu"
       ],
       "ans": 3,
       "exp": "Áp lực khai thác các ổ sinh thái thức ăn khác nhau dẫn đến phân li tính trạng mỏ dưới tác động của CLTN (chim sẻ Darwin ở Galápagos)."
@@ -242,10 +242,85 @@
         "$1000$ cá thể",
         "$10$ cá thể",
         "$990$ cá thể",
-        "$100$ cá thể (chiếm $100\\%$ quần thể sâu sống sót)"
+        "$100$ cá thể"
       ],
       "ans": 3,
       "exp": "Số sâu kháng thuốc sống sót sau phun $= 1000 \\cdot 1\\% = 10$ con $\\Rightarrow$ thế hệ sau tăng lên $10 \\cdot 10 = 100$ con (chiếm trọn quần thể kháng thuốc)."
+    },
+    {
+      "id": "b49_mc17",
+      "lessonId": "b49",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Từ một loài sói hoang dại ban đầu, qua hàng nghìn năm con người đã chọn lọc tạo ra hàng trăm giống chó khác nhau (chó Chihuahua, chó Poodle, chó Becgie, chó Husky...). Đây là kết quả của hình thức chọn lọc nào?",
+      "opts": [
+        "Tiến hóa hóa học",
+        "Chọn lọc tự nhiên",
+        "Chọn lọc nhân tạo",
+        "Giao phối ngẫu nhiên"
+      ],
+      "ans": 2,
+      "exp": "Con người chọn giữ các biến dị phù hợp với nhu cầu (canh nhà, kéo xe, làm cảnh) là Chọn lọc nhân tạo."
+    },
+    {
+      "id": "b49_mc18",
+      "lessonId": "b49",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong Chọn lọc tự nhiên, những cá thể sinh vật mang biến dị <strong>thích nghi tốt hơn</strong> với môi trường sống sẽ có ưu thế nào?",
+      "opts": [
+        "Tự biến thành loài thực vật",
+        "Không cần thức ăn và nước uống",
+        "Sống sót nhiều hơn và để lại nhiều con cháu hơn",
+        "Ngừng sinh sản để giữ nguyên số lượng"
+      ],
+      "ans": 2,
+      "exp": "CLTN làm tăng dần tỉ lệ các cá thể thích nghi thông qua khả năng sống sót và sinh sản ưu thế."
+    },
+    {
+      "id": "b49_mc19",
+      "lessonId": "b49",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi so sánh cây <strong>su hào</strong> và cây <strong>súp lơ trắng</strong> (cùng chọn lọc từ loài mù tạc dại <em>Brassica oleracea</em>), con người đã tiến hành chọn lọc nhân tạo trên hai bộ phận nào tương ứng?",
+      "opts": [
+        "Cả hai đều chọn lọc bộ rễ chính",
+        "Su hào chọn thân củ; Súp lơ chọn cụm hoa non",
+        "Su hào chọn lọc hạt; Súp lơ chọn lọc rễ phụ",
+        "Cả hai đều là kết quả của chọn lọc tự nhiên"
+      ],
+      "ans": 1,
+      "exp": "Tùy nhu cầu ẩm thực, con người chọn giữ các biến dị trên những bộ phận khác nhau của cây mù tạc dại."
+    },
+    {
+      "id": "b49_mc20",
+      "lessonId": "b49",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Tại sao khi bị cảm cúm thông thường do <strong>virus</strong> gây ra, bác sĩ khuyên <strong>không được tự ý uống thuốc kháng sinh</strong>?",
+      "opts": [
+        "Vì kháng sinh chỉ dùng cho thực vật",
+        "Vì virus sẽ ăn hết thuốc kháng sinh",
+        "Kháng sinh chỉ diệt vi khuẩn, tự ý uống gây kháng thuốc",
+        "Vì kháng sinh làm virus lớn gấp 10 lần"
+      ],
+      "ans": 2,
+      "exp": "Lạm dụng kháng sinh cho bệnh do virus là một trong những nguyên nhân hàng đầu làm bùng phát vi khuẩn kháng thuốc."
+    },
+    {
+      "id": "b49_mc21",
+      "lessonId": "b49",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong một rừng cây bạch dương chưa bị ô nhiễm (thân cây sáng màu), người ta thả $100$ con bướm cánh sáng và $100$ con bướm cánh đen của loài <em>Biston betularia</em>. Sau một thời gian chịu áp lực săn mồi của chim ăn sâu, tỉ lệ sống sót sẽ có xu hướng nào?",
+      "opts": [
+        "Bướm cánh đen lập tức đổi màu cánh sang trắng",
+        "Bướm cánh đen sống sót cao hơn",
+        "Cả hai dạng có tỉ lệ sống sót luôn bằng nhau",
+        "Bướm cánh sáng sống sót với tỉ lệ cao hơn hẳn bướm cánh đen"
+      ],
+      "ans": 3,
+      "exp": "Trên nền thân cây sáng, bướm cánh đen lộ rõ nên dễ bị chim ăn thịt hơn, còn bướm cánh sáng được ngụy trang tốt hơn."
     },
     {
       "id": "b49_tf01",
@@ -505,7 +580,7 @@
       "lvl": "NB",
       "q": "Theo quan điểm của <strong>Lamarck (1809)</strong> khi giải thích sự hình thành loài hươu cao cổ, điểm <strong>sai lầm cốt lõi</strong> trong học thuyết của ông là gì?",
       "opts": [
-        "Cho rằng sinh vật chủ động biến đổi cơ quan do thói quen (rướn cổ ăn lá cao) và di truyền trực tiếp đặc điểm tập nhiễm đó cho đời sau",
+        "Cho rằng đặc điểm tập nhiễm di truyền cho đời sau",
         "Giải thích dựa trên chọn lọc tự nhiên đào thải con cổ ngắn",
         "Cho rằng mọi loài sinh vật không bao giờ biến đổi",
         "Thừa nhận vai trò của đột biến phân tử DNA"
@@ -522,7 +597,7 @@
       "opts": [
         "Hươu bố mẹ cố vươn cổ lên cao làm cổ dài ra rồi truyền trực tiếp cho con",
         "Hươu cao cổ được tạo ra nhờ chọn lọc nhân tạo",
-        "Trong quần thể vốn có sẵn biến dị cá thể vô hướng (con cổ dài, con cổ ngắn); khi lá thấp cạn dần, CLTN giữ lại con cổ dài sống sót, sinh sản nhiều hơn và đào thải con cổ ngắn",
+        "CLTN giữ lại cá thể cổ dài có sẵn, đào thải cổ ngắn",
         "Thức ăn trên cành cao tự động làm biến đổi DNA của tất cả các con hươu cùng lúc"
       ],
       "ans": 2,
@@ -567,7 +642,7 @@
       "opts": [
         "Nhiệt độ, ánh sáng, độ ẩm, gió và đất",
         "Chỉ có duy nhất chọn lọc tự nhiên và đột biến",
-        "Đột biến, di – nhập gene, chọn lọc tự nhiên, yếu tố ngẫu nhiên và giao phối không ngẫu nhiên",
+        "Đột biến, di–nhập gene, CLTN, ngẫu nhiên, GP không ngẫu nhiên",
         "Nguyên phân, giảm phân, thụ tinh, quang hợp và hô hấp"
       ],
       "ans": 2,
@@ -582,7 +657,7 @@
       "q": "Nhân tố tiến hóa nào tạo ra các allele mới, cung cấp <strong>nguồn nguyên liệu sơ cấp</strong> cho quá trình tiến hóa?",
       "opts": [
         "Chọn lọc tự nhiên",
-        "Đột biến (chủ yếu là đột biến gene)",
+        "Đột biến",
         "Giao phối không ngẫu nhiên",
         "Yếu tố ngẫu nhiên"
       ],
@@ -612,7 +687,7 @@
       "q": "<strong>Tiến hóa lớn</strong> là quá trình tiến hóa diễn ra trên quy mô lớn và thời gian địa chất rất dài, kết quả hình thành các đơn vị phân loại nào?",
       "opts": [
         "Chỉ hình thành các giống cây trồng mới",
-        "Các đơn vị phân loại trên loài (chi, họ, bộ, lớp, ngành, giới)",
+        "Các đơn vị phân loại trên loài",
         "Chỉ biến đổi 1 allele trong 1 thế hệ",
         "Chỉ diễn ra trong phòng thí nghiệm"
       ],
@@ -627,7 +702,7 @@
       "q": "Trong 5 nhân tố tiến hóa, nhân tố nào <strong>không làm thay đổi tần số allele</strong> của quần thể mà chỉ làm thay đổi thành phần kiểu gene (tăng dần tỉ lệ đồng hợp, giảm dần tỉ lệ dị hợp)?",
       "opts": [
         "Yếu tố ngẫu nhiên",
-        "Giao phối không ngẫu nhiên (tự thụ phấn, giao phối cận huyết)",
+        "Giao phối không ngẫu nhiên",
         "Di – nhập gene",
         "Chọn lọc tự nhiên"
       ],
@@ -642,7 +717,7 @@
       "q": "<strong>Chọn lọc tự nhiên</strong> tác động trực tiếp lên cấp độ nào của cơ thể sinh vật và gián tiếp làm biến đổi điều gì của quần thể?",
       "opts": [
         "Không làm thay đổi tần số allele của quần thể",
-        "Tác động trực tiếp lên KIỂU HÌNH, từ đó gián tiếp làm biến đổi tần số allele và thành phần kiểu gene của quần thể",
+        "Trực tiếp lên KIỂU HÌNH, gián tiếp đổi tần số allele",
         "Tác động trực tiếp lên kiểu gene mà không liên quan đến kiểu hình",
         "Tác động trực tiếp lên từng cặp nucleotide của DNA"
       ],
@@ -656,7 +731,7 @@
       "lvl": "TH",
       "q": "Nhân tố tiến hóa nào có thể làm thay đổi <strong>đột ngột, vô hướng</strong> tần số allele của một quần thể (đặc biệt mạnh ở quần thể có kích thước nhỏ) và thậm chí có thể loại bỏ hoàn toàn một allele <strong>có lợi</strong> ra khỏi quần thể?",
       "opts": [
-        "Các yếu tố ngẫu nhiên (bão lũ, cháy rừng, dịch bệnh, động đất — phiêu bạt di truyền)",
+        "Các yếu tố ngẫu nhiên",
         "Đột biến gene",
         "Chọn lọc tự nhiên",
         "Giao phối không ngẫu nhiên"
@@ -674,7 +749,7 @@
         "Tiến hóa hóa học",
         "Đột biến NST",
         "Giao phối cận huyết",
-        "Di – nhập gene (dòng gene)"
+        "Di – nhập gene"
       ],
       "ans": 3,
       "exp": "Di – nhập gene có thể mang đến các allele mới làm phong phú vốn gene hoặc mang đi các allele làm thay đổi nhanh tần số allele."
@@ -687,7 +762,7 @@
       "q": "Tại sao trong Thuyết tiến hóa tổng hợp hiện đại, <strong>đột biến gene</strong> lại có vai trò quan trọng hơn đột biến NST trong việc cung cấp nguồn nguyên liệu sơ cấp cho tiến hóa?",
       "opts": [
         "Vì đột biến NST không làm thay đổi DNA",
-        "Vì đột biến gene phổ biến hơn, ít ảnh hưởng nghiêm trọng tới sức sống và khả năng sinh sản của sinh vật hơn so với đột biến NST",
+        "Đột biến gene phổ biến và ít gây chết hơn đột biến NST",
         "Vì đột biến gene luôn $100\\%$ là allele trội có lợi",
         "Vì đột biến NST không bao giờ xảy ra trong tự nhiên"
       ],
@@ -701,7 +776,7 @@
       "lvl": "VD",
       "q": "Một quần thể thực vật tự thụ phấn ban đầu có thành phần kiểu gene là $100\\%\\; Aa$ (tần số allele $A = 0,5$ và $a = 0,5$). Sau $1$ thế hệ tự thụ phấn (giao phối không ngẫu nhiên), thành phần kiểu gene và tần số allele của quần thể lần lượt là:",
       "opts": [
-        "$0,25AA : 0,50Aa : 0,25aa$; tần số allele vẫn là $A = 0,5,\\; a = 0,5$",
+        "$0,25AA : 0,50Aa : 0,25aa$; $A = 0,5,\\; a = 0,5$",
         "$0,50AA : 0,50aa$; tần số $A = 0,75,\\; a = 0,25$",
         "$100\\%\\; Aa$; tần số $A = 0,5,\\; a = 0,5$",
         "$0,75AA : 0,25aa$; tần số $A = 0,75,\\; a = 0,25$"
@@ -717,7 +792,7 @@
       "q": "Một vụ cháy rừng lớn đã thiêu rụi $90\\%$ số cá thể của một quần thể sóc nhỏ sống trên một ngọn đồi biệt lập, khiến allele quy định màu lông xám (vốn rất có lợi trong ngụy trang) bị biến mất hoàn toàn khỏi quần thể. Nhân tố tiến hóa nào đã gây ra hiện tượng này?",
       "opts": [
         "Đột biến",
-        "Các yếu tố ngẫu nhiên (phiêu bạt di truyền)",
+        "Các yếu tố ngẫu nhiên",
         "Giao phối không ngẫu nhiên",
         "Chọn lọc tự nhiên"
       ],
@@ -738,6 +813,81 @@
       ],
       "ans": 3,
       "exp": "Tổng số allele $= 200$. Số allele $A = 40\\cdot 2 + 40 = 120 \\Rightarrow p(A) = 120/200 = 0,6$; $q(a) = 1 - 0,6 = 0,4$."
+    },
+    {
+      "id": "b50_mc17",
+      "lessonId": "b50",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Tác phẩm kinh điển <em>'Nguồn gốc các loài'</em> (1859) trình bày học thuyết tiến hóa bằng Chọn lọc tự nhiên là của nhà bác học nào?",
+      "opts": [
+        "Stanley Miller",
+        "Jean-Baptiste Lamarck",
+        "Gregor Mendel",
+        "Charles Darwin"
+      ],
+      "ans": 3,
+      "exp": "Charles Darwin công bố tác phẩm 'Nguồn gốc các loài' năm 1859."
+    },
+    {
+      "id": "b50_mc18",
+      "lessonId": "b50",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong thuyết tiến hóa tổng hợp hiện đại, quá trình giao phối (sinh sản hữu tính) tạo ra nguồn nguyên liệu nào cho tiến hóa?",
+      "opts": [
+        "Biến dị tổ hợp",
+        "Không tạo ra biến dị nào",
+        "Chỉ tạo ra đột biến mới",
+        "Làm biến mất toàn bộ allele"
+      ],
+      "ans": 0,
+      "exp": "Đột biến tạo allele mới (nguyên liệu sơ cấp), giao phối tổ hợp lại các allele tạo biến dị tổ hợp (nguyên liệu thứ cấp)."
+    },
+    {
+      "id": "b50_mc19",
+      "lessonId": "b50",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Nhân tố tiến hóa nào có thể làm <strong>phong phú thêm vốn gene</strong> của một quần thể nhờ mang đến những allele hoàn toàn mới từ quần thể khác cùng loài?",
+      "opts": [
+        "Chỉ có chọn lọc đào thải",
+        "Yếu tố ngẫu nhiên (thiên tai)",
+        "Giao phối cận huyết",
+        "Di – nhập gene"
+      ],
+      "ans": 3,
+      "exp": "Nhập gene đưa thêm allele mới từ quần thể khác tới làm tăng sự đa dạng di truyền của quần thể nhận."
+    },
+    {
+      "id": "b50_mc20",
+      "lessonId": "b50",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một quần thể động vật nhỏ sống trên đảo bị dịch bệnh quét qua làm chết ngẫu nhiên $85\\%$ số cá thể, dẫn đến tần số các allele thay đổi đột ngột không theo hướng thích nghi. Đây là tác động của nhân tố tiến hóa nào?",
+      "opts": [
+        "Chọn lọc tự nhiên",
+        "Đột biến điểm",
+        "Giao phối không ngẫu nhiên",
+        "Các yếu tố ngẫu nhiên"
+      ],
+      "ans": 3,
+      "exp": "Dịch bệnh/thiên tai quét ngẫu nhiên trên quần thể nhỏ làm đổi đột ngột, vô hướng tần số allele là tác động của yếu tố ngẫu nhiên."
+    },
+    {
+      "id": "b50_mc21",
+      "lessonId": "b50",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một khu rừng nhiệt đới bị chia cắt bởi một con sông lớn chảy xiết mới hình thành, làm quần thể côn trùng cánh ngắn bị tách thành hai nhóm biệt lập không còn giao phối với nhau. Qua thời gian rất dài dưới tác động của đột biến và chọn lọc tự nhiên, điều gì có thể xảy ra?",
+      "opts": [
+        "Hai quần thể tích lũy sai khác vốn gene dần tạo loài mới",
+        "Cả hai quần thể lập tức mọc cánh dài bay qua sông ngay sau đó",
+        "Tần số allele của hai quần thể luôn giữ giống hệt nhau mãi mãi",
+        "Cả hai quần thể ngừng hoàn toàn quá trình đột biến tự phát"
+      ],
+      "ans": 0,
+      "exp": "Cách li địa lí kết hợp đột biến và chọn lọc tự nhiên khác nhau ở hai môi trường dần làm phân hóa vốn gene, dẫn tới tiến hóa nhỏ hình thành loài mới."
     },
     {
       "id": "b50_tf01",
@@ -1011,7 +1161,7 @@
       "opts": [
         "Từ tế bào nhân thực biến đổi thành tế bào nhân sơ",
         "Từ loài vượn người tiến hóa thành loài người hiện đại",
-        "Từ các chất vô cơ hình thành các hợp chất hữu cơ đơn giản rồi trùng ngưng tạo các đại phân tử hữu cơ (protein, nucleic acid)",
+        "Chất vô cơ $\\to$ hữu cơ đơn giản $\\to$ đại phân tử",
         "Từ sinh vật đa bào chuyển hóa thành các nguyên tố hóa học"
       ],
       "ans": 2,
@@ -1026,7 +1176,7 @@
       "opts": [
         "Chỉ chứa duy nhất khí nitrogen và khí helium",
         "Có $21\\%$ khí oxygen tự do giống hệt ngày nay",
-        "Chưa có khí oxygen tự do ($\\ce{O2}$), giàu các khí $\\ce{CH4, NH3, H2}$ và hơi nước ($\\ce{H2O}$)",
+        "Không có $\\ce{O2}$ tự do, giàu $\\ce{CH4, NH3, H2, H2O}$",
         "Hoàn toàn không có hơi nước"
       ],
       "ans": 2,
@@ -1055,7 +1205,7 @@
       "q": "Sự kiện trung tâm đánh dấu giai đoạn <strong>Tiến hóa tiền sinh học</strong> là gì?",
       "opts": [
         "Thực vật và động vật di cư từ dưới nước lên sống trên cạn",
-        "Các đại phân tử hữu cơ tập trung trong đại dương nguyên thủy, được bao bọc bởi màng lipid tạo thành các giọt tế bào sơ khai (protobiont) rồi hình thành những tế bào sống đầu tiên",
+        "Đại phân tử có màng lipid tạo tế bào sơ khai đầu tiên",
         "Sự hình thành các hợp chất vô cơ trong vũ trụ",
         "Sự xuất hiện của loài người hiện đại <em>Homo sapiens</em>"
       ],
@@ -1069,7 +1219,7 @@
       "lvl": "NB",
       "q": "Trong giai đoạn <strong>Tiến hóa sinh học</strong>, trình tự xuất hiện đúng của các nhóm sinh vật theo lịch sử phát triển từ đơn giản đến phức tạp là:",
       "opts": [
-        "Sinh vật nhân sơ đơn bào $\\to$ Sinh vật nhân thực đơn bào $\\to$ Sinh vật đa bào $\\to$ Di cư từ nước lên cạn",
+        "Nhân sơ đơn bào $\\to$ Nhân thực $\\to$ Đa bào $\\to$ Lên cạn",
         "Động vật có vú $\\to$ Thực vật hạt kín $\\to$ Vi khuẩn",
         "Sinh vật đa bào $\\to$ Sinh vật nhân thực đơn bào $\\to$ Sinh vật nhân sơ",
         "Sinh vật trên cạn $\\to$ Sinh vật dưới nước $\\to$ Vi khuẩn"
@@ -1101,7 +1251,7 @@
       "q": "Trình tự tiến hóa đúng của các dạng tổ tiên tiêu biểu trong quá trình <strong>phát sinh loài người</strong> (theo SGK KHTN 9) là:",
       "opts": [
         "<em>Homo sapiens</em> $\\to$ <em>Homo erectus</em> $\\to$ <em>Homo habilis</em> $\\to$ <em>Australopithecus</em>",
-        "<em>Australopithecus</em> $\\to$ <em>Homo habilis</em> $\\to$ <em>Homo erectus</em> $\\to$ <em>Homo neanderthalensis</em> $\\to$ <em>Homo sapiens</em>",
+        "<em>Australopithecus</em> $\\to$ <em>H. habilis</em> $\\to$ <em>H. erectus</em> $\\to$ <em>H. sapiens</em>",
         "Tinh tinh hiện đại $\\to$ Gorila $\\to$ <em>Homo sapiens</em>",
         "<em>Homo habilis</em> $\\to$ <em>Australopithecus</em> $\\to$ <em>Homo sapiens</em> $\\to$ <em>Homo erectus</em>"
       ],
@@ -1119,7 +1269,7 @@
         "Tinh tinh hiện đại sau vài trăm năm nữa sẽ biến thành loài người",
         "Con người tiến hóa trực tiếp từ loài tinh tinh và khỉ đang sống trong rừng hiện nay",
         "Con người không có bất kì mối quan hệ họ hàng tiến hóa nào với động vật có vú",
-        "Con người và các loài vượn người ngày nay (tinh tinh, gorila, đười ươi) cùng tiến hóa từ một tổ tiên chung đã tuyệt chủng, chứ người KHÔNG tiến hóa trực tiếp từ tinh tinh hiện đại"
+        "Người và vượn người ngày nay có chung tổ tiên cổ đại"
       ],
       "ans": 3,
       "exp": "Bẫy nhận thức phổ biến: Người và vượn người ngày nay là hai nhánh tách ra từ một TỔ TIÊN CHUNG cổ đại."
@@ -1146,7 +1296,7 @@
       "lvl": "TH",
       "q": "Nguồn năng lượng tự nhiên nào đã cung cấp nhiệt lượng và kích hoạt các phản ứng tổng hợp chất hữu cơ từ chất vô cơ trong giai đoạn <strong>Tiến hóa hóa học</strong> trên Trái Đất sơ khai?",
       "opts": [
-        "Tia chớp (sấm sét), tia cực tím (UV) mạnh từ Mặt Trời và nhiệt từ núi lửa phun trào",
+        "Tia chớp, tia cực tím (UV) và nhiệt núi lửa",
         "Điện lưới từ các nhà máy thủy điện",
         "Năng lượng sinh ra từ động cơ đốt trong",
         "Ánh sáng từ đèn huỳnh quang"
@@ -1178,7 +1328,7 @@
       "opts": [
         "Vì nhiệt độ Trái Đất hiện nay cao tới $1000^\\circ\\text{C}$",
         "Vì các nguyên tố C, H, O, N đã biến mất khỏi Trái Đất",
-        "Vì khí quyển hiện nay giàu $\\ce{O2}$ (sẽ oxi hóa ngay chất hữu cơ sơ khai), tầng ozone chắn tia UV mạnh và nếu có chất hữu cơ sinh ra sẽ lập tức bị vi sinh vật hiện đại phân giải hết",
+        "Khí quyển giàu $\\ce{O2}$ và có vi sinh vật phân giải",
         "Vì Trái Đất hiện nay không còn nước biển"
       ],
       "ans": 2,
@@ -1192,7 +1342,7 @@
       "q": "Ghép đúng đặc điểm tiến hóa nổi bật với từng đại diện chi Người (<em>Homo</em>): (1) <em>Homo habilis</em> — (2) <em>Homo erectus</em> — (3) <em>Homo sapiens</em>:",
       "opts": [
         "(1) Biết dùng lửa; (2) Chỉ sống trên cây; (3) Chưa biết dùng công cụ",
-        "(1) Biết chế tạo công cụ đá thô sơ; (2) Dáng đứng thẳng, biết dùng lửa và di cư khỏi châu Phi; (3) Thể tích não lớn, có tư duy trừu tượng, ngôn ngữ và nền văn minh hiện đại",
+        "(1) Công cụ đá; (2) Dùng lửa; (3) Tư duy, văn minh hiện đại",
         "(1) Chế tạo tàu vũ trụ; (2) Chưa biết đi 2 chân; (3) Tuyệt chủng hoàn toàn",
         "(1) Sống dưới nước; (2) Sống trên cây; (3) Biết bay"
       ],
@@ -1207,7 +1357,7 @@
       "q": "So sánh bằng chứng sinh học phân tử cho thấy trình tự DNA của Người (<em>Homo sapiens</em>) giống tới gần <strong>$98\\%\\text{–}99\\%$</strong> với Tinh tinh (<em>Pan troglodytes</em>), cao hơn nhiều so với Gorila hay Đười ươi. Dữ liệu này chứng minh điều gì?",
       "opts": [
         "Người và Tinh tinh là cùng một loài có thể giao phối sinh con hữu thụ",
-        "Người và Tinh tinh có mối quan hệ họ hàng gần gũi nhất (tách ra từ tổ tiên chung gần đây nhất so với các loài vượn người khác)",
+        "Người và Tinh tinh có mối quan hệ họ hàng gần gũi nhất",
         "DNA không có giá trị trong nghiên cứu tiến hóa",
         "Người tiến hóa trực tiếp từ con tinh tinh trong sở thú"
       ],
@@ -1223,11 +1373,86 @@
       "opts": [
         "Loài người xuất hiện ngay cùng lúc với khi Trái Đất vừa hình thành",
         "Tế bào sống đầu tiên xuất hiện sau loài người",
-        "Lịch sử tồn tại của loài người chỉ chiếm một phần vô cùng nhỏ bé so với lịch sử phát triển hàng tỉ năm của Trái Đất và sinh giới",
+        "Lịch sử loài người rất ngắn so với lịch sử Trái Đất",
         "Thời gian tiến hóa sinh học ngắn hơn tuổi đời của 1 con người"
       ],
       "ans": 2,
       "exp": "Nếu ví $4,5\\text{ tỉ năm}$ lịch sử Trái Đất là một ngày $24\\text{ giờ}$ thì loài người hiện đại chỉ mới xuất hiện ở vài giây cuối cùng trước nửa đêm!"
+    },
+    {
+      "id": "b51_mc17",
+      "lessonId": "b51",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong thí nghiệm kinh điển của <strong>Miller và Urey (1953)</strong>, hai nhà khoa học đã sử dụng hỗn hợp khí vô cơ gồm 4 chất nào để mô phỏng khí quyển Trái Đất sơ khai?",
+      "opts": [
+        "$\\ce{CH4, NH3, H2}$ và hơi nước",
+        "$\\ce{O2, N2, CO2}$ và khí neon",
+        "Chỉ gồm khí oxygen tinh khiết",
+        "$\\ce{O2, Cl2, HCl}$ và hơi nước"
+      ],
+      "ans": 0,
+      "exp": "Thí nghiệm Miller–Urey dùng $\\ce{CH4, NH3, H2, H2O}$ (KHÔNG có $\\ce{O2}$ tự do) kèm phóng tia lửa điện."
+    },
+    {
+      "id": "b51_mc18",
+      "lessonId": "b51",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Sự sống đầu tiên trên Trái Đất đã được hình thành trong môi trường nào trước khi di cư lên cạn?",
+      "opts": [
+        "Trên đỉnh núi cao có băng tuyết",
+        "Trong bầu khí quyển trên cao",
+        "Môi trường nước",
+        "Trong sa mạc khô hạn"
+      ],
+      "ans": 2,
+      "exp": "Các đại phân tử hữu cơ hòa tan trong đại dương nguyên thủy tạo giọt tế bào sơ khai và tế bào sống đầu tiên trong nước."
+    },
+    {
+      "id": "b51_mc19",
+      "lessonId": "b51",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong quá trình phát sinh loài người, bước tiến hóa quan trọng nào của <strong><em>Homo erectus</em> (Người đứng thẳng)</strong> đã giúp họ sưởi ấm, nấu chín thức ăn (tăng dinh dưỡng cho bộ não) và mở rộng phạm vi di cư khỏi châu Phi?",
+      "opts": [
+        "Mọc thêm đôi cánh để bay",
+        "Biết dùng lửa và có dáng đứng thẳng",
+        "Sống hoàn toàn dưới lòng đại dương",
+        "Chưa biết đi bằng hai chân"
+      ],
+      "ans": 1,
+      "exp": "<em>Homo erectus</em> có dáng đứng thẳng, biết dùng lửa nấu ăn và di cư mạnh mẽ từ châu Phi sang châu Á, châu Âu."
+    },
+    {
+      "id": "b51_mc20",
+      "lessonId": "b51",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong giai đoạn hình thành và phát triển của <strong>loài người hiện đại (<em>Homo sapiens</em>)</strong>, nhóm nhân tố nào ngày càng đóng vai trò quyết định giúp loài người tạo dựng nền văn minh?",
+      "opts": [
+        "Chỉ có duy nhất sự phun trào núi lửa",
+        "Chỉ có yếu tố ngẫu nhiên",
+        "Sự biến mất hoàn toàn của bộ não",
+        "Các nhân tố xã hội"
+      ],
+      "ans": 3,
+      "exp": "Ở giai đoạn người hiện đại, bên cạnh nhân tố sinh học, các nhân tố xã hội (lao động, ngôn ngữ, tri thức) đóng vai trò quyết định."
+    },
+    {
+      "id": "b51_mc21",
+      "lessonId": "b51",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Tại sao sự hình thành <strong>tầng ozone ($\\ce{O3}$)</strong> trên tầng cao khí quyển lại là điều kiện tiên quyết mở đường cho sinh vật cổ đại rời đại dương lên sống trên cạn?",
+      "opts": [
+        "Tầng ozone chắn phần lớn tia UV bảo vệ DNA trên cạn",
+        "Vì tầng ozone là nguồn thức ăn trực tiếp cho thực vật",
+        "Vì tầng ozone làm Trái Đất lạnh xuống $-100^\\circ\\text{C}$",
+        "Vì tầng ozone ngăn toàn bộ ánh sáng nhìn thấy không chiếu tới mặt đất"
+      ],
+      "ans": 0,
+      "exp": "Trước khi có tầng ozone, tia UV cực mạnh chiếu thẳng xuống mặt đất khiến sự sống chỉ tồn tại được dưới lớp nước biển che chắn."
     },
     {
       "id": "b51_tf01",

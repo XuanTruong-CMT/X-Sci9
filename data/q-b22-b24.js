@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 3 (Gói 5.8): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 22, Bài 23, Bài 24)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 3 (Gói 5.8): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 22, Bài 23, Bài 24)
  * Đường dẫn: data/q-b22-b24.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -19,7 +19,7 @@
         "Silicon (Si)"
       ],
       "ans": 0,
-      "exp": "Hợp chất hữu cơ là hợp chất của carbon (trừ một số hợp chất vô cơ quen thuộc như $\\ce{CO, CO2, H2CO3}$, muối carbonate, carbide...)."
+      "exp": "Hợp chất hữu cơ là hợp chất của carbon (trừ một số hợp chất vô cơ quen thuộc như $\\ce{CO, CO2, H2CO3}$, muối carbonate...)."
     },
     {
       "id": "b22_mc02",
@@ -64,7 +64,7 @@
         "Carbon (C), Hydrogen (H) và Oxygen (O)"
       ],
       "ans": 1,
-      "exp": "Hydrocarbon chỉ gồm 2 nguyên tố C và H (VD: $\\ce{CH4, C2H4, C3H8, C6H6}$)."
+      "exp": "Hydrocarbon chỉ gồm 2 nguyên tố C và H (VD: $\\ce{CH4, C2H4, C3H8, C4H10}$)."
     },
     {
       "id": "b22_mc05",
@@ -150,7 +150,7 @@
       "q": "Hai chất $\\ce{CH3-CH2-OH}$ (ethylic alcohol) và $\\ce{CH3-O-CH3}$ (dimethyl ether) có cùng công thức phân tử $\\ce{C2H6O}$ nhưng tính chất hóa học rất khác nhau là do đâu?",
       "opts": [
         "Do thành phần nguyên tố của chúng khác nhau",
-        "Do chúng có trật tự liên kết giữa các nguyên tử (công thức cấu tạo) khác nhau",
+        "Do chúng có trật tự liên kết giữa các nguyên tử khác nhau",
         "Do hóa trị của carbon trong hai chất khác nhau",
         "Do chúng có khối lượng mol khác nhau"
       ],
@@ -181,7 +181,7 @@
       "opts": [
         "3 công thức cấu tạo",
         "4 công thức cấu tạo",
-        "2 công thức cấu tạo (1 mạch không nhánh và 1 mạch nhánh)",
+        "2 công thức cấu tạo",
         "1 công thức cấu tạo duy nhất"
       ],
       "ans": 2,
@@ -196,7 +196,7 @@
       "opts": [
         "Đều dẫn điện rất tốt ở trạng thái rắn như kim loại",
         "Đều có nhiệt độ nóng chảy trên $1500^\\circ\\text{C}$ và không cháy được",
-        "Thường dễ bay hơi, kém bền nhiệt, dễ cháy và ít tan trong nước nhưng tan tốt trong dung môi hữu cơ",
+        "Dễ bay hơi, kém bền nhiệt, dễ cháy, tan dung môi hữu cơ",
         "Đều tan vô hạn trong nước lạnh"
       ],
       "ans": 2,
@@ -246,6 +246,81 @@
       ],
       "ans": 0,
       "exp": "Số C $= \\frac{46 \\cdot 52,17}{100 \\cdot 12} \\approx 2$; số H $= \\frac{46 \\cdot 13,04}{100 \\cdot 1} \\approx 6$; số O $= \\frac{46 - 24 - 6}{16} = 1 \\Rightarrow \\ce{C2H6O}$."
+    },
+    {
+      "id": "b22_mc17",
+      "lessonId": "b22",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong hợp chất hữu cơ, <strong>hóa trị đúng</strong> của ba nguyên tố Carbon (C), Hydrogen (H) và Oxygen (O) lần lượt là:",
+      "opts": [
+        "IV, I, II",
+        "III, I, II",
+        "IV, II, I",
+        "II, I, IV"
+      ],
+      "ans": 0,
+      "exp": "Quy tắc hóa trị trong HCHC: C luôn hóa trị IV, H hóa trị I, O hóa trị II."
+    },
+    {
+      "id": "b22_mc18",
+      "lessonId": "b22",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Nhóm chất nào sau đây đều là <strong>hợp chất vô cơ</strong> (dù có chứa nguyên tố Carbon)?",
+      "opts": [
+        "$\\ce{C3H8, C4H10, C6H12O6, CH4}$",
+        "$\\ce{CH4, C2H4, C2H5OH, CH3COOH}$",
+        "$\\ce{CH3Cl, C2H6, C2H5OH, CO2}$",
+        "$\\ce{CO, CO2, H2CO3, CaCO3}$"
+      ],
+      "ans": 3,
+      "exp": "Oxide của carbon ($\\ce{CO, CO2}$), carbonic acid ($\\ce{H2CO3}$) và muối carbonate ($\\ce{CaCO3, Na2CO3}$) là hợp chất vô cơ."
+    },
+    {
+      "id": "b22_mc19",
+      "lessonId": "b22",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Công thức cấu tạo thu gọn nào sau đây viết <strong>đúng hóa trị</strong> cho hợp chất hữu cơ có công thức phân tử $\\ce{C3H8}$?",
+      "opts": [
+        "$\\ce{CH2=CH-CH3}$",
+        "$\\ce{CH3-CH3-CH2}$",
+        "$\\ce{CH4-CH2-CH2}$",
+        "$\\ce{CH3-CH2-CH3}$"
+      ],
+      "ans": 3,
+      "exp": "Trong $\\ce{CH3-CH2-CH3}$, mỗi nguyên tử C đều đủ 4 liên kết (hóa trị IV) và tổng là 3 C, 8 H."
+    },
+    {
+      "id": "b22_mc20",
+      "lessonId": "b22",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Dựa vào thành phần nguyên tố, chất nào sau đây là <strong>dẫn xuất của hydrocarbon</strong>?",
+      "opts": [
+        "Propane ($\\ce{C3H8}$)",
+        "Ethylene ($\\ce{C2H4}$)",
+        "Acetic acid ($\\ce{CH3COOH}$)",
+        "Methane ($\\ce{CH4}$)"
+      ],
+      "ans": 2,
+      "exp": "$\\ce{CH3COOH}$ có nguyên tố Oxygen ngoài C và H nên thuộc nhóm dẫn xuất của hydrocarbon."
+    },
+    {
+      "id": "b22_mc21",
+      "lessonId": "b22",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong phân tử chất hữu cơ $\\ce{CH3-CH2-OH}$ (ethylic alcohol), tổng số liên kết đơn giữa các nguyên tử trong một phân tử là bao nhiêu?",
+      "opts": [
+        "$6$ liên kết đơn",
+        "$7$ liên kết đơn",
+        "$9$ liên kết đơn",
+        "$8$ liên kết đơn"
+      ],
+      "ans": 3,
+      "exp": "Gồm: 1 LK (C–C) + 5 LK (C–H) + 1 LK (C–O) + 1 LK (O–H) = $8$ liên kết đơn."
     },
     {
       "id": "b22_tf01",
@@ -331,14 +406,14 @@
       "lessonId": "b22",
       "type": "tf",
       "lvl": "VD",
-      "q": "Cho các chất sau: $\\ce{NaHCO3, C3H8, CH3Cl, C2H2, CO2, CH3COOH}$:",
+      "q": "Cho các chất sau: $\\ce{NaHCO3, C3H8, CH3Cl, C2H4, CO2, CH3COOH}$:",
       "stmts": [
         {
           "t": "Có đúng 2 hợp chất vô cơ trong dãy trên là $\\ce{NaHCO3}$ và $\\ce{CO2}$.",
           "a": true
         },
         {
-          "t": "Có đúng 2 hydrocarbon trong dãy trên là $\\ce{C3H8}$ và $\\ce{C2H2}$.",
+          "t": "Có đúng 2 hydrocarbon trong dãy trên là $\\ce{C3H8}$ và $\\ce{C2H4}$.",
           "a": true
         },
         {
@@ -504,10 +579,10 @@
       "lvl": "NB",
       "q": "<strong>Alkane</strong> là những hydrocarbon mạch hở mà trong phân tử chỉ chứa loại liên kết nào?",
       "opts": [
-        "Có chứa vòng benzene",
+        "Có chứa nhóm chức –OH",
         "Có chứa 1 liên kết đôi C=C",
         "Có chứa 1 liên kết ba C≡C",
-        "Chỉ chứa các liên kết đơn (C–C và C–H)"
+        "Chỉ chứa các liên kết đơn"
       ],
       "ans": 3,
       "exp": "Alkane là hydrocarbon no mạch hở, phân tử chỉ gồm các liên kết đơn bền vững.",
@@ -567,7 +642,7 @@
       "opts": [
         "Methane ($\\ce{CH4}$) và Ethylene ($\\ce{C2H4}$)",
         "Propane ($\\ce{C3H8}$) và Butane ($\\ce{C4H10}$)",
-        "Ethane ($\\ce{C2H6}$) và Acetylene ($\\ce{C2H2}$)",
+        "Ethane ($\\ce{C2H6}$) và Propene ($\\ce{C3H6}$)",
         "Chỉ gồm khí $\\ce{CO2}$ và $\\ce{N2}$"
       ],
       "ans": 1,
@@ -595,7 +670,7 @@
       "lvl": "NB",
       "q": "Khi đốt cháy hoàn toàn bất kì alkane nào trong không khí đều thu được hai sản phẩm chính là gì?",
       "opts": [
-        "$\\ce{CO2}$ và $\\ce{H2O}$ (kèm tỏa nhiều nhiệt)",
+        "$\\ce{CO2}$ và $\\ce{H2O}$",
         "$\\ce{CO}$ và $\\ce{H2}$",
         "$\\ce{CaCO3}$ và $\\ce{H2O}$",
         "$\\ce{C}$ và $\\ce{O2}$"
@@ -611,7 +686,7 @@
       "q": "Khi dẫn khí <strong>methane ($\\ce{CH4}$)</strong> đi qua dung dịch nước bromine màu da cam ở điều kiện thường, hiện tượng xảy ra là:",
       "opts": [
         "Nước bromine mất màu hoàn toàn ngay lập tức",
-        "Không có hiện tượng gì (nước bromine giữ nguyên màu da cam)",
+        "Không có hiện tượng gì",
         "Dung dịch chuyển sang màu xanh tím",
         "Xuất hiện kết tủa màu trắng"
       ],
@@ -657,7 +732,7 @@
       "q": "Khi đốt cháy hoàn toàn một alkane, mối quan hệ giữa số mol $\\ce{H2O}$ và số mol $\\ce{CO2}$ thu được luôn thỏa mãn:",
       "opts": [
         "$n_{\\ce{H2O}} < n_{\\ce{CO2}}$",
-        "$n_{\\ce{H2O}} > n_{\\ce{CO2}}$ và $n_{\\text{alkane}} = n_{\\ce{H2O}} - n_{\\ce{CO2}}$",
+        "$n_{\\ce{H2O}} > n_{\\ce{CO2}}$",
         "$n_{\\ce{H2O}} = n_{\\ce{CO2}}$",
         "$n_{\\ce{H2O}} = 2n_{\\ce{CO2}}$ với mọi alkane"
       ],
@@ -672,7 +747,7 @@
       "q": "So sánh khối lượng riêng của khí methane ($\\ce{CH4}, M = 16$) và khí butane ($\\ce{C4H10}, M = 58$) với không khí ($M_{\\text{kk}} \\approx 29$):",
       "opts": [
         "Cả hai khí đều nặng hơn không khí",
-        "Methane nhẹ hơn không khí (bay lên cao), còn butane nặng hơn không khí (lắng xuống thấp gần sàn nhà)",
+        "Methane nhẹ hơn không khí, còn butane nặng hơn không khí",
         "Methane nặng hơn không khí, butane nhẹ hơn không khí",
         "Cả hai khí đều nhẹ hơn không khí"
       ],
@@ -687,7 +762,7 @@
       "q": "Vì sao trong các bình gas dân dụng (chứa propane và butane vốn không mùi), nhà sản xuất phải pha thêm một lượng rất nhỏ hợp chất hữu cơ chứa lưu huỳnh có mùi hắc khó chịu?",
       "opts": [
         "Để ngăn gas phản ứng với vỏ bình sắt",
-        "Để người dùng dễ dàng phát hiện sớm khi có sự cố rò rỉ khí gas, kịp thời khóa van phòng cháy nổ",
+        "Giúp phát hiện sớm rò rỉ gas để phòng cháy nổ",
         "Để làm tăng nhiệt lượng khi đốt gas",
         "Để gas chuyển sang màu xanh dễ nhìn thấy"
       ],
@@ -738,6 +813,81 @@
       ],
       "ans": 2,
       "exp": "$n_X = n_{\\ce{H2O}} - n_{\\ce{CO2}} = 0,4 - 0,3 = 0,1\\text{ mol} \\Rightarrow$ số nguyên tử C $= \\frac{n_{\\ce{CO2}}}{n_X} = \\frac{0,3}{0,1} = 3 \\Rightarrow \\ce{C3H8}$ (Propane)."
+    },
+    {
+      "id": "b23_mc17",
+      "lessonId": "b23",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Chất nào sau đây <strong>không phải</strong> là một alkane?",
+      "opts": [
+        "$\\ce{CH4}$ (Methane)",
+        "$\\ce{C2H4}$",
+        "$\\ce{C3H8}$ (Propane)",
+        "$\\ce{C4H10}$ (Butane)"
+      ],
+      "ans": 1,
+      "exp": "Alkane có CTTQ $\\ce{C_nH_{2n+2}}$; $\\ce{C2H4}$ thuộc dãy alkene ($\\ce{C_nH_{2n}}$)."
+    },
+    {
+      "id": "b23_mc18",
+      "lessonId": "b23",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khí sinh học (<strong>biogas</strong>) thu được từ việc ủ kị khí chất thải chăn nuôi có thành phần cháy chủ yếu là alkane nào?",
+      "opts": [
+        "Propane ($\\ce{C3H8}$)",
+        "Ethane ($\\ce{C2H6}$)",
+        "Methane ($\\ce{CH4}$)",
+        "Butane ($\\ce{C4H10}$)"
+      ],
+      "ans": 2,
+      "exp": "Khí biogas chứa chủ yếu $\\ce{CH4}$ (60–70%), dùng làm nhiên liệu đun nấu rất sạch và tiết kiệm."
+    },
+    {
+      "id": "b23_mc19",
+      "lessonId": "b23",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong phản ứng cháy hoàn toàn của propane ($\\ce{C3H8 + 5O2 ->[t^\\circ] 3CO2 + 4H2O}$), khi đốt $1\\text{ mol }\\ce{C3H8}$ thu được số mol $\\ce{CO2}$ và $\\ce{H2O}$ lần lượt là:",
+      "opts": [
+        "$3\\text{ mol }\\ce{CO2}$ và $4\\text{ mol }\\ce{H2O}$",
+        "$5\\text{ mol }\\ce{CO2}$ và $4\\text{ mol }\\ce{H2O}$",
+        "$3\\text{ mol }\\ce{CO2}$ và $3\\text{ mol }\\ce{H2O}$",
+        "$4\\text{ mol }\\ce{CO2}$ và $3\\text{ mol }\\ce{H2O}$"
+      ],
+      "ans": 0,
+      "exp": "Theo hệ số cân bằng: $1\\text{ mol }\\ce{C3H8} \\to 3\\text{ mol }\\ce{CO2} + 4\\text{ mol }\\ce{H2O}$."
+    },
+    {
+      "id": "b23_mc20",
+      "lessonId": "b23",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khí nào sau đây <strong>nhẹ hơn không khí</strong> ($M_{\\text{kk}} \\approx 29$) và khi rò rỉ trong hầm lò than thường tích tụ ở phía trần hầm gây nguy cơ nổ khí mỏ?",
+      "opts": [
+        "Methane ($\\ce{CH4}, M = 16$)",
+        "Carbon dioxide ($\\ce{CO2}, M = 44$)",
+        "Propane ($\\ce{C3H8}, M = 44$)",
+        "Butane ($\\ce{C4H10}, M = 58$)"
+      ],
+      "ans": 0,
+      "exp": "Khí $\\ce{CH4}$ có $M = 16 < 29$ nên nhẹ hơn không khí và bay lên tập trung ở nóc hầm mỏ."
+    },
+    {
+      "id": "b23_mc21",
+      "lessonId": "b23",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Đốt cháy hoàn toàn $3,2\\text{ g}$ khí methane ($\\ce{CH4}, M = 16$) thu được bao nhiêu gam khí $\\ce{CO2}$ ($M = 44$)?",
+      "opts": [
+        "$8,8\\text{ g}$",
+        "$17,6\\text{ g}$",
+        "$3,2\\text{ g}$",
+        "$4,4\\text{ g}$"
+      ],
+      "ans": 0,
+      "exp": "$n_{\\ce{CH4}} = 3,2/16 = 0,2\\text{ mol} = n_{\\ce{CO2}} \\Rightarrow m_{\\ce{CO2}} = 0,2 \\cdot 44 = 8,8\\text{ g}$."
     },
     {
       "id": "b23_tf01",
@@ -1044,7 +1194,7 @@
       "lvl": "NB",
       "q": "Thuốc thử hóa học đơn giản và đặc trưng nhất dùng để phân biệt khí <strong>methane ($\\ce{CH4}$)</strong> và khí <strong>ethylene ($\\ce{C2H4}$)</strong> là gì?",
       "opts": [
-        "Dung dịch nước bromine (màu da cam)",
+        "Dung dịch nước bromine",
         "Dung dịch NaCl bão hòa",
         "Giấy quỳ tím ẩm",
         "Nước cất lạnh"
@@ -1061,7 +1211,7 @@
       "q": "Sản phẩm của phản ứng cộng giữa ethylene ($\\ce{CH2=CH2}$) với dung dịch bromine ($\\ce{Br2}$) là chất nào?",
       "opts": [
         "$\\ce{C2H6} + \\ce{Br2}$",
-        "$\\ce{CH2Br-CH2Br}$ (dibromoethane)",
+        "$\\ce{CH2Br-CH2Br}$",
         "$\\ce{CH2=CHBr} + \\ce{HBr}$",
         "$\\ce{CH3-CH2Br}$"
       ],
@@ -1152,7 +1302,7 @@
       "opts": [
         "Vì quả chuối chín tiết ra khí $\\ce{Br2}$",
         "Vì quả chuối chín hút hết khí oxygen trong túi",
-        "Vì quả chuối chín tiết ra khí ethylene kích thích các quả xanh bên cạnh mau chín",
+        "Quả chuối chín tiết khí ethylene làm quả xanh chín",
         "Vì quả chuối chín tỏa ra nhiệt độ $100^\\circ\\text{C}$"
       ],
       "ans": 2,
@@ -1168,7 +1318,7 @@
         "Butane ($\\ce{C4H10}$)",
         "Propane ($\\ce{C3H8}$)",
         "Ethane ($\\ce{C2H6}$)",
-        "Propene ($\\ce{CH2=CH-CH3}$, CTPT $\\ce{C3H6}$)"
+        "Propene"
       ],
       "ans": 3,
       "exp": "Propene ($\\ce{C3H6}$) thỏa mãn $\\ce{C_nH_{2n}}$ và có 1 liên kết đôi C=C nên là alkene."
@@ -1232,6 +1382,81 @@
       ],
       "ans": 3,
       "exp": "$n_{\\ce{C2H4}} = 5,6/28 = 0,2\\text{ mol}$. $\\ce{C2H4 + 3O2 -> 2CO2 + 2H2O} \\Rightarrow n_{\\ce{O2}} = 0,6\\text{ mol} \\Rightarrow V = 0,6 \\cdot 24,79 = 14,874\\text{ L}$."
+    },
+    {
+      "id": "b24_mc17",
+      "lessonId": "b24",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Alkene đơn giản nhất trong dãy đồng đẳng alkene có công thức phân tử và tên gọi là gì?",
+      "opts": [
+        "$\\ce{C3H6}$ — Propene",
+        "$\\ce{C2H6}$ — Ethane",
+        "$\\ce{CH4}$ — Methane",
+        "$\\ce{C2H4}$ — Ethylene"
+      ],
+      "ans": 3,
+      "exp": "Vì alkene phải có 1 liên kết đôi C=C nên cần tối thiểu 2 nguyên tử C ($\\ce{C2H4}$ — Ethylene)."
+    },
+    {
+      "id": "b24_mc18",
+      "lessonId": "b24",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trạng thái vật lí và tính tan của khí ethylene ($\\ce{C2H4}$) ở điều kiện thường là:",
+      "opts": [
+        "Chất lỏng màu da cam, tan vô hạn trong nước",
+        "Chất khí màu vàng lục, mùi hắc",
+        "Chất rắn màu trắng, có vị ngọt",
+        "Chất khí không màu, không mùi, ít tan trong nước"
+      ],
+      "ans": 3,
+      "exp": "Ethylene là chất khí không màu, không mùi, ít tan trong nước, nhẹ hơn không khí một chút ($28 < 29$)."
+    },
+    {
+      "id": "b24_mc19",
+      "lessonId": "b24",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Phản ứng hóa học nào sau đây là <strong>phản ứng đặc trưng</strong> dùng để phân biệt alkene ($\\ce{C2H4}$) với alkane ($\\ce{CH4}$)?",
+      "opts": [
+        "Phản ứng cộng làm mất màu dung dịch nước bromine",
+        "Phản ứng cháy trong oxygen tạo $\\ce{CO2}$ và $\\ce{H2O}$",
+        "Phản ứng với giấy quỳ tím khô",
+        "Phản ứng với dung dịch NaOH loãng"
+      ],
+      "ans": 0,
+      "exp": "Cả alkane và alkene đều cháy tạo $\\ce{CO2, H2O}$, nhưng chỉ alkene làm mất màu dung dịch nước bromine."
+    },
+    {
+      "id": "b24_mc20",
+      "lessonId": "b24",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi dẫn từ từ khí <strong>propene ($\\ce{CH2=CH-CH3}$)</strong> đi qua dung dịch nước bromine màu da cam, hiện tượng xảy ra là:",
+      "opts": [
+        "Dung dịch nước bromine bị mất màu da cam",
+        "Xuất hiện kết tủa màu trắng",
+        "Dung dịch chuyển sang màu xanh tím",
+        "Không có hiện tượng gì"
+      ],
+      "ans": 0,
+      "exp": "Propene thuộc dãy alkene có 1 liên kết đôi C=C nên cộng $\\ce{Br2}$ tương tự ethylene làm mất màu nước bromine."
+    },
+    {
+      "id": "b24_mc21",
+      "lessonId": "b24",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Đốt cháy hoàn toàn $0,15\\text{ mol}$ một alkene X thu được $0,45\\text{ mol }\\ce{CO2}$. Công thức phân tử của alkene X là:",
+      "opts": [
+        "$\\ce{C4H8}$ (Butene)",
+        "$\\ce{C2H4}$ (Ethylene)",
+        "$\\ce{C3H8}$ (Propane)",
+        "$\\ce{C3H6}$ (Propene)"
+      ],
+      "ans": 3,
+      "exp": "Số nguyên tử C $= \\frac{n_{\\ce{CO2}}}{n_X} = \\frac{0,45}{0,15} = 3$. Do X là alkene ($\\ce{C_nH_{2n}}$) $\\Rightarrow \\ce{C3H6}$."
     },
     {
       "id": "b24_tf01",

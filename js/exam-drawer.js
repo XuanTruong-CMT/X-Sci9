@@ -469,7 +469,7 @@
 
       const banner = !state.isStatic
         ? `<div class="p-3 rounded-2xl bg-amber-50 border border-amber-200 text-[11.5px] text-amber-950 flex items-center justify-between gap-2">
-            <span>⚡ <strong>Chế độ luyện nhanh + Biến thể số liệu</strong> (${state.items.length} câu đủ 4 dạng). Khi nạp gói Chặng 5 (<code>data/q-bXX-bYY.js</code>) hoặc nạp JSON, hệ thống sẽ tự mở đủ <strong>30 câu/bài</strong>.</span>
+            <span>⚡ <strong>Chế độ luyện nhanh + Biến thể số liệu</strong> (${state.items.length} câu đủ 4 dạng). Khi nạp gói Chặng 5 (<code>data/q-bXX-bYY.js</code>) hoặc nạp JSON, hệ thống sẽ tự mở đủ <strong>35 câu/bài</strong>.</span>
           </div>`
         : `<div class="p-2.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 font-bold">✅ Đã nạp ngân hàng chuẩn CV 7991 (${state.items.length} câu).</div>`;
 

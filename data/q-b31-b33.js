@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 5 (Gói 5.11): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 31, Bài 32, Bài 33)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 5 (Gói 5.11): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 31, Bài 32, Bài 33)
  * Đường dẫn: data/q-b31-b33.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -14,7 +14,7 @@
       "q": "Thành phần nguyên tố hóa học bắt buộc luôn có mặt trong mọi phân tử <strong>protein</strong> là:",
       "opts": [
         "Chỉ gồm C và H",
-        "C, H, O, N (ngoài ra có thể có thêm S, P, Fe...)",
+        "C, H, O, N",
         "Chỉ gồm C, H và O",
         "Chỉ gồm C, O và Cl"
       ],
@@ -58,7 +58,7 @@
       "lvl": "NB",
       "q": "Hiện tượng lòng trắng trứng (albumin) chuyển từ trạng thái lỏng trong suốt sang khối rắn màu trắng đục khi luộc trứng gọi là hiện tượng gì?",
       "opts": [
-        "Sự đông tụ protein (biến tính bởi nhiệt)",
+        "Sự đông tụ protein",
         "Phản ứng xà phòng hóa",
         "Phản ứng lên men",
         "Phản ứng tráng bạc"
@@ -105,7 +105,7 @@
       "q": "Trong cơ thể sống, chất nào sau đây có bản chất là <strong>protein</strong>?",
       "opts": [
         "Chất béo tích tụ dưới da",
-        "Enzyme tiêu hóa, kháng thể miễn dịch và hemoglobin vận chuyển oxygen",
+        "Enzyme, kháng thể và hemoglobin",
         "Cellulose ở thành tế bào thực vật",
         "Tinh bột dự trữ trong củ khoai"
       ],
@@ -135,7 +135,7 @@
       "q": "Để phân biệt nhanh một mảnh vải dệt bằng <strong>tơ tằm tự nhiên</strong> (protein) và một mảnh vải dệt bằng <strong>tơ nylon</strong> (tơ tổng hợp), phương pháp đơn giản nhất là:",
       "opts": [
         "Nhỏ dung dịch iodine lên cả hai mảnh vải",
-        "Đốt thử một sợi vải: tơ tằm cháy có mùi khét tóc cháy, tro đen dễ bóp vụn; tơ nylon cháy vón cục nhựa cứng, không có mùi tóc cháy",
+        "Đốt thử: tơ tằm mùi tóc khét, tơ nylon vón cục cứng",
         "Đo chiều dài của hai mảnh vải",
         "Ngâm cả hai vào nước lạnh xem vải nào tan"
       ],
@@ -152,7 +152,7 @@
       "opts": [
         "Do muối ăn kết tủa khi đun nóng",
         "Do tinh bột trong cua trương phồng lên",
-        "Do protein hòa tan trong nước cua bị đông tụ bởi nhiệt độ cao tạo thành khối rắn nổi lên",
+        "Do protein trong nước cua bị đông tụ bởi nhiệt",
         "Do vỏ cua tan ra trong nước sôi"
       ],
       "ans": 2,
@@ -165,7 +165,7 @@
       "lvl": "TH",
       "q": "Trong cấp cứu sơ bộ khi một người vô tình nuốt phải muối kim loại nặng độc hại (như $\\ce{Pb^{2+}, Hg^{2+}, Cu^{2+}}$), người ta thường cho uống ngay <strong>lòng trắng trứng sống hoặc sữa tươi</strong> nhằm mục đích gì?",
       "opts": [
-        "Protein trong lòng trắng trứng/sữa kết hợp với ion kim loại nặng tạo kết tủa đông tụ không tan, hạn chế chất độc thấm vào máu trước khi đưa đi bệnh viện",
+        "Protein đông tụ giữ ion kim loại nặng, giảm thấm vào máu",
         "Protein làm tăng tốc độ hấp thụ kim loại nặng",
         "Sữa tươi làm bay hơi kim loại nặng",
         "Protein trung hòa hoàn toàn acid dạ dày thành nước"
@@ -182,7 +182,7 @@
       "opts": [
         "Do protein trong thịt tự chuyển hóa thành tinh bột",
         "Do thịt cá hấp thụ khí $\\ce{CO2}$ trong không khí",
-        "Do vi khuẩn phân hủy protein thành các chất bay hơi có mùi hôi (chứa N, S như $\\ce{NH3, H2S}$, amine)",
+        "Do vi khuẩn phân hủy protein thành các chất bay hơi có mùi hôi",
         "Do protein bay hơi hoàn toàn ở $30^\\circ\\text{C}$"
       ],
       "ans": 2,
@@ -198,7 +198,7 @@
         "Vì tơ tằm tan hoàn toàn trong nước ấm $40^\\circ\\text{C}$",
         "Vì kiềm làm tơ tằm nặng gấp đôi",
         "Vì nước nóng làm tơ tằm chuyển thành nhựa PE",
-        "Vì tơ tằm và len có bản chất là protein, dễ bị thủy phân và biến tính làm sợi vải giòn, xơ cứng, mất độ bóng"
+        "Bản chất protein dễ bị thủy phân làm xơ hỏng vải"
       ],
       "ans": 3,
       "exp": "Liên kết peptide trong protein kém bền trong môi trường kiềm mạnh hoặc acid mạnh đun nóng."
@@ -247,6 +247,81 @@
       ],
       "ans": 1,
       "exp": "Nhu cầu ngày $= 60\\text{ g}$. Lượng protein từ $150\\text{ g}$ ức gà $= 1,5 \\cdot 24 = 36\\text{ g} \\Rightarrow \\frac{36}{60} \\cdot 100\\% = 60\\%$."
+    },
+    {
+      "id": "b31_mc17",
+      "lessonId": "b31",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khác với chất béo và carbohydrate (chỉ gồm C, H, O), trong mọi phân tử <strong>protein</strong> luôn có thêm nguyên tố hóa học đặc trưng nào?",
+      "opts": [
+        "Chlorine (Cl)",
+        "Natri (Na)",
+        "Nitrogen (N)",
+        "Silicon (Si)"
+      ],
+      "ans": 2,
+      "exp": "Protein luôn chứa ít nhất 4 nguyên tố C, H, O, N (có thể có thêm S, P, Fe...)."
+    },
+    {
+      "id": "b31_mc18",
+      "lessonId": "b31",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong bữa ăn hằng ngày, nhóm thực phẩm thực vật nào sau đây là nguồn cung cấp <strong>protein (chất đạm)</strong> dồi dào nhất?",
+      "opts": [
+        "Dầu ăn tinh luyện",
+        "Đậu nành, đậu phụ và các loại đậu hạt",
+        "Nước lọc và muối ăn",
+        "Đường cát trắng và mật ong"
+      ],
+      "ans": 1,
+      "exp": "Đậu nành và các loại đậu hạt rất giàu protein thực vật."
+    },
+    {
+      "id": "b31_mc19",
+      "lessonId": "b31",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Hiện tượng làm đậu phụ bằng cách cho nước chua (acid) vào sữa đậu nành đang nóng dựa trên tính chất nào của protein?",
+      "opts": [
+        "Phản ứng lên men rượu",
+        "Phản ứng cộng bromine",
+        "Sự đông tụ protein do acid và nhiệt độ",
+        "Phản ứng tráng bạc"
+      ],
+      "ans": 2,
+      "exp": "Protein đậu nành đông tụ thành óc đậu khi gặp nhiệt và acid/muối."
+    },
+    {
+      "id": "b31_mc20",
+      "lessonId": "b31",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi nhỏ một ít dung dịch $\\ce{CuSO4}$ (hoặc giấm ăn) vào ống nghiệm chứa dung dịch lòng trắng trứng loãng rồi lắc đều, hiện tượng quan sát được là:",
+      "opts": [
+        "Không có hiện tượng gì",
+        "Lòng trắng trứng bốc cháy ngay lập tức",
+        "Có khí $\\ce{H2}$ thoát ra mãnh liệt",
+        "Lòng trắng trứng bị đông tụ tạo kết tủa đục"
+      ],
+      "ans": 3,
+      "exp": "Acid và muối kim loại nặng đều làm đông tụ protein."
+    },
+    {
+      "id": "b31_mc21",
+      "lessonId": "b31",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Khi đốt cháy thử 2 sợi vải: Sợi (1) cháy có mùi khét như tóc cháy, tro đen dễ bóp vụn; Sợi (2) cháy chảy vón cục cứng màu đen, không có mùi tóc cháy. Kết luận nào đúng?",
+      "opts": [
+        "Sợi (1) là tơ tằm/len; Sợi (2) là tơ tổng hợp",
+        "Sợi (1) là tơ nylon; Sợi (2) là tơ tằm",
+        "Cả hai sợi đều là protein",
+        "Cả hai sợi đều là sợi bông cellulose"
+      ],
+      "ans": 0,
+      "exp": "Mùi khét tóc cháy là dấu hiệu nhận biết đặc trưng nhất của sợi có bản chất protein (tơ tằm, len lông cừu)."
     },
     {
       "id": "b31_tf01",
@@ -503,7 +578,7 @@
       "q": "<strong>Polymer</strong> là những hợp chất có đặc điểm cấu tạo phân tử nào sau đây?",
       "opts": [
         "Chỉ tồn tại ở trạng thái khí",
-        "Khối lượng phân tử rất lớn, gồm nhiều mắt xích (monomer) liên kết lặp đi lặp lại với nhau",
+        "Phân tử rất lớn gồm nhiều mắt xích lặp lại",
         "Khối lượng phân tử nhỏ dưới $100\\text{ amu}$",
         "Chỉ gồm 2 nguyên tử liên kết với nhau"
       ],
@@ -534,7 +609,7 @@
       "opts": [
         "Glucose, saccharose, nhựa PE, tơ nylon",
         "Tơ tằm, len lông cừu, nhựa PP, PVC",
-        "Polyethylene (PE), Polypropylene (PP), Poly(vinyl chloride) (PVC), tơ nylon",
+        "Polyethylene (PE), Polypropylene (PP), Poly (PVC), tơ nylon",
         "Tinh bột, cellulose, nhựa PE, cao su thiên nhiên"
       ],
       "ans": 2,
@@ -578,7 +653,7 @@
       "q": "<strong>Vật liệu composite</strong> được tạo thành bằng cách tổ hợp hai thành phần cơ bản nào?",
       "opts": [
         "Hỗn hợp cát trắng và nước lạnh",
-        "Vật liệu nền (thường là nhựa polymer) và vật liệu cốt (sợi thủy tinh, sợi carbon, bột gỗ...)",
+        "Vật liệu nền và vật liệu cốt",
         "Hai loại khí trộn lẫn với nhau",
         "Chỉ gồm duy nhất một loại nhựa PE tinh khiết"
       ],
@@ -594,7 +669,7 @@
       "opts": [
         "PE — Polyethylene",
         "Tinh bột",
-        "PVC — Poly(vinyl chloride)",
+        "PVC — Poly",
         "PP — Polypropylene"
       ],
       "ans": 2,
@@ -608,7 +683,7 @@
       "q": "Trong nguyên tắc <strong>5R</strong> nhằm giảm thiểu ô nhiễm rác thải nhựa, chữ <strong>Refuse</strong> có nghĩa là gì?",
       "opts": [
         "Mua thêm nhiều túi nylon mới mỗi ngày",
-        "Từ chối sử dụng các sản phẩm nhựa dùng một lần không cần thiết",
+        "Từ chối dùng sản phẩm nhựa dùng một lần",
         "Đốt bỏ toàn bộ rác thải nhựa ngoài trời",
         "Chôn lấp rác thải nhựa xuống bờ biển"
       ],
@@ -640,7 +715,7 @@
       "opts": [
         "Vì chúng tự phát nổ dưới ánh nắng Mặt Trời",
         "Vì vi khuẩn phân hủy chúng chỉ trong 24 giờ",
-        "Vì chúng rất bền, mất hàng trăm năm mới phân hủy trong tự nhiên và vỡ vụn thành vi nhựa xâm nhập chuỗi thức ăn",
+        "Rất khó phân hủy và vỡ thành vi nhựa vào chuỗi thức ăn",
         "Vì chúng tan rất nhanh trong nước mưa gây axit hóa đất"
       ],
       "ans": 2,
@@ -655,7 +730,7 @@
       "opts": [
         "Vì đốt PVC tạo ra phân bón cho cây",
         "Vì đốt PVC chỉ sinh ra khí oxygen",
-        "Vì khi đốt PVC sinh ra khí độc HCl và các hợp chất dioxin cực độc gây ung thư, ô nhiễm không khí nặng",
+        "Đốt PVC sinh khí độc HCl và dioxin gây ô nhiễm nặng",
         "Vì nhựa PVC không cháy được ở mọi nhiệt độ"
       ],
       "ans": 2,
@@ -669,7 +744,7 @@
       "q": "Vật liệu <strong>composite cốt sợi carbon</strong> ngày càng được ưu tiên thay thế kim loại trong chế tạo thân máy bay, xe đua và khung vợt cầu lông cao cấp là nhờ ưu điểm nào?",
       "opts": [
         "Giá thành rẻ hơn đất sét",
-        "Khối lượng rất nhẹ nhưng độ bền cơ học, độ cứng và khả năng chống ăn mòn cực cao",
+        "Nhẹ nhưng độ bền cơ học và chống ăn mòn rất cao",
         "Dễ bị gỉ sét trong không khí ẩm",
         "Nặng gấp 5 lần thép"
       ],
@@ -683,7 +758,7 @@
       "lvl": "TH",
       "q": "Hành động nào sau đây thể hiện đúng cả hai chữ <strong>Reduce (Tiết giảm)</strong> và <strong>Reuse (Tái sử dụng)</strong> trong nguyên tắc 5R?",
       "opts": [
-        "Mang theo bình nước cá nhân và túi vải dùng nhiều lần khi đi học, đi chợ thay cho chai nhựa và túi nylon dùng 1 lần",
+        "Mang bình nước cá nhân và túi vải dùng nhiều lần",
         "Vứt chai nhựa chung với rác thức ăn thừa",
         "Đốt túi nylon sau vườn nhà",
         "Dùng 3 lớp túi nylon để bọc một hộp cơm rồi bỏ đi ngay"
@@ -736,6 +811,81 @@
       ],
       "ans": 2,
       "exp": "Khối lượng 1 mắt xích $\\ce{C2H3Cl} = 24 + 3 + 35,5 = 62,5 \\Rightarrow M = 800 \\cdot 62,5 = 50\\,000\\text{ amu}$."
+    },
+    {
+      "id": "b32_mc17",
+      "lessonId": "b32",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong 5 chữ R của nguyên tắc <strong>5R</strong> giảm thiểu rác thải nhựa, chữ <strong>Reuse</strong> có nghĩa là gì?",
+      "opts": [
+        "Đốt cháy rác nhựa thành tro",
+        "Mua thêm nhiều túi nylon hơn",
+        "Vứt bỏ ngay sau một lần dùng",
+        "Tái sử dụng đồ vật nhiều lần trước khi bỏ đi"
+      ],
+      "ans": 3,
+      "exp": "5R gồm: Renew (Làm mới), Refuse (Từ chối), Reduce (Tiết giảm), Reuse (Tái sử dụng), Recycle (Tái chế)."
+    },
+    {
+      "id": "b32_mc18",
+      "lessonId": "b32",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Vật liệu nào sau đây là <strong>polymer thiên nhiên</strong>?",
+      "opts": [
+        "Nhựa PVC",
+        "Nhựa PP",
+        "Cao su thiên nhiên và sợi bông",
+        "Nhựa PE"
+      ],
+      "ans": 2,
+      "exp": "Cao su thiên nhiên, sợi bông, tinh bột, tơ tằm là polymer có sẵn trong tự nhiên."
+    },
+    {
+      "id": "b32_mc19",
+      "lessonId": "b32",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Nhựa nào sau đây có khả năng chịu nhiệt tốt hơn nhựa PE, không độc nên rất hay được dùng sản xuất <strong>hộp đựng thực phẩm, nắp chai và bình sữa</strong>?",
+      "opts": [
+        "Polypropylene (PP)",
+        "Nhựa đường",
+        "Cao su lưu hóa",
+        "Poly(vinyl chloride) (PVC)"
+      ],
+      "ans": 0,
+      "exp": "Nhựa PP ($\\ce{(-CH2-CH(CH3)-)_n}$) bền nhiệt tốt hơn PE và an toàn cho bao bì thực phẩm."
+    },
+    {
+      "id": "b32_mc20",
+      "lessonId": "b32",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Hành động nào sau đây góp phần trực tiếp thực hiện chữ <strong>Recycle (Tái chế)</strong> trong trường học?",
+      "opts": [
+        "Đốt túi nylon trong góc sân trường",
+        "Vứt lẫn chai nhựa vào thùng rác thực phẩm ướt",
+        "Chôn hộp xốp xuống bồn cây",
+        "Rửa sơ, phân loại chai nhựa, giấy vào thùng tái chế"
+      ],
+      "ans": 3,
+      "exp": "Phân loại rác sạch tại nguồn là điều kiện tiên quyết để quy trình tái chế đạt hiệu quả cao."
+    },
+    {
+      "id": "b32_mc21",
+      "lessonId": "b32",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Khi đi siêu thị mua hộp nhựa đựng đồ ăn nóng dùng trong lò vi sóng, loại vật liệu nào sau đây được khuyến cáo an toàn và chịu nhiệt tốt nhất trong các loại nhựa thông dụng?",
+      "opts": [
+        "Nhựa PVC chứa nhiều chlorine dễ giải phóng chất độc",
+        "Nhựa PP chịu nhiệt tốt và an toàn thực phẩm",
+        "Màng túi nylon mỏng dùng một lần không ghi nhãn",
+        "Ống nhựa dẫn nước thải công nghiệp tái chế"
+      ],
+      "ans": 1,
+      "exp": "Nhựa PP (số 5) chịu nhiệt tốt (~100–130°C) và an toàn cho hộp đựng thực phẩm hơn PVC hay túi PE mỏng."
     },
     {
       "id": "b32_tf01",
@@ -1015,7 +1165,7 @@
       "lvl": "NB",
       "q": "<strong>Kim loại</strong> nào chiếm tỉ lệ khối lượng lớn nhất trong lớp vỏ Trái Đất (~$8,23\\%$)?",
       "opts": [
-        "Aluminium (Al — Nhôm)",
+        "Aluminium",
         "Gold (Au — Vàng)",
         "Iron (Fe — Sắt)",
         "Copper (Cu — Đồng)"
@@ -1049,7 +1199,7 @@
         "Hoàn toàn ở dạng khí hòa tan",
         "Chủ yếu ở dạng acid mạnh",
         "Hoàn toàn ở dạng đơn chất kim loại tự do",
-        "Các oxide và muối (silicate, carbonate, halide...)"
+        "Các oxide và muối"
       ],
       "ans": 3,
       "exp": "Các nguyên tố trong vỏ Trái Đất chủ yếu tồn tại ở dạng oxide ($\\ce{SiO2, Al2O3, Fe2O3}$) và muối (silicate, $\\ce{CaCO3, NaCl}$)."
@@ -1093,7 +1243,7 @@
       "opts": [
         "Khoảng $15\\%$",
         "Dưới $10\\%$",
-        "Gần $75\\%$ ($46,1\\% + 28,2\\% = 74,3\\%$)",
+        "Gần $75\\%$",
         "Khoảng $30\\%$"
       ],
       "ans": 2,
@@ -1109,7 +1259,7 @@
         "Chỉ là chất thải công nghiệp",
         "Tài nguyên tái tạo nhanh sau mỗi mùa mưa",
         "Tài nguyên vô tận, tự sinh ra mỗi ngày",
-        "Tài nguyên hữu hạn, không tái tạo được trong thời gian ngắn"
+        "Tài nguyên hữu hạn, không tái tạo nhanh được"
       ],
       "ans": 3,
       "exp": "Khoáng sản hình thành qua hàng triệu năm địa chất nên là tài nguyên hữu hạn, cần khai thác tiết kiệm và hợp lí."
@@ -1121,7 +1271,7 @@
       "lvl": "TH",
       "q": "Lợi ích lớn nhất về mặt <strong>năng lượng</strong> của việc thu gom và <strong>tái chế phế liệu nhôm</strong> (lon nước ngọt, khung nhôm cũ) so với sản xuất nhôm mới từ quặng bauxite là gì?",
       "opts": [
-        "Tiết kiệm tới khoảng $95\\%$ điện năng tiêu thụ và giảm mạnh phát thải khí nhà kính",
+        "Tiết kiệm khoảng $95\\%$ điện năng và giảm $\\ce{CO2}$",
         "Không tiết kiệm được năng lượng nào mà còn tốn điện hơn",
         "Chỉ giúp giảm 1% điện năng",
         "Làm tăng lượng rác thải chôn lấp"
@@ -1136,7 +1286,7 @@
       "lvl": "TH",
       "q": "Việc khai thác khoáng sản (quặng sắt, than đá, đá vôi, cát sỏi) quá mức và không có quy hoạch sẽ gây ra hệ lụy môi trường trực tiếp nào?",
       "opts": [
-        "Cạn kiệt tài nguyên, tàn phá rừng, sạt lở đất/bờ sông và ô nhiễm nguồn nước, bụi mịn không khí",
+        "Cạn kiệt khoáng sản, sạt lở, ô nhiễm bụi và nước",
         "Làm tăng đa dạng sinh học rừng nguyên sinh",
         "Giúp ngăn chặn hoàn toàn lũ lụt",
         "Làm tăng độ phì nhiêu của đất nông nghiệp"
@@ -1151,7 +1301,7 @@
       "lvl": "TH",
       "q": "Hợp chất nào sau đây thuộc nhóm <strong>muối</strong> phổ biến trong tự nhiên (có nhiều trong nước biển hoặc núi đá)?",
       "opts": [
-        "$\\ce{NaCl}$ (muối ăn) và $\\ce{CaCO3}$ (đá vôi)",
+        "$\\ce{NaCl}$ (muối ăn) và $\\ce{CaCO3}$",
         "$\\ce{O2}$ và $\\ce{N2}$",
         "$\\ce{SiO2}$ và $\\ce{Fe2O3}$",
         "$\\ce{Al2O3}$ và $\\ce{Fe3O4}$"
@@ -1168,7 +1318,7 @@
       "opts": [
         "Vì nhôm không dẫn nhiệt",
         "Vì nhôm không tồn tại trong vỏ Trái Đất",
-        "Vì sắt dễ tách khỏi quặng bằng nhiệt luyện (đốt than khử $\\ce{Fe2O3}$), còn nhôm hoạt động mạnh hơn nhiều nên phải đợi đến khi phát minh công nghiệp điện phân nóng chảy mới tách được",
+        "Sắt dễ tách bằng nhiệt luyện, nhôm cần điện phân nóng chảy",
         "Vì sắt nhẹ hơn nhôm và rẻ hơn cát"
       ],
       "ans": 2,
@@ -1183,7 +1333,7 @@
       "opts": [
         "Xăng dầu đã đốt cháy trong động cơ",
         "Than đá đã đốt thành tro bụi",
-        "Kim loại (nhôm, thép, đồng), thủy tinh và giấy",
+        "Kim loại, thủy tinh và giấy",
         "Khí gas đã cháy thành $\\ce{CO2}$"
       ],
       "ans": 2,
@@ -1233,6 +1383,81 @@
       ],
       "ans": 2,
       "exp": "$54\\text{ tấn Al}$ cần $102\\text{ tấn }\\ce{Al2O3} \\Rightarrow m_{\\text{quặng}} = \\frac{102}{0,6} = 170\\text{ tấn}$."
+    },
+    {
+      "id": "b33_mc17",
+      "lessonId": "b33",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Bốn nguyên tố chiếm tỉ lệ khối lượng lớn nhất trong lớp vỏ Trái Đất xếp theo thứ tự <strong>giảm dần</strong> là:",
+      "opts": [
+        "Fe > Al > Si > O",
+        "Al > Fe > O > Si",
+        "O > Si > Al > Fe",
+        "Si > O > Fe > Al"
+      ],
+      "ans": 2,
+      "exp": "Thứ tự chuẩn SGK: O (46,1%) > Si (28,2%) > Al (8,23%) > Fe (5,63%)."
+    },
+    {
+      "id": "b33_mc18",
+      "lessonId": "b33",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Kim loại đứng <strong>thứ hai</strong> về hàm lượng khối lượng trong lớp vỏ Trái Đất (~$5,63\\%$, chỉ sau Nhôm) là kim loại nào?",
+      "opts": [
+        "Đồng (Cu)",
+        "Vàng (Au)",
+        "Bạc (Ag)",
+        "Sắt (Fe)"
+      ],
+      "ans": 3,
+      "exp": "Al (8,23%) là kim loại nhiều nhất, tiếp theo là Fe (5,63%)."
+    },
+    {
+      "id": "b33_mc19",
+      "lessonId": "b33",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Quặng <strong>hematite</strong> (giàu $\\ce{Fe2O3}$) và cát trắng thạch anh (giàu $\\ce{SiO2}$) đều chứa các nguyên tố tồn tại dưới dạng hợp chất vô cơ nào?",
+      "opts": [
+        "Oxide",
+        "Base tan",
+        "Hợp chất hữu cơ",
+        "Acid"
+      ],
+      "ans": 0,
+      "exp": "$\\ce{Fe2O3}$ và $\\ce{SiO2}$ đều thuộc nhóm hợp chất oxide phổ biến trong vỏ Trái Đất."
+    },
+    {
+      "id": "b33_mc20",
+      "lessonId": "b33",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Giải pháp quan trọng nào cần thực hiện sau khi kết thúc khai thác một mỏ khoáng sản lộ thiên để bảo vệ môi trường?",
+      "opts": [
+        "Xả thẳng nước thải chứa bùn quặng ra sông",
+        "San lấp an toàn và trồng phủ xanh lại cây",
+        "Bỏ hoang hố sâu không rào chắn",
+        "Đốt rác thải nhựa lấp đầy khu mỏ"
+      ],
+      "ans": 1,
+      "exp": "Hoàn nguyên môi trường giúp phục hồi thảm thực vật, chống xói mòn sạt lở và giữ gìn nguồn nước."
+    },
+    {
+      "id": "b33_mc21",
+      "lessonId": "b33",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong $500\\text{ tấn}$ đất đá vỏ Trái Đất trung bình (chứa $46,1\\%$ O và $28,2\\%$ Si theo khối lượng), tổng khối lượng của hai nguyên tố Oxygen và Silicon bằng bao nhiêu tấn?",
+      "opts": [
+        "$441,0\\text{ tấn}$",
+        "$141,0\\text{ tấn}$",
+        "$371,5\\text{ tấn}$",
+        "$230,5\\text{ tấn}$"
+      ],
+      "ans": 2,
+      "exp": "Tổng % (O + Si) $= 46,1\\% + 28,2\\% = 74,3\\% \\Rightarrow m = 500 \\cdot 74,3\\% = 371,5\\text{ tấn}$."
     },
     {
       "id": "b33_tf01",

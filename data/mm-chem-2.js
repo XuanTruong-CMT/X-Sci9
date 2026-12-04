@@ -1,281 +1,283 @@
 /**
- * X-Sci 9 Pro — Nhóm 4, Chặng 4D: Nâng cấp Sơ đồ tư duy Hóa học 9 — Chương VIII, IX & X (Bài 26 → Bài 35)
+ * X-Sci 9 Pro — Sơ đồ tư duy Hóa học 9 (Chương VIII–X: Bài 26 → Bài 35)
  * Đường dẫn: data/mm-chem-2.js
- * Chuẩn hóa 5 nhánh/bài, nhúng trực tiếp hình họa SVG từ js/svg-chem.js & liên kết Toolkit.
+ * Phong cách v1.0.2-GK-CK: Thẻ 5 nhánh • Từ khóa + Công thức + Mũi tên (→) • Trọng tâm GK/CK chuẩn SGK KNTT.
  */
 (function () {
   const S = (text, svg, caption) => ({ text, t: text, svg, caption, cap: caption });
 
   const MM_CHEM_2 = {
-    // ==================== CHƯƠNG VIII: ETHYLIC ALCOHOL & ACETIC ACID ====================
     b26: {
-      goal: 'Viết công thức cấu tạo, tính độ cồn, trình bày tính chất hóa học (cháy, tác dụng Na), 2 phương pháp điều chế ethylic alcohol và tác hại của lạm dụng rượu bia.',
+      goal: 'Nắm cấu tạo, độ cồn, tính chất hóa học, 2 cách điều chế Ethylic alcohol và tác hại của lạm dụng rượu bia.',
       toolkitTab: 'chem1',
       branches: [
-        ['1. Cấu tạo, Tính chất vật lí & Độ cồn', [
-          '<strong>Công thức:</strong> CTPT $\\ce{C2H6O}$, CTCT $\\ce{CH3-CH2-OH}$ (viết gọn $\\ce{C2H5OH}$); có <strong>nhóm –OH</strong> quyết định tính chất hóa học đặc trưng.',
-          '<strong>Vật lí:</strong> Chất lỏng không màu, mùi đặc trưng, vị cay, sôi ở $78,3^\\circ\\text{C}$, nhẹ hơn nước ($D \\approx 0,789\\text{ g/mL}$), <strong>tan vô hạn trong nước</strong>, hòa tan được iodine và nhiều chất hữu cơ.',
-          '<strong>Độ cồn (độ rượu):</strong> Là số mL ethylic alcohol nguyên chất có trong $100\\text{ mL}$ dung dịch ở $20^\\circ\\text{C}$: $$\\text{Độ cồn} = \\frac{V_{\\ce{C2H5OH}}}{V_{\\text{dd}}} \\times 100$$'
+        ['1. Cấu tạo & Tính chất vật lí', [
+          '<strong>CTPT:</strong> $\\ce{C2H6O}$ ($M=46$) • <strong>CTCT:</strong> $\\ce{CH3-CH2-OH}$ (nhóm chức <strong>–OH</strong>).',
+          '<strong>Vật lí:</strong> Lỏng không màu, mùi đặc trưng, sôi $78,3^\\circ\\text{C}$, nhẹ hơn nước ($D\\approx 0,789\\text{ g/mL}$), tan vô hạn trong nước.'
         ]],
-        ['2. Tính chất hóa học & Điều chế', [
-          '<strong>Phản ứng cháy (ngọn lửa xanh mờ, tỏa nhiều nhiệt):</strong> $$\\ce{C2H5OH + 3O2 ->[t^\\circ] 2CO2 + 3H2O}$$',
-          '<strong>Tác dụng kim loại mạnh (Na, K):</strong> Thay thế nguyên tử H trong nhóm –OH giải phóng khí $\\ce{H2}$: $$\\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}$$',
-          '<strong>2 Phương pháp điều chế:</strong><br/>• <em>Lên men tinh bột / glucose:</em> $\\ce{(C6H10O5)_n ->[+H2O] C6H12O6 ->[\\text{enzyme}] 2C2H5OH + 2CO2 ^}$.<br/>• <em>Cộng nước vào ethylene (công nghiệp):</em> $\\ce{CH2=CH2 + H2O ->[t^\\circ, \\text{acid}] C2H5OH}$.'
+        ['2. Công thức Độ cồn', [
+          '<strong>Định nghĩa:</strong> Số mL $\\ce{C2H5OH}$ nguyên chất trong $100\\text{ mL}$ dung dịch ở $20^\\circ\\text{C}$.',
+          '<strong>Công thức:</strong> $$\\text{Độ cồn} = \\frac{V_{\\ce{C2H5OH}}}{V_{\\text{dd}}} \\times 100$$',
+          S('So sánh nhanh cấu tạo & tính chất Ethylic alcohol vs Acetic acid:', 'chem_alcohol_acid', 'C2H5OH (nhóm –OH) vs CH3COOH (nhóm –COOH)')
         ]],
-        ['3. Hình họa Nhóm chức –OH & Độ cồn', [
-          S('So sánh trực quan nhóm –OH của Ethylic alcohol với nhóm –COOH của Acetic acid:', 'chem_alcohol_acid', 'Cấu tạo nhóm chức –OH và công thức tính Độ cồn theo thể tích')
+        ['3. Tính chất hóa học & Điều chế', [
+          '<strong>Phản ứng cháy:</strong> $\\ce{C2H5OH + 3O2 ->[t^\\circ] 2CO2 + 3H2O}$ (lửa xanh mờ, tỏa nhiều nhiệt).',
+          '<strong>Tác dụng Na:</strong> $\\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}$ (do có nhóm –OH).',
+          '<strong>2 cách điều chế:</strong> Lên men tinh bột/glucose ($\\ce{C6H12O6 ->[\\text{enzyme}] 2C2H5OH + 2CO2 ^}$) • Cộng nước ethylene ($\\ce{C2H4 + H2O ->[t^\\circ, H^+] C2H5OH}$).'
         ]],
-        ['4. Ứng dụng & Tác hại lạm dụng rượu bia', [
-          '<strong>Ứng dụng:</strong> Pha chế xăng sinh học <strong>E5</strong> (5% thể tích ethanol + 95% xăng khoáng), sản xuất acetic acid, dung môi pha sơn/nước hoa, cồn y tế $70^\\circ$ sát khuẩn.',
-          '<strong>Sức khỏe:</strong> Lạm dụng rượu bia gây tổn thương gan, dạ dày, hệ thần kinh, tăng nguy cơ tai nạn giao thông (nghiêm cấm uống rượu bia khi lái xe).'
+        ['4. Ứng dụng & Phòng chống tác hại', [
+          '<strong>Ứng dụng:</strong> Cồn y tế $70^\\circ$ sát khuẩn, dung môi, xăng sinh học <strong>E5</strong> ($5\\%$ thể tích ethanol).',
+          '<strong>Tác hại:</strong> Tổn thương gan, thần kinh, tai nạn giao thông → người dưới 18 tuổi không uống; đã uống rượu bia tuyệt đối không lái xe.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy tính Độ cồn:</strong> Độ cồn tính theo <strong>THỂ TÍCH (mL)</strong>, không tính theo khối lượng! Khi cần tính khối lượng cồn nguyên chất phải nhân thêm khối lượng riêng $m = V \\cdot D$.',
-          '⚠️ <strong>Bẫy cồn tác dụng Na trong dung dịch:</strong> Nếu cho Na vào cồn $90^\\circ$ (có chứa nước) thì cả $\\ce{C2H5OH}$ và $\\ce{H2O}$ đều phản ứng với Na tạo khí $\\ce{H2}$.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Độ cồn là số gam cồn trong $100\\text{ g}$ dung dịch → <strong>Chốt:</strong> Độ cồn tính theo <strong>THỂ TÍCH (mL)</strong>, muốn tìm khối lượng phải nhân $D$ ($m = V\\cdot D$).',
+          '⚠️ <strong>Hay gài:</strong> Ethylic alcohol làm quỳ tím hóa đỏ → <strong>Chốt:</strong> $\\ce{C2H5OH}$ là chất trung tính, <strong>KHÔNG</strong> làm đổi màu quỳ tím.'
         ]]
       ]
     },
 
     b27: {
-      goal: 'Trình bày cấu tạo nhóm –COOH, tính acid yếu, phản ứng ester hóa tạo ethyl acetate, phương pháp lên men giấm và các ứng dụng thực tế của acetic acid.',
+      goal: 'Nắm cấu tạo nhóm –COOH, tính acid, phản ứng ester hóa, lên men giấm và cách phân biệt C₂H₅OH với CH₃COOH.',
       toolkitTab: 'chem2',
       branches: [
-        ['1. Cấu tạo & Tính chất vật lí', [
-          '<strong>Công thức:</strong> CTPT $\\ce{C2H4O2}$, CTCT $\\ce{CH3-COOH}$; nhóm <strong>–COOH</strong> (carboxyl) gây nên tính acid đặc trưng.',
-          '<strong>Vật lí:</strong> Chất lỏng không màu, vị chua, mùi đặc trưng, sôi ở $118^\\circ\\text{C}$, tan vô hạn trong nước; <strong>giấm ăn</strong> là dung dịch chứa <strong>$2\\%\\text{–}5\\%$</strong> acetic acid.'
+        ['1. Cấu tạo & Giấm ăn', [
+          '<strong>CTPT:</strong> $\\ce{C2H4O2}$ ($M=60$) • <strong>CTCT:</strong> $\\ce{CH3-COOH}$ (nhóm <strong>–COOH</strong> gây tính acid).',
+          '<strong>Vật lí:</strong> Lỏng không màu, vị chua, tan vô hạn trong nước • <strong>Giấm ăn:</strong> dd $\\ce{CH3COOH}$ loãng $2\\text{–}5\\%$.'
         ]],
-        ['2. Tính acid & Phản ứng Ester hóa', [
-          '<strong>Tính acid đầy đủ:</strong> Làm quỳ tím hóa đỏ nhạt; tác dụng kim loại trước H, oxide base, base và muối carbonate:<br/>$$\\ce{2CH3COOH + Mg -> (CH3COO)2Mg + H2 ^}$$ $$\\ce{2CH3COOH + CaCO3 -> (CH3COO)2Ca + CO2 ^ + H2O}$$ $$\\ce{CH3COOH + NaOH -> CH3COONa + H2O}$$',
-          '<strong>Phản ứng Ester hóa (thuận nghịch):</strong> Đun nóng với ethylic alcohol có xúc tác $\\ce{H2SO4}$ đặc tạo ethyl acetate mùi thơm nhẹ, nổi lớp trên: $$\\ce{CH3COOH + C2H5OH <=>[H2SO4 đặc, t^\\circ] CH3COOC2H5 + H2O}$$',
-          '<strong>Điều chế lên men giấm:</strong> $$\\ce{C2H5OH + O2 ->[\\text{men giấm}] CH3COOH + H2O}$$'
+        ['2. Tính acid đầy đủ của $\\ce{CH3COOH}$', [
+          'Làm <strong>quỳ tím hóa đỏ</strong> • Tác dụng kim loại trước H (Mg, Zn, Fe): $\\ce{2CH3COOH + Zn -> (CH3COO)2Zn + H2 ^}$.',
+          'Tác dụng oxide base ($\\ce{CuO}$), base ($\\ce{NaOH}$) và muối carbonate ($\\ce{2CH3COOH + CaCO3 -> (CH3COO)2Ca + CO2 ^ + H2O}$ → tẩy cặn ấm).'
         ]],
-        ['3. Hình họa Thí nghiệm Ester hóa', [
-          S('Sơ đồ đun cách thủy $60\\text{–}70^\\circ\\text{C}$ tạo lớp ester ethyl acetate không tan, nổi trên dung dịch NaCl bão hòa:', 'chem_esterification', 'Thí nghiệm điều chế Ethyl acetate (CH3COOC2H5)')
+        ['3. Phản ứng Ester hóa & Lên men giấm', [
+          '<strong>Ester hóa (thuận nghịch):</strong> $$\\ce{CH3COOH + C2H5OH <=>[H2SO4 đặc, t^\\circ] CH3COOC2H5 + H2O}$$',
+          '<strong>Lên men giấm:</strong> $\\ce{C2H5OH + O2 ->[\\text{men giấm}] CH3COOH + H2O}$.'
         ]],
-        ['4. Ứng dụng thực tế', [
-          'Làm giấm ăn trong chế biến thực phẩm; <strong>tẩy cặn vôi ($\\ce{CaCO3}$)</strong> bám đáy ấm đun nước; sản xuất chất dẻo, tơ nhân tạo, dược phẩm, dung môi công nghiệp.'
+        ['4. Hình họa Thí nghiệm Ester hóa', [
+          S('Sơ đồ đun cách thủy điều chế Ethyl acetate ($M = 88$):', 'chem_esterification', 'H2SO4 đặc: xúc tác + hút nước • dd NaCl bão hòa: tách lớp ester nổi rõ trên mặt')
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Vai trò của $\\ce{H2SO4}$ đặc & dd NaCl bão hòa:</strong> $\\ce{H2SO4}$ đặc vừa làm <strong>xúc tác</strong> vừa <strong>hút nước</strong> để tăng hiệu suất; dung dịch NaCl bão hòa giúp ester <strong>tách lớp nổi rõ</strong> hơn.',
-          '⚠️ <strong>Bẫy nhận biết $\\ce{C2H5OH}$ và $\\ce{CH3COOH}$:</strong> Dùng quỳ tím (acid hóa đỏ) hoặc đá vôi $\\ce{CaCO3}$ (acid sủi bọt khí $\\ce{CO2}$); không dùng Na vì cả hai đều giải phóng $\\ce{H2}$.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Dùng kim loại Na để phân biệt $\\ce{C2H5OH}$ và $\\ce{CH3COOH}$ → <strong>Chốt:</strong> Cả hai đều sủi bọt $\\ce{H2}$ → phải dùng <strong>quỳ tím</strong> (đỏ) hoặc <strong>$\\ce{CaCO3}$</strong> (sủi $\\ce{CO2}$).',
+          '⚠️ <strong>Hay gài:</strong> $\\ce{CH3COOH}$ tác dụng được với Cu tạo $\\ce{H2}$ → <strong>Chốt:</strong> Cu đứng sau H nên <strong>KHÔNG</strong> phản ứng với dd $\\ce{CH3COOH}$.'
         ]]
       ]
     },
 
-    // ==================== CHƯƠNG IX: LIPID – CARBOHYDRATE – PROTEIN – POLYMER ====================
     b28: {
-      goal: 'Phân biệt lipid và chất béo, viết phương trình phản ứng xà phòng hóa, hiểu cơ chế giặt rửa của xà phòng và nguyên tắc sử dụng chất béo hợp lí cho sức khỏe.',
+      goal: 'Phân biệt Lipid – Chất béo, viết phản ứng xà phòng hóa, giải thích cơ chế giặt rửa và dinh dưỡng hợp lí.',
       toolkitTab: 'chem1',
       branches: [
         ['1. Khái niệm Lipid & Chất béo', [
-          '<strong>Lipid:</strong> Nhóm hợp chất hữu cơ có trong tế bào sống, không tan trong nước nhưng tan trong dung môi hữu cơ (xăng, dầu hỏa, benzene...), gồm chất béo, sáp, steroid, phospholipid.',
-          '<strong>Chất béo:</strong> Là <strong>triester của glycerol và các acid béo</strong>, công thức tổng quát $\\ce{(RCOO)3C3H5}$ (dầu thực vật thường ở thể lỏng, mỡ động vật thường ở thể rắn ở đkt).',
-          '<strong>Tính chất vật lí:</strong> Không tan trong nước, <strong>nhẹ hơn nước</strong> (nổi trên mặt nước), tan tốt trong xăng, dầu.'
+          '<strong>Lipid:</strong> Hợp chất hữu cơ không tan trong nước, tan trong dung môi hữu cơ (xăng, dầu hỏa) gồm chất béo, sáp, phospholipid...',
+          '<strong>Chất béo:</strong> Triester của glycerol và acid béo → công thức chung <strong>$\\ce{(RCOO)3C3H5}$</strong>.'
         ]],
-        ['2. Phản ứng Xà phòng hóa (Thủy phân trong kiềm)', [
-          '<strong>Phương trình tổng quát:</strong> $$\\ce{(RCOO)3C3H5 + 3NaOH ->[t^\\circ] 3RCOONa + C3H5(OH)3}$$',
-          '<strong>Sản phẩm:</strong> Muối sodium (hoặc potassium) của acid béo — thành phần chính của <strong>xà phòng</strong> — và <strong>glycerol</strong> $\\ce{C3H5(OH)3}$.'
+        ['2. Tính chất vật lí & Trạng thái', [
+          '<strong>Không tan trong nước, nhẹ hơn nước</strong> (nổi váng trên mặt canh).',
+          '<strong>Dầu thực vật:</strong> Thường ở thể lỏng • <strong>Mỡ động vật:</strong> Thường ở thể rắn ở điều kiện thường.'
         ]],
-        ['3. Hình họa Phản ứng & Cơ chế giặt rửa', [
-          S('Cấu tạo phân tử xà phòng gồm đuôi kị nước (bám vết dầu mỡ) và đầu ưa nước (kéo vết bẩn hòa vào nước):', 'chem_saponification', 'Phản ứng xà phòng hóa chất béo và cơ chế tẩy rửa của xà phòng')
+        ['3. Phản ứng Xà phòng hóa', [
+          '$$\\ce{(RCOO)3C3H5 + 3NaOH ->[t^\\circ] 3RCOONa + C3H5(OH)3}$$',
+          'Tỉ lệ mol chuẩn: $1\\text{ chất béo} : 3\\text{ NaOH} : 3\\text{ muối (xà phòng)} : 1\\text{ glycerol }(M=92)$.',
+          '<strong>Bảo toàn khối lượng:</strong> $m_{\\text{chất béo}} + m_{\\ce{NaOH}} = m_{\\text{muối}} + m_{\\text{glycerol}}$.'
         ]],
-        ['4. Vai trò sinh học & Dinh dưỡng phòng béo phì', [
-          '<strong>Vai trò:</strong> Nguồn cung cấp và dự trữ năng lượng cao cho cơ thể, cấu tạo màng tế bào, hòa tan vitamin tan trong dầu (A, D, E, K).',
-          '<strong>Ăn uống lành mạnh:</strong> Ưu tiên chất béo không bão hòa (dầu ô liu, dầu đậu nành, cá béo giàu omega-3, các loại hạt); hạn chế mỡ động vật, đồ chiên rán nhiều lần để phòng béo phì và bệnh tim mạch.'
+        ['4. Cơ chế giặt rửa & Dinh dưỡng', [
+          S('Cấu tạo phân tử xà phòng và cơ chế làm sạch vết dầu mỡ:', 'chem_saponification', 'Đuôi R– kị nước bám dầu mỡ • Đầu –COO⁻ ưa nước kéo vào nước'),
+          '<strong>Dinh dưỡng:</strong> Dự trữ năng lượng, hòa tan vitamin A, D, E, K • Hạn chế mỡ bão hòa & dầu chiên lại nhiều lần.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy tẩy vết dầu mỡ trên áo:</strong> Nước lạnh không hòa tan dầu mỡ — phải dùng xà phòng/nước rửa chén hoặc dung môi hữu cơ (xăng thơm, cồn).',
-          '⚠️ <strong>Bẫy tỉ lệ mol xà phòng hóa:</strong> Luôn cần đúng <strong>$3\\text{ mol NaOH}$</strong> cho $1\\text{ mol}$ chất béo và thu được $1\\text{ mol}$ glycerol ($M = 92$).'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Dầu hỏa/dầu bôi trơn máy cũng là chất béo → <strong>Chốt:</strong> Dầu khoáng là <strong>hydrocarbon</strong> (không xà phòng hóa), chỉ dầu ăn/mỡ động vật mới là chất béo.',
+          '⚠️ <strong>Hay gài:</strong> Nhầm đuôi R– là đầu ưa nước → <strong>Chốt:</strong> Đuôi $R-$ <strong>kị nước</strong> (ưa dầu), đầu $\\ce{-COO^-}$ <strong>ưa nước</strong>.'
         ]]
       ]
     },
 
     b29: {
-      goal: 'Nêu tính chất vật lí, cấu tạo sơ lược và phân biệt được Glucose ($\\ce{C6H12O6}$) với Saccharose ($\\ce{C12H22O11}$) qua phản ứng tráng bạc, lên men rượu và thủy phân.',
+      goal: 'So sánh Glucose và Saccharose, nắm phản ứng tráng bạc, lên men rượu, thủy phân và cách nhận biết.',
       toolkitTab: 'chem1',
       branches: [
-        ['1. Khái niệm Carbohydrate & Trạng thái tự nhiên', [
-          '<strong>Carbohydrate:</strong> Hợp chất hữu cơ chứa C, H, O thường có dạng chung $\\ce{C_n(H2O)_m}$ (gồm glucose, saccharose, tinh bột, cellulose).',
-          '<strong>Glucose ($\\ce{C6H12O6}$, $M = 180$):</strong> Chất rắn kết tinh, không màu, vị ngọt, tan tốt trong nước; có nhiều trong <strong>quả nho chín</strong>, mật ong và trong máu người (~0,1%).',
-          '<strong>Saccharose ($\\ce{C12H22O11}$, $M = 342$):</strong> Rắn kết tinh, không màu, ngọt hơn glucose, tan rất tốt trong nước; có nhiều trong <strong>cây mía</strong>, củ cải đường, hoa thốt nốt.'
+        ['1. Trạng thái tự nhiên & Tính chất vật lí', [
+          '<strong>Glucose ($\\ce{C6H12O6}$, $M=180$):</strong> Nhiều trong nho chín, mật ong, máu người (~$0,1\\%$).',
+          '<strong>Saccharose ($\\ce{C12H22O11}$, $M=342$):</strong> Đường mía, đường củ cải, đường thốt nốt.',
+          '<strong>Điểm chung:</strong> Rắn kết tinh không màu, vị ngọt (saccharose ngọt hơn), tan tốt trong nước.'
         ]],
-        ['2. Tính chất hóa học cốt lõi', [
-          '<strong>1. Phản ứng Tráng bạc của Glucose (với $\\ce{AgNO3/NH3}, t^\\circ$):</strong> $$\\ce{C6H12O6 + Ag2O ->[\\text{dd } NH3, t^\\circ] C6H12O7 + 2Ag v}$$ (Tạo lớp bạc sáng bóng bám thành ống nghiệm; <strong>Saccharose KHÔNG phản ứng</strong>).',
-          '<strong>2. Lên men rượu từ Glucose:</strong> $$\\ce{C6H12O6 ->[\\text{enzyme}] 2C2H5OH + 2CO2 ^}$$',
-          '<strong>3. Thủy phân Saccharose (acid hoặc enzyme, $t^\\circ$):</strong> $$\\ce{C12H22O11 + H2O ->[\\text{acid/enzyme, } t^\\circ] C6H12O6\\text{ (glucose)} + C6H12O6\\text{ (fructose)}}$$'
+        ['2. Tính chất hóa học của Glucose', [
+          '<strong>Phản ứng tráng bạc:</strong> $\\ce{C6H12O6 + Ag2O ->[\\text{dd } NH3, t^\\circ] C6H12O7 + 2Ag v}$ ($1\\text{ mol glu} \\to 2\\text{ mol Ag}$).',
+          '<strong>Lên men rượu:</strong> $\\ce{C6H12O6 ->[\\text{enzyme}] 2C2H5OH + 2CO2 ^}$ (không bị thủy phân).'
         ]],
-        ['3. Hình họa Thí nghiệm Tráng bạc phân biệt', [
-          S('So sánh hiện tượng khi đun nóng nhẹ Glucose và Saccharose với dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$:', 'chem_silver_mirror', 'Glucose tạo lớp gương bạc sáng; Saccharose không phản ứng trực tiếp')
+        ['3. Tính chất hóa học của Saccharose', [
+          '<strong>Không</strong> tráng bạc trực tiếp • <strong>Phản ứng thủy phân (acid/enzyme, $t^\\circ$):</strong>',
+          '$$\\ce{C12H22O11 + H2O ->[\\text{acid/enzyme, } t^\\circ] C6H12O6\\text{ (glucose)} + C6H12O6\\text{ (fructose)}}$$'
         ]],
-        ['4. Ứng dụng & Vai trò sinh học', [
-          '<strong>Glucose:</strong> Cung cấp năng lượng trực tiếp cho tế bào (truyền dịch y tế cho người suy nhược), tráng gương/ruột phích, sản xuất cồn và vitamin C.',
-          '<strong>Saccharose:</strong> Làm đường ăn thực phẩm, bánh kẹo, nước giải khát và pha chế thuốc (cần hạn chế đường tinh luyện để tránh sâu răng, tiểu đường).'
+        ['4. Hình họa Nhận biết Glucose & Saccharose', [
+          S('Phân biệt trực tiếp Glucose và Saccharose bằng $\\ce{AgNO3/NH3}$:', 'chem_silver_mirror', 'Glucose → lớp Ag sáng bóng • Saccharose → không phản ứng trực tiếp')
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy Saccharose tráng bạc:</strong> Saccharose <strong>KHÔNG tráng bạc trực tiếp</strong>, nhưng dung dịch <strong>SAU KHI thủy phân</strong> (chứa glucose + fructose) lại tham gia phản ứng tráng bạc (1 mol saccharose thủy phân cho $4\\text{ mol Ag}$).',
-          '⚠️ <strong>Bẫy tỉ lệ mol:</strong> $1\\text{ mol}$ glucose tráng bạc tạo <strong>$2\\text{ mol Ag}$</strong>; lên men tạo <strong>$2\\text{ mol }\\ce{C2H5OH} + 2\\text{ mol }\\ce{CO2}$</strong>.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Đun saccharose với $\\ce{H2SO4}$ loãng rồi trung hòa, cho tráng bạc → bảo không phản ứng → <strong>Chốt:</strong> <strong>CÓ tráng bạc</strong> vì sau thủy phân tạo glucose + fructose.',
+          '⚠️ <strong>Hay gài:</strong> Quên hệ số $2$ khi tính Ag từ glucose → <strong>Chốt:</strong> Luôn nhớ tỉ lệ $n_{\\ce{Ag}} = 2n_{\\text{glucose}}$.'
         ]]
       ]
     },
 
     b30: {
-      goal: 'So sánh trạng thái, cấu tạo, phản ứng thủy phân và phản ứng màu đặc trưng với dung dịch iodine ($\\ce{I2}$) giữa Tinh bột và Cellulose.',
+      goal: 'So sánh Tinh bột và Cellulose (tính tan, phản ứng thủy phân, nhận biết bằng iodine I₂) và quá trình quang hợp.',
       toolkitTab: 'chem1',
       branches: [
-        ['1. Trạng thái tự nhiên & Tính chất vật lí', [
-          '<strong>Tinh bột $\\ce{(C6H10O5)_n}$:</strong> Chất rắn dạng bột màu trắng, <strong>không tan trong nước lạnh</strong>, tan một phần trong nước nóng tạo <strong>hồ tinh bột</strong>; có nhiều trong gạo, ngô, khoai, sắn.',
-          '<strong>Cellulose $\\ce{(C6H10O5)_m}$:</strong> Chất rắn dạng sợi màu trắng, <strong>không tan trong nước</strong> (cả nước nóng) và dung môi hữu cơ thông thường; tạo khung thành tế bào thực vật (bông gần 98%, gỗ 40–50%).'
+        ['1. Trạng thái & Tính tan', [
+          '<strong>Công thức dạng polymer:</strong> $\\ce{(C6H10O5)_n}$ (mắt xích $M = 162$).',
+          '<strong>Tinh bột:</strong> Gạo, ngô, khoai, sắn → không tan nước lạnh, tạo <strong>hồ tinh bột</strong> trong nước nóng.',
+          '<strong>Cellulose:</strong> Sợi bông (~$98\\%$), gỗ ($40\\text{–}50\\%$), thành TB thực vật → <strong>không tan</strong> cả nước lạnh & nóng.'
         ]],
-        ['2. Tính chất hóa học & Quang hợp', [
-          '<strong>Phản ứng màu với Iodine (nhận biết tinh bột):</strong> Nhỏ dung dịch $\\ce{I2}$ vào hồ tinh bột (hoặc lát khoai/cơm) xuất hiện màu <strong>xanh tím</strong> đặc trưng (đun nóng mất màu, để nguội hiện lại); cellulose <strong>không</strong> tạo màu xanh tím.',
-          '<strong>Phản ứng thủy phân hoàn toàn (đều tạo Glucose):</strong> $$\\ce{(C6H10O5)_n + nH2O ->[\\text{acid hoặc enzyme, } t^\\circ] nC6H12O6}$$',
-          '<strong>Sự tạo thành trong cây xanh (Quang hợp):</strong> $$\\ce{6nCO2 + 5nH2O ->[\\text{ánh sáng, diệp lục}] (C6H10O5)_n + 6nO2 ^}$$'
+        ['2. Phản ứng Thủy phân & Quang hợp', [
+          '<strong>Thủy phân hoàn toàn (acid/enzyme, $t^\\circ$):</strong> $\\ce{(C6H10O5)_n + nH2O -> nC6H12O6}$ (đều tạo <strong>glucose</strong>).',
+          '<strong>Quang hợp tạo tinh bột/cellulose:</strong> $\\ce{6nCO2 + 5nH2O ->[\\text{as, diệp lục}] (C6H10O5)_n + 6nO2 ^}$.'
         ]],
-        ['3. Hình họa Thí nghiệm phân biệt bằng Iodine', [
-          S('Nhỏ dung dịch $\\ce{I2}$ vào ống nghiệm hồ tinh bột và mẫu sợi cellulose:', 'chem_starch_iodine', 'Hồ tinh bột chuyển xanh tím với dung dịch I2; Cellulose không đổi màu')
+        ['3. Phản ứng màu với Iodine ($\\ce{I2}$)', [
+          S('Nhận biết Hồ tinh bột và Cellulose bằng dung dịch Iodine:', 'chem_starch_iodine', 'Hồ tinh bột + I2 → màu xanh tím • Cellulose + I2 → không đổi màu'),
+          '<strong>Mẹo nhớ:</strong> Đun nóng hồ tinh bột + $\\ce{I2}$ → mất màu; để nguội → hiện lại màu xanh tím.'
         ]],
         ['4. Ứng dụng & Vai trò sinh học', [
-          '<strong>Tinh bột:</strong> Nguồn lương thực chính cung cấp năng lượng; sản xuất glucose, ethylic alcohol, hồ dán.',
-          '<strong>Cellulose:</strong> Sản xuất giấy, sợi bông vải dệt, vật liệu xây dựng đồ gỗ; là <strong>chất xơ</strong> hỗ trợ tiêu hóa (người không có enzyme tiêu hóa cellulose như động vật ăn cỏ).'
+          '<strong>Tinh bột:</strong> Lương thực chính (nhai kĩ cơm thấy ngọt do enzyme amylase thủy phân một phần).',
+          '<strong>Cellulose:</strong> Sản xuất giấy, vải cotton, đồ gỗ; chất xơ giúp kích thích nhu động ruột.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy đồng phân kinh điển:</strong> Tuy cùng viết dạng $\\ce{(C6H10O5)_n}$, nhưng số mắt xích của cellulose lớn hơn rất nhiều ($m \\gg n$) nên tinh bột và cellulose <strong>KHÔNG PHẢI đồng phân của nhau</strong>!',
-          '⚠️ <strong>Chuỗi phân biệt 3 lọ (Glucose, Saccharose, Hồ tinh bột):</strong> Dùng $\\ce{I2}$ nhận Hồ tinh bột (xanh tím) → dùng $\\ce{AgNO3/NH3}$ ($t^\\circ$) nhận Glucose (tráng bạc) → còn lại Saccharose.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Tinh bột và cellulose là đồng phân của nhau vì cùng viết $\\ce{(C6H10O5)_n}$ → <strong>Chốt:</strong> <strong>KHÔNG phải đồng phân</strong> vì số mắt xích khác xa nhau ($m_{\\text{cell}} \\gg n_{\\text{tb}}$).',
+          '⚠️ <strong>Hay gài:</strong> Dùng quỳ tím phân biệt hồ tinh bột, glucose, saccharose → <strong>Chốt:</strong> Dùng <strong>$\\ce{I2}$</strong> (nhận hồ tinh bột) → dùng <strong>$\\ce{AgNO3/NH3}$</strong> (nhận glucose) → còn lại saccharose.'
         ]]
       ]
     },
 
     b31: {
-      goal: 'Nêu thành phần nguyên tố, cấu tạo chuỗi peptide, 3 tính chất hóa học đặc trưng (thủy phân, đông tụ, đốt cháy mùi khét) và cách phân biệt tơ tằm với tơ nylon.',
+      goal: 'Nắm thành phần, cấu tạo, 3 tính chất đặc trưng của Protein (thủy phân, đông tụ, đốt cháy) và cách phân biệt tơ.',
       branches: [
-        ['1. Thành phần & Cấu tạo phân tử Protein', [
-          '<strong>Thành phần nguyên tố:</strong> Gồm <strong>C, H, O, N</strong> (luôn có Nitrogen) và có thể thêm lượng nhỏ S, P, Fe...',
-          '<strong>Cấu tạo:</strong> Hợp chất hữu cơ thiên nhiên có khối lượng phân tử rất lớn, cấu tạo từ nhiều đơn phân <strong>amino acid</strong> liên kết với nhau bằng <strong>liên kết peptide</strong> tạo chuỗi polypeptide.'
+        ['1. Thành phần & Cấu tạo', [
+          '<strong>Nguyên tố:</strong> Luôn có <strong>C, H, O, N</strong> (có thể thêm S, P, Fe...) → khác lipid/carbohydrate (chỉ C, H, O).',
+          '<strong>Cấu tạo:</strong> Polymer thiên nhiên gồm rất nhiều đơn phân <strong>amino acid</strong> liên kết với nhau.'
         ]],
-        ['2. 3 Tính chất hóa học đặc trưng', [
-          '<strong>1. Phản ứng thủy phân:</strong> Đun nóng với dung dịch acid, base hoặc nhờ xúc tác enzyme tạo ra hỗn hợp các <strong>amino acid</strong>: $$\\text{Protein} + \\ce{H2O} \\xrightarrow{\\text{acid/base/enzyme, } t^\\circ} \\text{Hỗn hợp amino acid}$$',
-          '<strong>2. Sự đông tụ Protein:</strong> Dưới tác dụng của <strong>nhiệt độ cao</strong> (luộc trứng, nấu riêu cua), <strong>acid</strong> (vắt chanh vào sữa tươi), <strong>base</strong> hoặc muối kim loại nặng, protein bị biến tính và <strong>đông tụ</strong> thành khối rắn.',
-          '<strong>3. Phản ứng phân hủy bởi nhiệt (đốt cháy):</strong> Protein cháy tạo ra chất bay hơi có <strong>mùi khét đặc trưng</strong> (giống mùi tóc cháy hoặc sừng cháy).'
+        ['2. Tính chất hóa học đặc trưng', [
+          '<strong>Thủy phân (acid/base/enzyme, $t^\\circ$):</strong> $\\text{Protein} + \\ce{H2O} \\to \\text{Hỗn hợp amino acid}$ (ứng dụng làm nước mắm).',
+          '<strong>Sự đông tụ:</strong> Bị đông cứng khi đun nóng (luộc trứng, riêu cua) hoặc gặp acid/base/muối kim loại nặng (vắt chanh vào sữa).',
+          '<strong>Đốt cháy:</strong> Có <strong>mùi khét đặc trưng như tóc cháy / sừng cháy</strong>.'
         ]],
-        ['3. Hình họa Thí nghiệm phân biệt sợi tơ', [
-          S('Dùng phương pháp đốt cháy phân biệt tơ tằm/len (protein) với tơ nylon (tơ tổng hợp):', 'chem_protein_polymer', 'Đốt tơ tằm có mùi khét tóc cháy, tro vỡ vụn; tơ nylon vón cục cứng')
+        ['3. Hình họa Phân biệt Tơ bằng đốt cháy', [
+          S('Phân biệt sợi protein tự nhiên (tơ tằm, len) và tơ tổng hợp (nylon):', 'chem_protein_polymer', 'Tơ tằm/len cháy mùi tóc khét, tro dễ bóp vụn ↔ Tơ nylon vón cục nhựa cứng')
         ]],
-        ['4. Vai trò sinh học & Thực phẩm giàu Protein', [
-          '<strong>Vai trò:</strong> Thành phần thiết yếu cấu tạo cơ thể sống (cơ bắp, tóc, móng, da, enzyme, kháng thể, hemoglobin vận chuyển oxygen).',
-          '<strong>Nguồn thực phẩm:</strong> Thịt, cá, trứng, sữa, tôm cua (đạm động vật) và đậu nành, các loại đậu hạt (đạm thực vật).'
+        ['4. Vai trò dinh dưỡng & Sơ cứu', [
+          '<strong>Nguồn đạm:</strong> Thịt, cá, trứng, sữa, đậu nành → xây dựng cơ bắp, enzyme, kháng thể, hemoglobin.',
+          '<strong>Sơ cứu ngộ độc kim loại nặng:</strong> Uống ngay lòng trắng trứng sống/sữa tươi để protein đông tụ giữ ion kim loại nặng.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Giải thích hiện tượng đời sống:</strong> Nấu canh cua thấy thịt cua nổi thành mảng (đông tụ protein bởi nhiệt); lòng trắng trứng giúp giải độc tạm thời khi nuốt nhầm muối kim loại nặng ($\\ce{Pb^{2+}, Hg^{2+}}$) do tạo phức đông tụ giữ ion độc.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Giặt lụa tơ tằm/len bằng nước rất nóng hoặc xà phòng kiềm mạnh → <strong>Chốt:</strong> Protein dễ bị thủy phân/biến tính làm sợi vải xơ cứng, hỏng.',
+          '⚠️ <strong>Hay gài:</strong> Phân biệt lòng trắng trứng, hồ tinh bột, glucose → <strong>Chốt:</strong> Đun nóng (đông tụ → trứng) → $\\ce{I2}$ (xanh tím → tinh bột) → tráng bạc (glucose).'
         ]]
       ]
     },
 
     b32: {
-      goal: 'Nêu khái niệm polymer, phân loại chất dẻo – tơ – cao su – composite, viết phản ứng trùng hợp tạo PE/PP và vận dụng nguyên tắc 5R bảo vệ môi trường.',
+      goal: 'Phân loại Polymer, nắm đặc tính 4 vật liệu polymer (Chất dẻo, Tơ, Cao su, Composite) và nguyên tắc 5R giảm rác nhựa.',
       branches: [
         ['1. Khái niệm & Phân loại Polymer', [
-          '<strong>Khái niệm:</strong> Polymer là những chất có khối lượng phân tử rất lớn, gồm nhiều <strong>mắt xích</strong> (monomer) liên kết lặp đi lặp lại với nhau (hệ số $n$ rất lớn).',
-          '<strong>Phân loại theo nguồn gốc:</strong><br/>• <em>Polymer thiên nhiên:</em> Tinh bột, cellulose, tơ tằm, cao su thiên nhiên.<br/>• <em>Polymer tổng hợp:</em> Polyethylene (PE), polypropylene (PP), PVC, tơ nylon, cao su buna.'
+          '<strong>Polymer:</strong> Đại phân tử gồm nhiều mắt xích (monomer) lặp lại với hệ số $n$ rất lớn.',
+          '<strong>Thiên nhiên:</strong> Tinh bột, cellulose, tơ tằm, cao su thiên nhiên.',
+          '<strong>Tổng hợp:</strong> PE $\\ce{(-CH2-CH2-)_n}$, PP $\\ce{(-CH2-CH(CH3)-)_n}$, PVC $\\ce{(-CH2-CHCl-)_n}$, tơ nylon.'
         ]],
-        ['2. 4 Loại vật liệu Polymer thông dụng', [
-          '<strong>Chất dẻo:</strong> Có tính dẻo (dễ uốn, đúc khuôn): <strong>PE</strong> $\\ce{(-CH2-CH2-)_n}$ (túi nylon, màng bọc), <strong>PP</strong> (hộp thực phẩm, ống hút), <strong>PVC</strong> (ống nước, vỏ bọc dây điện).',
-          '<strong>Tơ:</strong> Vật liệu dạng sợi mảnh, bền (tơ thiên nhiên: bông, tơ tằm; tơ tổng hợp: nylon, polyester).',
-          '<strong>Cao su:</strong> Có tính <strong>đàn hồi</strong> cao, không thấm nước/khí, cách điện (lốp xe, găng tay, dây thun).',
-          '<strong>Vật liệu Composite:</strong> Tổ hợp từ 2 thành phần trở lên gồm <strong>vật liệu cốt</strong> (sợi thủy tinh, sợi carbon) + <strong>vật liệu nền</strong> (nhựa polymer) → siêu nhẹ, siêu bền (thân máy bay, tàu thuyền, ống dẫn).'
+        ['2. Chất dẻo, Tơ & Cao su', [
+          '<strong>Chất dẻo (PE, PP, PVC):</strong> Tính dẻo, dễ tạo hình khi đun nóng (túi, hộp chịu nhiệt PP, ống nước PVC).',
+          '<strong>Tơ:</strong> Dạng sợi dài, mảnh, bền (bông, tơ tằm, nylon) • <strong>Cao su:</strong> Tính <strong>đàn hồi</strong> cao, cách điện (lốp xe, găng tay).'
         ]],
-        ['3. Hình họa Nguyên tắc 5R giảm rác thải nhựa', [
-          S('5 bước hành động giảm thiểu ô nhiễm rác thải nhựa khó phân hủy sinh học:', 'chem_protein_polymer', 'Nguyên tắc 5R: Renew – Refuse – Reduce – Reuse – Recycle')
+        ['3. Vật liệu Composite', [
+          '<strong>Cấu tạo:</strong> Vật liệu <strong>nền</strong> (polymer) + vật liệu <strong>cốt</strong> (sợi thủy tinh, sợi carbon, bột gỗ).',
+          '<strong>Ưu điểm:</strong> Siêu nhẹ, siêu bền, chống ăn mòn → vỏ máy bay, tàu thuyền, cánh tuabin điện gió.'
         ]],
-        ['4. Phản ứng trùng hợp & Ô nhiễm nhựa', [
-          '<strong>Tổng hợp PE:</strong> $$\\ce{nCH2=CH2 ->[t^\\circ, p, \\text{xt}] (-CH2-CH2-)_n}$$',
-          '<strong>Tác hại rác thải nhựa:</strong> Hầu hết chất dẻo tổng hợp mất hàng trăm năm mới phân hủy, tạo <strong>vi nhựa</strong> xâm nhập chuỗi thức ăn và gây ô nhiễm đại dương; đốt nhựa bừa bãi sinh khí độc (HCl từ PVC, dioxin).'
+        ['4. Giảm thiểu ô nhiễm nhựa — Nguyên tắc 5R', [
+          S('5 chữ R bảo vệ môi trường khỏi rác thải nhựa:', 'chem_protein_polymer', '5R: Renew – Refuse – Reduce – Reuse – Recycle'),
+          'Rác nhựa tồn tại hàng trăm năm, vỡ thành <strong>vi nhựa</strong> xâm nhập chuỗi thức ăn.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Nhớ đúng 5 chữ R:</strong> <strong>Renew</strong> (làm mới) – <strong>Refuse</strong> (từ chối nhựa dùng 1 lần) – <strong>Reduce</strong> (tiết giảm) – <strong>Reuse</strong> (tái sử dụng) – <strong>Recycle</strong> (tái chế).',
-          '⚠️ <strong>Lưu ý tên mắt xích:</strong> PE điều chế từ <em>ethylene</em> ($\\ce{CH2=CH2}$); PP điều chế từ <em>propylene</em> ($\\ce{CH2=CH-CH3}$).'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Đốt rác thải nhựa PVC ngoài trời cho sạch → <strong>Chốt:</strong> PVC chứa Cl nên khi đốt sinh khí độc <strong>HCl và dioxin</strong> cực hại.',
+          '⚠️ <strong>Hay gài:</strong> Nhầm mắt xích PE ($M=28$) với PP ($M=42$) và PVC ($M=62,5$) → <strong>Chốt:</strong> Lấy $M_{\\text{polymer}} / M_{\\text{mắt xích}}$ để tìm hệ số trùng hợp $n$.'
         ]]
       ]
     },
 
-    // ==================== CHƯƠNG X: TÀI NGUYÊN VỎ TRÁI ĐẤT ====================
     b33: {
-      goal: 'Nêu hàm lượng các nguyên tố phổ biến nhất trong vỏ Trái Đất, dạng hợp chất chủ yếu (oxide, muối) và giải thích lợi ích của việc tái chế tài nguyên.',
+      goal: 'Nắm 4 nguyên tố phổ biến nhất vỏ Trái Đất, dạng tồn tại khoáng sản và lợi ích của việc tái chế vật liệu.',
       branches: [
-        ['1. Thành phần nguyên tố Vỏ Trái Đất', [
-          '<strong>4 nguyên tố chiếm tỉ lệ khối lượng cao nhất:</strong> <strong>Oxygen (46,1%)</strong> > <strong>Silicon (28,2%)</strong> > <strong>Aluminium (8,23%)</strong> > <strong>Iron (5,63%)</strong>.',
-          '<strong>Nhận xét nhanh:</strong> Phi kim nhiều nhất là <strong>O</strong>; bán kim/nguyên tố nhiều thứ hai là <strong>Si</strong>; kim loại phổ biến nhất là <strong>Al</strong> (nhôm), thứ hai là <strong>Fe</strong> (sắt).'
+        ['1. Thành phần nguyên tố vỏ Trái Đất', [
+          '<strong>4 nguyên tố nhiều nhất (% khối lượng):</strong> <strong>O ($46,1\\%$) > Si ($28,2\\%$) > Al ($8,23\\%$) > Fe ($5,63\\%$)</strong>.',
+          'Riêng O và Si cộng lại chiếm tới <strong>$74,3\\%$</strong> (gần 3/4 khối lượng vỏ Trái Đất).'
         ]],
-        ['2. Dạng tồn tại của các chất trong tự nhiên', [
-          'Hầu hết nguyên tố tồn tại ở dạng <strong>hợp chất</strong> trong đá và khoáng vật, chủ yếu thuộc 2 nhóm:',
-          '• <strong>Oxide:</strong> $\\ce{SiO2}$ (cát thạch anh), $\\ce{Al2O3}$ (quặng bauxite), $\\ce{Fe2O3}$ (quặng hematite), $\\ce{Fe3O4}$ (magnetite).<br/>• <strong>Muối:</strong> Muối silicate (đất sét, cao lanh, mica), muối carbonate ($\\ce{CaCO3}$ trong đá vôi), muối halide ($\\ce{NaCl}$ trong nước biển).'
+        ['2. Dạng tồn tại trong tự nhiên', [
+          'Chủ yếu ở dạng <strong>Oxide</strong> ($\\ce{SiO2}$ trong cát, $\\ce{Al2O3}$ trong bauxite, $\\ce{Fe2O3}$ trong hematite) và <strong>Muối</strong> ($\\ce{CaCO3}$ trong đá vôi, $\\ce{NaCl}$ nước biển, silicate đất sét).',
+          'Khoáng sản là tài nguyên <strong>hữu hạn, không tái tạo</strong> trong thời gian ngắn.'
         ]],
-        ['3. Hình họa Biểu đồ nguyên tố Vỏ Trái Đất', [
-          S('Biểu đồ tỉ lệ phần trăm khối lượng các nguyên tố chủ yếu cấu tạo nên lớp vỏ Trái Đất:', 'chem_crust_carbon', 'Hàm lượng O (46,1%), Si (28,2%), Al (8,23%), Fe (5,63%) trong vỏ Trái Đất')
+        ['3. Biểu đồ vỏ Trái Đất', [
+          S('Tỉ lệ % khối lượng các nguyên tố chính trong vỏ Trái Đất:', 'chem_crust_carbon', 'Nguyên tố nhiều nhất: O (46,1%) • Kim loại nhiều nhất: Al (8,23%)')
         ]],
-        ['4. Khai thác hợp lí & Lợi ích Tái chế', [
-          '<strong>Tài nguyên khoáng sản là hữu hạn:</strong> Khai thác quá mức gây cạn kiệt mỏ, sạt lở đất và ô nhiễm nguồn nước.',
-          '<strong>Lợi ích tái chế (kim loại, thủy tinh, giấy, nhựa):</strong> Tiết kiệm tài nguyên thiên nhiên, <strong>tiết kiệm năng lượng</strong> (tái chế nhôm tiết kiệm tới ~95% điện năng so với điện phân quặng bauxite) và giảm phát thải khí nhà kính.'
+        ['4. Khai thác bền vững & Tái chế', [
+          '<strong>Tái chế (nhôm, thép, thủy tinh, giấy):</strong> Tiết kiệm tài nguyên, giảm rác chôn lấp, giảm khí $\\ce{CO2}$.',
+          '<strong>Nổi bật:</strong> Tái chế phế liệu nhôm tiết kiệm tới <strong>~$95\\%$ điện năng</strong> so với điện phân quặng bauxite.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy kim loại vs nguyên tố nhiều nhất:</strong> <em>Nguyên tố</em> nhiều nhất vỏ Trái Đất là <strong>Oxygen</strong>; nhưng <em>kim loại</em> nhiều nhất vỏ Trái Đất là <strong>Aluminium (Al)</strong> (nhiều bạn hay chọn nhầm Fe!).'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Hỏi "Kim loại nhiều nhất vỏ Trái Đất" → chọn Oxygen hoặc Sắt → <strong>Chốt:</strong> Oxygen là phi kim; <strong>Nhôm (Al = 8,23%)</strong> nhiều hơn Sắt (Fe = 5,63%).',
+          '⚠️ <strong>Hay gài:</strong> Na, K tồn tại dạng đơn chất tự do trong vỏ Trái Đất → <strong>Chốt:</strong> Hoạt động cực mạnh nên chỉ tồn tại dạng <strong>hợp chất</strong> (muối $\\ce{NaCl, KCl}$).'
         ]]
       ]
     },
 
     b34: {
-      goal: 'Trình bày các phản ứng và ứng dụng của đá vôi ($\\ce{CaCO3}$), vai trò silicon bán dẫn và nguyên liệu – quy trình sản xuất gốm sứ, thủy tinh, xi măng.',
+      goal: 'Viết chuỗi chuyển hóa Đá vôi (CaCO₃), nắm vai trò Silicon và nguyên liệu 3 ngành công nghiệp Silicate.',
       branches: [
-        ['1. Đá vôi ($\\ce{CaCO3}$) & Ứng dụng', [
-          '<strong>Thành phần chính:</strong> Calcium carbonate ($\\ce{CaCO3}$), không tan trong nước, dễ phản ứng với acid (sủi bọt $\\ce{CO2}$).',
-          '<strong>Chuỗi chuyển hóa nung vôi:</strong> $$\\ce{CaCO3 ->[t^\\circ] CaO + CO2 ^} \\quad ; \\quad \\ce{CaO + H2O -> Ca(OH)2}$$',
-          '<strong>Ứng dụng:</strong> Nung vôi sống ($\\ce{CaO}$) khử chua đất nông nghiệp, làm vật liệu xây dựng, sản xuất xi măng, thủy tinh, phấn viết bảng, bột độn giấy/nhựa.'
+        ['1. Đá vôi ($\\ce{CaCO3}$) & Chuỗi chuyển hóa', [
+          '<strong>Nung vôi ($900\\text{–}1000^\\circ\\text{C}$):</strong> $\\ce{CaCO3 ->[t^\\circ] CaO + CO2 ^}$.',
+          '<strong>Tôi vôi (tỏa nhiệt mạnh):</strong> $\\ce{CaO + H2O -> Ca(OH)2}$ (dùng khử chua đất phèn, xây dựng).',
+          '<strong>Vữa vôi đông cứng:</strong> $\\ce{Ca(OH)2 + CO2 -> CaCO3 v + H2O}$.'
         ]],
-        ['2. Silicon (Si) & Ngành Công nghiệp Bán dẫn', [
-          '<strong>Điều chế từ cát ($\\ce{SiO2}$):</strong> Khử $\\ce{SiO2}$ ở nhiệt độ cao trong lò điện rồi tinh chế đạt độ tinh khiết siêu cao.',
-          '<strong>Ứng dụng công nghệ cao:</strong> Silicon tinh khiết là <strong>vật liệu bán dẫn</strong> cốt lõi chế tạo <strong>vi mạch (chip máy tính, điện thoại)</strong> và <strong>pin Mặt Trời</strong>.'
+        ['2. Silicon (Si) — Nền tảng công nghệ cao', [
+          'Điều chế thô: $\\ce{SiO2 + 2C ->[t^\\circ] Si + 2CO ^}$.',
+          '<strong>Silicon siêu tinh khiết:</strong> Vật liệu <strong>bán dẫn</strong> chế tạo vi mạch (chip máy tính, điện thoại) và tấm pin Mặt Trời.'
         ]],
-        ['3. Công nghiệp Silicate (3 ngành truyền thống)', [
-          '<strong>1. Đồ gốm, sứ (gạch, ngói, bát đĩa):</strong> Nguyên liệu chính là <strong>đất sét</strong> (giàu aluminium silicate), thạch anh, fenspat → tạo hình, phơi khô, nung nhiệt độ cao (tráng men).',
-          '<strong>2. Thủy tinh:</strong> Nấu chảy hỗn hợp <strong>cát trắng ($\\ce{SiO2}$), đá vôi ($\\ce{CaCO3}$), soda ($\\ce{Na2CO3}$)</strong> ở ~$1400^\\circ\\text{C}$ tạo hỗn hợp muối silicate $\\ce{Na2SiO3}$ và $\\ce{CaSiO3}$.',
-          '<strong>3. Xi măng:</strong> Nung hỗn hợp <strong>đất sét + đá vôi</strong> (thêm ít quặng sắt) tạo <em>clanhke</em>, sau đó nghiền mịn trộn thêm <strong>~5% thạch cao</strong> (điều chỉnh tốc độ đông kết).'
+        ['3. Công nghiệp Silicate (3 ngành chính)', [
+          '<strong>Đồ gốm sứ (gạch, ngói, bát đĩa):</strong> Đất sét (+ cát, thạch anh) → tạo hình, nung (tráng men chống thấm).',
+          '<strong>Thủy tinh thường:</strong> Cát trắng ($\\ce{SiO2}$) + đá vôi ($\\ce{CaCO3}$) + soda ($\\ce{Na2CO3}$) nấu chảy ~$1400^\\circ\\text{C}$.',
+          '<strong>Xi măng:</strong> Đất sét + đá vôi → nung tạo clanhke → nghiền mịn trộn thêm <strong>~$5\\%$ thạch cao</strong> (điều chỉnh thời gian đông kết).'
         ]],
-        ['4. Hình họa Liên hệ Tài nguyên Silicate', [
-          S('Oxygen và Silicon chiếm gần 75% khối lượng vỏ Trái Đất — nền tảng của toàn bộ ngành công nghiệp Silicate:', 'chem_crust_carbon', 'O (46,1%) và Si (28,2%) tạo nên cát, đất sét, đá vôi, silicate')
+        ['4. Tài nguyên & Môi trường', [
+          S('Liên hệ tài nguyên vỏ Trái Đất với công nghiệp vật liệu:', 'chem_crust_carbon', 'Khai thác đá vôi & silicate gắn liền kiểm soát bụi mịn và khí thải CO2'),
+          'Mưa acid ($\\ce{H2SO4, HNO3}$) hòa tan $\\ce{CaCO3}$ làm ăn mòn tượng và công trình đá vôi.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy hiện tượng mưa acid phá hủy công trình đá vôi:</strong> Các acid trong nước mưa ($\\ce{H2SO4, HNO3}$) hòa tan $\\ce{CaCO3}$: $\\ce{CaCO3 + H2SO4 -> CaSO4 + CO2 ^ + H2O}$.',
-          '⚠️ <strong>Nhớ nguyên liệu phân biệt:</strong> Gốm sứ (đất sét) • Thủy tinh (cát + đá vôi + soda) • Xi măng (đất sét + đá vôi + thạch cao).'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Nhầm nguyên liệu Thủy tinh (có soda $\\ce{Na2CO3}$) với Xi măng (đất sét + đá vôi + 5% thạch cao) → <strong>Chốt:</strong> Phân biệt rõ 3 bộ nguyên liệu.',
+          '⚠️ <strong>Hay gài:</strong> Quên an toàn khi tôi vôi sống → <strong>Chốt:</strong> $\\ce{CaO + H2O}$ tỏa nhiệt cực mạnh gây sôi bắn bỏng nhiệt & bỏng kiềm.'
         ]]
       ]
     },
 
     b35: {
-      goal: 'Trình bày chu trình carbon trong tự nhiên, giải thích nguyên nhân hiệu ứng nhà kính – sự ấm lên toàn cầu và đề xuất giải pháp giảm phát thải $\\ce{CO2}$.',
+      goal: 'Mô tả Chu trình Carbon, cơ chế Hiệu ứng nhà kính – Ấm lên toàn cầu và giải pháp giảm phát thải khí nhà kính.',
       branches: [
-        ['1. Chu trình Carbon trong tự nhiên', [
-          'Carbon luân chuyển liên tục giữa <strong>khí quyển ($\\ce{CO2}$)</strong>, <strong>sinh quyển</strong>, <strong>thủy quyển</strong> và <strong>thạch quyển</strong> (đá vôi, nhiên liệu hóa thạch).',
-          '<strong>Quá trình giải phóng $\\ce{CO2}$ vào khí quyển:</strong> Hô hấp của sinh vật, phân hủy xác hữu cơ, cháy rừng, núi lửa và đặc biệt là <strong>đốt nhiên liệu hóa thạch</strong> (than đá, dầu mỏ, khí thiên nhiên).',
-          '<strong>Quá trình hấp thụ $\\ce{CO2}$:</strong> <strong>Quang hợp</strong> của cây xanh/tảo biển và sự hòa tan một phần $\\ce{CO2}$ vào đại dương.'
+        ['1. Chu trình Carbon (4 quyển)', [
+          'Luân chuyển khép kín qua: <strong>Khí quyển – Sinh quyển – Thủy quyển – Thạch quyển</strong>.',
+          '<strong>Nguồn phát $\\ce{CO2}$:</strong> Đốt nhiên liệu hóa thạch, hô hấp, cháy rừng, núi lửa.',
+          '<strong>Bể hấp thụ $\\ce{CO2}$:</strong> <strong>Quang hợp</strong> cây xanh/tảo biển và hòa tan vào đại dương.'
         ]],
         ['2. Hiệu ứng nhà kính & Ấm lên toàn cầu', [
-          '<strong>Các khí nhà kính chính:</strong> <strong>$\\ce{CO2}$</strong> (chủ yếu từ đốt nhiên liệu hóa thạch) và <strong>$\\ce{CH4}$</strong> (từ chăn nuôi, ruộng lúa ngập nước, rò rỉ khí đốt).',
-          '<strong>Cơ chế:</strong> Các khí nhà kính cho bức xạ Mặt Trời chiếu xuống Trái Đất nhưng lại <strong>hấp thụ và giữ bức xạ nhiệt</strong> tỏa ngược từ mặt đất → nhiệt độ trung bình Trái Đất tăng lên.',
-          '<strong>Hệ lụy:</strong> Băng ở hai cực tan nhanh, <strong>nước biển dâng</strong> (đe dọa vùng đồng bằng ven biển), nắng nóng cực đoan, hạn hán, bão lũ dữ dội và suy giảm đa dạng sinh học.'
+          '<strong>2 khí nhà kính chính:</strong> $\\ce{CO2}$ (đốt than/dầu, phá rừng) và $\\ce{CH4}$ (chăn nuôi gia súc, ruộng ngập nước).',
+          '<strong>Cơ chế:</strong> Cho bức xạ Mặt Trời đi xuống nhưng hấp thụ, giữ lại bức xạ nhiệt tỏa ngược từ mặt đất.'
         ]],
-        ['3. Hình họa Chu trình Carbon & Nhà kính', [
-          S('Cân bằng giữa nguồn phát thải khí nhà kính ($\\ce{CO2, CH4}$) và giải pháp hấp thụ/giảm phát thải:', 'chem_crust_carbon', 'Chu trình Carbon, khí nhà kính CO2/CH4 và giải pháp ứng phó')
+        ['3. Hệ lụy & Tác động tới Việt Nam', [
+          S('Sơ đồ Chu trình Carbon và cân bằng phát thải – hấp thụ:', 'chem_crust_carbon', 'Đốt hóa thạch + phá rừng làm tăng vọt CO2 gây ấm lên toàn cầu'),
+          '<strong>Hệ quả:</strong> Tan băng → nước biển dâng (xâm nhập mặn ĐBSCL) • Bão lũ/nắng nóng cực đoan • Acid hóa đại dương (hủy san hô).'
         ]],
-        ['4. Giải pháp giảm phát thải & Phát triển bền vững', [
-          '<strong>Chuyển dịch năng lượng:</strong> Giảm dần điện than/nhiên liệu hóa thạch, tăng mạnh <strong>năng lượng tái tạo</strong> (điện Mặt Trời, điện gió, thủy điện) và phương tiện giao thông điện.',
-          '<strong>Tăng bể hấp thụ Carbon:</strong> Bảo vệ rừng tự nhiên, tích cực trồng rừng mới và rừng ngập mặn ven biển.',
-          '<strong>Hành động cá nhân:</strong> Tiết kiệm điện nước, hạn chế rác nhựa (5R), đi bộ/xe đạp/xe buýt khi có thể.'
+        ['4. Giải pháp giảm phát thải (Net Zero)', [
+          '<strong>Quốc gia:</strong> Chuyển sang điện gió/Mặt Trời, giao thông điện, bảo vệ & trồng mới rừng (rừng ngập mặn).',
+          '<strong>Học sinh:</strong> Tiết kiệm điện nước, đi xe đạp/buýt, giảm rác nhựa, tránh lãng phí thức ăn.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy bản chất Hiệu ứng nhà kính:</strong> Hiệu ứng nhà kính tự nhiên ở mức vừa phải là <strong>có ích</strong> (giữ Trái Đất đủ ấm cho sự sống); chỉ sự <strong>gia tăng quá mức</strong> khí nhà kính do hoạt động con người mới gây biến đổi khí hậu cực đoan.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Hiệu ứng nhà kính luôn 100% có hại → <strong>Chốt:</strong> Hiệu ứng nhà kính <strong>tự nhiên</strong> có ích (giữ Trái Đất đủ ấm); chỉ sự <strong>gia tăng quá mức</strong> do con người mới gây hại.',
+          '⚠️ <strong>Hay gài:</strong> Đốt rơm rạ và chặt rừng không ảnh hưởng chu trình carbon → <strong>Chốt:</strong> Gây <strong>tác động kép</strong>: vừa thải thêm $\\ce{CO2}$ vừa làm mất cây xanh hấp thụ $\\ce{CO2}$.'
         ]]
       ]
     }
-  };
+};
 
   if (window.XSCI9) {
     if (typeof window.XSCI9.registerMindmap === 'function') window.XSCI9.registerMindmap(MM_CHEM_2);

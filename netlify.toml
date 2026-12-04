@@ -1,4 +1,4 @@
-# X-Sci 9 Pro | KHTN 9 KNTT — Cấu hình triển khai Netlify PWA (v1.0.2)
+# X-Sci 9 Pro | KHTN 9 KNTT — Cấu hình triển khai Netlify PWA (v1.0.3)
 # Đã gỡ quy tắc catch-all 200 redirect để tránh trả HTML cho tệp .js khi thiếu file (chống cache poisoning).
 [build]
   publish = "."
@@ -17,6 +17,11 @@
 
 [[headers]]
   for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/css/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
 

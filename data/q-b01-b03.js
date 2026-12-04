@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Chặng 5.1: Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 1, Bài 2, Bài 3)
+ * X-Sci 9 Pro — Nhóm 5, Chặng 5.1: Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 1, Bài 2, Bài 3)
  * Đường dẫn: data/q-b01-b03.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  * Tự động lazy-load khi người dùng mở Drawer Bài tập hoặc Phòng thi của Chương I.
  */
 (function () {
@@ -62,7 +62,7 @@
       "opts": [
         "Giảm nhiệt độ sôi của nước",
         "Tăng tốc độ cháy của đèn cồn",
-        "Phân bố nhiệt đều, tránh làm nứt vỡ cốc thủy tinh",
+        "Phân bố nhiệt đều, tránh nứt vỡ cốc thủy tinh",
         "Ngăn hóa chất bốc hơi ra ngoài"
       ],
       "ans": 2,
@@ -137,7 +137,7 @@
       "opts": [
         "Vì chúng dễ bị phân hủy khi gặp ánh sáng",
         "Vì chúng dễ bay hơi ở nhiệt độ phòng",
-        "Vì chúng phản ứng rất mạnh với hơi nước và oxygen trong không khí",
+        "Phản ứng rất mạnh với hơi nước và oxygen",
         "Vì dầu hỏa giúp tăng độ cứng của kim loại"
       ],
       "ans": 2,
@@ -197,7 +197,7 @@
       "opts": [
         "Đổ hóa chất thừa sau thí nghiệm trở lại vào lọ gốc để tiết kiệm",
         "Ngửi sát miệng lọ hóa chất để nhận biết mùi",
-        "Đọc kĩ nhãn lọ hóa chất trước khi lấy và dùng thìa sạch riêng cho từng hóa chất rắn",
+        "Đọc kĩ nhãn và dùng thìa sạch riêng từng chất",
         "Dùng tay trực tiếp cầm viên kẽm hoặc mẩu natri để cân cho nhanh"
       ],
       "ans": 2,
@@ -240,13 +240,88 @@
       "lvl": "VD",
       "q": "Trong thí nghiệm đo góc khúc xạ bằng đèn laser và bản bán trụ thủy tinh, quy tắc an toàn bắt buộc nào cần tuân thủ nghiêm ngặt nhất?",
       "opts": [
-        "Không chiếu trực tiếp tia laser vào mắt người hoặc để tia phản xạ hắt vào mắt",
+        "Không chiếu trực tiếp tia laser vào mắt người",
         "Phải tắt hết quạt gió trong phòng thí nghiệm",
         "Phải ngâm bản bán trụ trong nước đá trước khi chiếu",
         "Phải đeo găng tay cao su cách điện 500V"
       ],
       "ans": 0,
       "exp": "Tia laser có năng lượng tập trung cao, chiếu thẳng vào mắt có thể gây tổn thương võng mạc vĩnh viễn."
+    },
+    {
+      "id": "b01_mc17",
+      "lessonId": "b01",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong phòng thí nghiệm Vật lí 9, dụng cụ nào dùng để đo đồng thời cường độ dòng điện, hiệu điện thế và điện trở?",
+      "opts": [
+        "Phễu chiết",
+        "Bản bán trụ thủy tinh",
+        "Đồng hồ đo điện đa năng",
+        "Lưới tản nhiệt"
+      ],
+      "ans": 2,
+      "exp": "Đồng hồ đo điện đa năng tích hợp các thang đo U (V), I (A) và R (Ω)."
+    },
+    {
+      "id": "b01_mc18",
+      "lessonId": "b01",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Dụng cụ nào sau đây dùng để lấy một lượng nhỏ chất lỏng theo từng giọt chính xác khi làm thí nghiệm Hóa học?",
+      "opts": [
+        "Ống hút nhỏ giọt",
+        "Thìa xúc hóa chất rắn",
+        "Bát sứ nung",
+        "Kẹp gắp gỗ"
+      ],
+      "ans": 0,
+      "exp": "Ống hút nhỏ giọt giúp lấy hóa chất lỏng an toàn và định lượng chính xác từng giọt."
+    },
+    {
+      "id": "b01_mc19",
+      "lessonId": "b01",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong cấu trúc 8 mục của một bài báo cáo khoa học chuẩn KHTN 9, mục <strong>Kết quả</strong> đứng ngay trước mục nào sau đây?",
+      "opts": [
+        "Phương pháp",
+        "Tiêu đề",
+        "Thảo luận",
+        "Giới thiệu"
+      ],
+      "ans": 2,
+      "exp": "Thứ tự 8 mục: Tiêu đề → Tóm tắt → Giới thiệu → Phương pháp → Kết quả → Thảo luận → Kết luận → Tài liệu tham khảo."
+    },
+    {
+      "id": "b01_mc20",
+      "lessonId": "b01",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi muốn ngửi mùi một chất khí phát sinh trong ống nghiệm hóa học, thao tác nào đảm bảo an toàn đúng quy chuẩn?",
+      "opts": [
+        "Đổ hóa chất ra tay rồi đưa lên ngửi",
+        "Đưa mũi sát ngay miệng ống nghiệm hít thật sâu",
+        "Đậy kín ống nghiệm rồi lắc mạnh gần mắt",
+        "Dùng tay phẩy nhẹ khí từ miệng ống về phía mũi"
+      ],
+      "ans": 3,
+      "exp": "Phẩy nhẹ khí giúp nhận biết mùi mà không hít phải lượng lớn khí độc gây tổn thương đường hô hấp."
+    },
+    {
+      "id": "b01_mc21",
+      "lessonId": "b01",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Khi thực hành quan sát tế bào ở vật kính $40\\times$ với thị kính $10\\times$, sau đó xoay sang vật kính dầu $100\\times$ (giữ nguyên thị kính $10\\times$), độ phóng đại tổng cộng đã tăng thêm bao nhiêu lần?",
+      "opts": [
+        "Không thay đổi",
+        "Tăng thêm $100$ lần",
+        "Tăng thêm $60$ lần",
+        "Tăng thêm $600$ lần"
+      ],
+      "ans": 3,
+      "exp": "Độ phóng đại ban đầu $10\\times 40 = 400\\times$; sau khi đổi $10\\times 100 = 1000\\times \\Rightarrow$ tăng thêm $600$ lần."
     },
     {
       "id": "b01_tf01",
@@ -696,7 +771,7 @@
       "lvl": "TH",
       "q": "Vì sao trong nhà máy thủy điện, người ta xây đập dâng nước thật cao và đặt tuabin phát điện ở vị trí càng thấp so với mặt hồ chứa càng tốt?",
       "opts": [
-        "Để tăng độ cao $h$, giúp thế năng của nước đạt giá trị lớn nhất",
+        "Tăng độ cao $h$ giúp thế năng nước lớn nhất",
         "Để giảm tốc độ dòng nước chảy vào tuabin",
         "Để giảm trọng lượng của nước chảy xuống",
         "Để nước không bị bốc hơi"
@@ -748,6 +823,81 @@
       ],
       "ans": 1,
       "exp": "Độ cao so với gốc (sàn tầng 2) là $h = 9 - 3 = 6\\text{ m}$. $W_t = 10m \\cdot h = 20 \\cdot 6 = 120\\text{ J}$."
+    },
+    {
+      "id": "b02_mc17",
+      "lessonId": "b02",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Đơn vị nào sau đây tương đương với đơn vị <strong>Jun (J)</strong> của động năng và thế năng?",
+      "opts": [
+        "$\\text{W}\\cdot\\text{m}$",
+        "$\\text{kg}\\cdot\\text{m/s}$",
+        "$\\text{N}\\cdot\\text{m}$",
+        "$\\text{N/m}$"
+      ],
+      "ans": 2,
+      "exp": "Từ $W_t = P\\cdot h$, đơn vị của năng lượng là $\\text{N}\\cdot\\text{m} = \\text{J}$."
+    },
+    {
+      "id": "b02_mc18",
+      "lessonId": "b02",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi một chiếc ô tô đang giảm tốc độ để dừng lại trước đèn đỏ trên đường bằng, động năng của ô tô thay đổi như thế nào?",
+      "opts": [
+        "Không thay đổi",
+        "Giảm dần về $0\\text{ J}$",
+        "Tăng gấp đôi",
+        "Chuyển hóa thành thế năng trọng trường"
+      ],
+      "ans": 1,
+      "exp": "Trên đường bằng $h = 0$, tốc độ $v$ giảm về $0$ nên động năng $W_đ = \\frac{1}{2}mv^2$ giảm dần về $0$."
+    },
+    {
+      "id": "b02_mc19",
+      "lessonId": "b02",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Nếu khối lượng của một vật tăng gấp $2$ lần và tốc độ chuyển động của vật giảm đi $2$ lần thì động năng của vật thay đổi thế nào?",
+      "opts": [
+        "Không đổi",
+        "Giảm đi $4$ lần",
+        "Giảm đi $2$ lần",
+        "Tăng gấp $2$ lần"
+      ],
+      "ans": 2,
+      "exp": "$W_đ' = \\frac{1}{2}(2m)(v/2)^2 = \\frac{2}{4}\\cdot\\frac{1}{2}mv^2 = \\frac{1}{2}W_đ$ (giảm đi 2 lần)."
+    },
+    {
+      "id": "b02_mc20",
+      "lessonId": "b02",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một con lắc đồng hồ đang chuyển động đi lên từ vị trí thấp nhất về vị trí biên. Nhận xét nào đúng về sự thay đổi động năng và thế năng?",
+      "opts": [
+        "Động năng giảm, thế năng trọng trường tăng",
+        "Cả động năng và thế năng trọng trường đều tăng",
+        "Động năng tăng, thế năng trọng trường giảm",
+        "Cả động năng và thế năng trọng trường đều giảm"
+      ],
+      "ans": 0,
+      "exp": "Khi vật đi lên, tốc độ giảm nên động năng giảm, còn độ cao tăng nên thế năng trọng trường tăng."
+    },
+    {
+      "id": "b02_mc21",
+      "lessonId": "b02",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Tại sao khi cùng chạy tốc độ $60\\text{ km/h}$ trên đường cao tốc, xe tải chở hàng nặng phải giữ khoảng cách phanh lớn hơn nhiều so với xe con?",
+      "opts": [
+        "Vì xe tải có khối lượng lớn nên động năng lớn hơn nhiều",
+        "Vì xe tải có bánh xe lớn nên lực ma sát mặt đường bằng không",
+        "Vì xe tải luôn có thế năng trọng trường lớn hơn xe con",
+        "Vì trọng lực tác dụng lên xe tải nhỏ hơn lên xe con"
+      ],
+      "ans": 0,
+      "exp": "Cùng tốc độ $v$, xe tải có khối lượng $m$ lớn gấp nhiều lần nên động năng $W_đ = \\frac{1}{2}mv^2$ rất lớn, cần quãng đường phanh dài hơn."
     },
     {
       "id": "b02_tf01",
@@ -1112,7 +1262,7 @@
       "q": "Một quả bóng rơi chạm đất rồi nảy lên nhưng độ cao cực đại ở các lần nảy sau giảm dần. Nguyên nhân là do đâu?",
       "opts": [
         "Trọng lực tác dụng lên quả bóng tăng dần",
-        "Một phần cơ năng đã chuyển hóa thành nhiệt năng và năng lượng âm thanh khi va chạm và do cản không khí",
+        "Một phần cơ năng chuyển thành nhiệt năng và âm thanh",
         "Thế năng không thể chuyển hóa thành động năng",
         "Khối lượng quả bóng giảm dần sau mỗi lần chạm đất"
       ],
@@ -1175,7 +1325,7 @@
         "Vì lý do thẩm mĩ không liên quan đến năng lượng",
         "Để hành khách dễ quan sát toàn bộ công viên",
         "Để giảm tốc độ của tàu xuống mức thấp nhất",
-        "Để tích trữ thế năng ban đầu lớn nhất, đủ cơ năng vượt qua các đỉnh sau thấp hơn (kể cả phần hao phí ma sát)"
+        "Tích trữ thế năng cực đại để vượt các đỉnh sau"
       ],
       "ans": 3,
       "exp": "Cơ năng ban đầu tại đỉnh 1 phải lớn hơn thế năng tại các đỉnh sau cộng với phần cơ năng hao phí thành nhiệt do ma sát."
@@ -1239,6 +1389,81 @@
       ],
       "ans": 1,
       "exp": "$W_{C1} = 10\\cdot 2\\cdot 5 = 100\\text{ J}$; $W_{C2} = 0,5\\cdot 2\\cdot 8^2 = 64\\text{ J}$. Phần chuyển thành nhiệt: $Q = 100 - 64 = 36\\text{ J}$."
+    },
+    {
+      "id": "b03_mc17",
+      "lessonId": "b03",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi một vận động viên trượt ván lao từ đỉnh máng dốc xuống đáy máng, dạng năng lượng nào đang chuyển hóa chủ yếu sang dạng nào?",
+      "opts": [
+        "Điện năng chuyển hóa thành quang năng",
+        "Động năng chuyển hóa thành thế năng",
+        "Thế năng trọng trường chuyển hóa thành động năng",
+        "Hóa năng chuyển hóa thành nhiệt năng"
+      ],
+      "ans": 2,
+      "exp": "Đi xuống dốc làm độ cao $h$ giảm ($W_t$ giảm) và tốc độ $v$ tăng ($W_đ$ tăng)."
+    },
+    {
+      "id": "b03_mc18",
+      "lessonId": "b03",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong dao động của con lắc đơn (bỏ qua mọi lực cản), tại hai vị trí biên cao nhất A và B, đại lượng nào đạt giá trị <strong>lớn nhất</strong>?",
+      "opts": [
+        "Thế năng trọng trường $W_t$",
+        "Lực ma sát",
+        "Động năng $W_đ$",
+        "Tốc độ $v$"
+      ],
+      "ans": 0,
+      "exp": "Tại hai vị trí biên, vật ở độ cao cực đại nên $W_t$ lớn nhất, còn $v = 0 \\Rightarrow W_đ = 0$."
+    },
+    {
+      "id": "b03_mc19",
+      "lessonId": "b03",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một vận động viên nhảy cầu bật lên khỏi ván nhún rồi rơi xuống mặt nước. Nếu bỏ qua sức cản không khí, cơ năng của vận động viên ở đỉnh cao nhất có đặc điểm nào?",
+      "opts": [
+        "Bằng không vì vận động viên tạm dừng lại ở đỉnh",
+        "Bằng thế năng cực đại và bằng cơ năng lúc rời ván",
+        "Nhỏ hơn một nửa so với cơ năng lúc chạm mặt nước",
+        "Chỉ gồm động năng cực đại còn thế năng bằng không"
+      ],
+      "ans": 1,
+      "exp": "Khi bỏ qua lực cản, cơ năng bảo toàn; tại đỉnh cao nhất $v = 0$ nên toàn bộ cơ năng là thế năng trọng trường cực đại."
+    },
+    {
+      "id": "b03_mc20",
+      "lessonId": "b03",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một con lắc đang dao động trong không khí cuối cùng sẽ dừng hẳn lại tại vị trí cân bằng thấp nhất vì lí do nào?",
+      "opts": [
+        "Cơ năng chuyển dần thành nhiệt năng do lực cản",
+        "Khối lượng quả nặng giảm về $0$",
+        "Trọng lực biến mất sau vài chu kì",
+        "Cơ năng tự tiêu biến không chuyển sang dạng nào"
+      ],
+      "ans": 0,
+      "exp": "Năng lượng không tự mất đi mà chuyển dần từ cơ năng sang nhiệt năng do ma sát và lực cản không khí."
+    },
+    {
+      "id": "b03_mc21",
+      "lessonId": "b03",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Thả rơi tự do một vật khối lượng $0,5\\text{ kg}$ từ độ cao $15\\text{ m}$ (bỏ qua sức cản không khí, $P = 10m$). Khi vật rơi xuống đến độ cao $5\\text{ m}$ so với mặt đất thì động năng của vật bằng bao nhiêu?",
+      "opts": [
+        "$25\\text{ J}$",
+        "$50\\text{ J}$",
+        "$75\\text{ J}$",
+        "$100\\text{ J}$"
+      ],
+      "ans": 1,
+      "exp": "$W_C = 10\\cdot 0,5\\cdot 15 = 75\\text{ J}$; tại $h=5\\text{ m}$ có $W_t = 25\\text{ J} \\Rightarrow W_đ = 75 - 25 = 50\\text{ J}$."
     },
     {
       "id": "b03_tf01",

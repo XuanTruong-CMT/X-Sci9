@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 7 (Gói 5.16): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 46, Bài 47, Bài 48)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 7 (Gói 5.16): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 46, Bài 47, Bài 48)
  * Đường dẫn: data/q-b46-b48.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -44,7 +44,7 @@
       "lvl": "NB",
       "q": "Cho một NST có trình tự các đoạn gene ban đầu là $A\\,B\\,C\\,D\\,E$. Sau đột biến, NST có trình tự $A\\,D\\,C\\,B\\,E$. Dạng đột biến cấu trúc NST nào đã xảy ra?",
       "opts": [
-        "Đảo đoạn NST (đoạn $B\\,C\\,D$ quay $180^\\circ$)",
+        "Đảo đoạn NST",
         "Chuyển đoạn NST",
         "Mất đoạn NST",
         "Lặp đoạn NST"
@@ -75,7 +75,7 @@
       "lvl": "NB",
       "q": "<strong>Hội chứng Down</strong> ở người là ví dụ điển hình của dạng đột biến số lượng NST nào?",
       "opts": [
-        "Đột biến lệch bội thể ba ($2n + 1 = 47$ NST, có 3 NST số 21)",
+        "Đột biến lệch bội thể ba",
         "Đột biến lặp đoạn NST số 5",
         "Đột biến lệch bội thể một ($2n - 1 = 45$ NST)",
         "Đột biến tam bội ($3n = 69$ NST)"
@@ -90,7 +90,7 @@
       "lvl": "NB",
       "q": "Người mắc <strong>hội chứng Turner</strong> (nữ thấp bé, cổ ngắn, không có kinh nguyệt, vô sinh) có bộ NST bất thường như thế nào?",
       "opts": [
-        "$2n - 1 = 45$ NST (chỉ có 1 NST giới tính X, kí hiệu $44A + XO$)",
+        "$2n - 1 = 45$ NST",
         "$2n + 1 = 47$ NST (3 NST số 21)",
         "$3n = 69$ NST",
         "$2n + 1 = 47$ NST (kí hiệu $44A + XXY$)"
@@ -108,7 +108,7 @@
         "Cây còi cọc, lá nhỏ li ti và nhanh chết",
         "Không có thành tế bào cellulose",
         "Mất hoàn toàn khả năng quang hợp",
-        "Tế bào to, cơ quan sinh dưỡng (lá, thân, quả) lớn, sinh trưởng mạnh, chống chịu tốt"
+        "Tế bào to, cơ quan lớn, sinh trưởng mạnh"
       ],
       "ans": 3,
       "exp": "Thực vật đa bội có hàm lượng DNA tăng gấp bội nên quá trình tổng hợp chất hữu cơ mạnh, cơ quan sinh dưỡng to, năng suất cao."
@@ -123,7 +123,7 @@
         "Đậu Hà Lan lưỡng bội ($2n$) hạt vàng",
         "Ngô lưỡng bội ($2n$)",
         "Lúa nước lưỡng bội ($2n$) nhiều hạt",
-        "Dưa hấu tam bội ($3n$) không hạt và chuối nhà ($3n$) không hạt"
+        "Dưa hấu $3n$ không hạt và chuối nhà $3n$"
       ],
       "ans": 3,
       "exp": "Cây tam bội ($3n$) giảm phân rối loạn không tạo được giao tử bình thường nên quả phát triển không có hạt (dưa hấu, nho, chuối không hạt)."
@@ -150,7 +150,7 @@
       "lvl": "TH",
       "q": "Cơ chế phát sinh <strong>hội chứng Down</strong> ($3$ NST số 21) trong quá trình sinh sản hữu tính là gì?",
       "opts": [
-        "Cặp NST số 21 không phân li trong giảm phân tạo giao tử $(n+1)$ có 2 NST số 21; giao tử này thụ tinh với giao tử bình thường $(n)$ tạo hợp tử $(2n+1)$",
+        "Cặp NST 21 không phân li khi giảm phân tạo 3 NST 21",
         "Cả 23 cặp NST đều không phân li trong giảm phân",
         "Do mất 1 cặp nucleotide trên NST số 21",
         "Do 2 tinh trùng bình thường cùng thụ tinh với 1 trứng"
@@ -167,7 +167,7 @@
       "opts": [
         "Vì quả dưa hấu tam bội chỉ chứa nước",
         "Vì dưa hấu tam bội không có hoa",
-        "Vì bộ NST lẻ ($3n$) gây rối loạn sự phân li đồng đều của các cặp NST trong giảm phân nên không tạo được giao tử hữu thụ để thụ tinh tạo hạt",
+        "Bộ NST lẻ ($3n$) gây rối loạn giảm phân không tạo hạt",
         "Vì người trồng dùng dao cắt bỏ hết hạt từ khi hoa chưa nở"
       ],
       "ans": 2,
@@ -242,11 +242,86 @@
       "opts": [
         "Hội chứng Turner ($44A + XO$, $45$ NST)",
         "Người nữ bình thường ($44A + XX$)",
-        "Hội chứng Klinefelter ($44A + XXY$, $2n + 1 = 47$ NST)",
+        "Hội chứng Klinefelter",
         "Hội chứng Down ($3$ NST số 21)"
       ],
       "ans": 2,
       "exp": "$(22A + XY) + (22A + X) \\to (44A + XXY)$ là hội chứng Klinefelter (nam cao, tay chân dài, tinh hoàn nhỏ, vô sinh)."
+    },
+    {
+      "id": "b46_mc17",
+      "lessonId": "b46",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Dạng đột biến cấu trúc NST nào xảy ra khi <strong>một đoạn NST được lặp lại một hay nhiều lần</strong> làm tăng số lượng bản sao của một số gene?",
+      "opts": [
+        "Đột biến mất đoạn NST",
+        "Đột biến lặp đoạn NST",
+        "Đột biến đảo đoạn NST",
+        "Đột biến lệch bội"
+      ],
+      "ans": 1,
+      "exp": "Lặp đoạn làm tăng số lượng gene trên NST (VD: lặp đoạn ở đại mạch tăng hoạt tính enzyme amylase)."
+    },
+    {
+      "id": "b46_mc18",
+      "lessonId": "b46",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Tế bào sinh dưỡng của người mắc <strong>hội chứng Klinefelter</strong> (nam cao, tay chân dài, tinh hoàn nhỏ, vô sinh) có bộ NST giới tính và tổng số NST là:",
+      "opts": [
+        "$44A + XXY$ ($47$ NST)",
+        "$44A + XO$ ($45$ NST)",
+        "$44A + XY$ ($46$ NST)",
+        "$45A + XY$ ($47$ NST, 3 NST 21)"
+      ],
+      "ans": 0,
+      "exp": "Hội chứng Klinefelter là lệch bội thể ba ở cặp NST giới tính ($XXY$, tổng $47$ NST)."
+    },
+    {
+      "id": "b46_mc19",
+      "lessonId": "b46",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong chọn giống cây ăn quả, những giống cây tam bội ($3n$) như dưa hấu không hạt, chuối nhà không hạt mang đặc điểm sinh học nổi bật nào?",
+      "opts": [
+        "Quả to, ngọt và bất thụ không có hạt do rối loạn giảm phân",
+        "Quả rất nhỏ, chua và chứa gấp ba lần số hạt bình thường",
+        "Có thể nhân giống dễ dàng bằng cách gieo hạt thu từ quả $3n$",
+        "Chỉ có duy nhất một cặp nhiễm sắc thể bị thừa 1 chiếc"
+      ],
+      "ans": 0,
+      "exp": "Thể tam bội ($3n$) có hàm lượng DNA tăng nên cơ quan sinh dưỡng to, nhưng bộ NST lẻ gây rối loạn giảm phân nên quả không hạt."
+    },
+    {
+      "id": "b46_mc20",
+      "lessonId": "b46",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Ở loài Ngô ($2n = 20$), tế bào sinh dưỡng của thể <strong>tam bội ($3n$)</strong> và thể <strong>ba nhiễm ($2n + 1$)</strong> chứa số lượng NST lần lượt là:",
+      "opts": [
+        "$60$ NST và $21$ NST",
+        "$21$ NST và $30$ NST",
+        "$30$ NST và $21$ NST",
+        "$30$ NST và $40$ NST"
+      ],
+      "ans": 2,
+      "exp": "$n = 10 \\Rightarrow 3n = 30$ NST; $2n + 1 = 20 + 1 = 21$ NST."
+    },
+    {
+      "id": "b46_mc21",
+      "lessonId": "b46",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong sản xuất nông nghiệp, giống dâu tằm <strong>tứ bội ($4n$)</strong> được người nông dân ưa chuộng nuôi tằm hơn giống lưỡng bội ($2n$) vì lí do nào?",
+      "opts": [
+        "Lá dâu tằm $4n$ to, dày, giàu dinh dưỡng cho tằm",
+        "Cây dâu tằm $4n$ không có lá",
+        "Cây dâu tằm $4n$ có kích thước siêu nhỏ",
+        "Cây dâu tằm $4n$ không cần nước và ánh sáng"
+      ],
+      "ans": 0,
+      "exp": "Thực vật đa bội chẵn ($4n$) có cơ quan sinh dưỡng (lá, thân, quả) to khỏe, sinh trưởng mạnh, năng suất cao."
     },
     {
       "id": "b46_tf01",
@@ -517,7 +592,7 @@
       "lvl": "NB",
       "q": "Trường hợp nào sau đây được xếp vào nhóm <strong>tật di truyền</strong> (bất thường hình thái cơ quan xuất hiện ngay từ khi sinh ra) ở người?",
       "opts": [
-        "Tật hở khe môi – hàm (sứt môi), tật dính ngón tay/chân, tật thừa ngón",
+        "Hở khe môi – hàm, dính ngón, thừa ngón",
         "Bệnh gãy xương do tai nạn giao thông",
         "Bệnh cảm cúm thông thường",
         "Bệnh ngộ độc thực phẩm"
@@ -580,7 +655,7 @@
       "opts": [
         "Chỉ cần đo chiều cao của người mẹ",
         "Đợi sinh con ra rồi mới kiểm tra",
-        "Sàng lọc trước sinh (siêu âm đo độ mờ da gáy, xét nghiệm máu mẹ NIPT, chọc ối phân tích NST)",
+        "Sàng lọc trước sinh",
         "Uống thuốc kháng sinh liều cao"
       ],
       "ans": 2,
@@ -594,7 +669,7 @@
       "q": "Cơ quan chuyên môn nào giúp các cặp đôi chuẩn bị kết hôn đánh giá nguy cơ sinh con mắc bệnh/tật di truyền dựa trên tiền sử bệnh gia đình (phả hệ) và xét nghiệm gene?",
       "opts": [
         "Trạm đăng kiểm xe cơ giới",
-        "Cơ sở y tế có dịch vụ tư vấn di truyền y học và khám sức khỏe tiền hôn nhân",
+        "Cơ sở tư vấn di truyền và khám tiền hôn nhân",
         "Cửa hàng bán thuốc bảo vệ thực vật",
         "Trung tâm dự báo thời tiết"
       ],
@@ -610,7 +685,7 @@
       "opts": [
         "Xả rác thải hóa chất công nghiệp trực tiếp ra sông hồ",
         "Lạm dụng chụp tia X y tế không cần thiết cho phụ nữ mang thai",
-        "Bảo vệ môi trường sống trong sạch, chống vũ khí hạt nhân/hóa học, sử dụng an toàn thuốc bảo vệ thực vật và hóa chất",
+        "Bảo vệ môi trường sạch, kiểm soát hóa chất và phóng xạ",
         "Khuyến khích kết hôn cận huyết trong họ hàng"
       ],
       "ans": 2,
@@ -624,7 +699,7 @@
       "q": "Cơ sở di truyền học giải thích vì sao <strong>kết hôn cận huyết trong phạm vi 3 đời</strong> làm tăng vọt tỉ lệ sinh con mắc bệnh/tật di truyền bẩm sinh (lên tới 20–30%) là gì?",
       "opts": [
         "Kết hôn cận huyết làm mất toàn bộ NST giới tính của con",
-        "Những người cùng huyết thống có xác suất cao cùng mang các allele đột biến lặn có hại giống nhau, nên dễ kết hợp tạo kiểu gene đồng hợp lặn ($aa$) biểu hiện bệnh ở đời con",
+        "Người cùng huyết thống dễ cùng mang allele lặn gây $aa$",
         "Kết hôn cận huyết làm tăng số lượng NST của con lên $3n$",
         "Kết hôn cận huyết trực tiếp tạo ra hàng nghìn đột biến gene mới ngay lập tức"
       ],
@@ -638,7 +713,7 @@
       "lvl": "TH",
       "q": "Bệnh bạch tạng ở người do allele lặn $a$ trên NST thường quy định (allele trội $A$ quy định da bình thường). Một cặp vợ chồng đều có <strong>da bình thường</strong> nhưng sinh ra người con đầu lòng bị <strong>bệnh bạch tạng ($aa$)</strong>. Kiểu gene của cặp vợ chồng này chắc chắn là:",
       "opts": [
-        "Cả bố và mẹ đều có kiểu gene dị hợp $Aa$ ($Aa \\times Aa$)",
+        "Cả bố và mẹ đều có kiểu gene dị hợp $Aa$",
         "Bố $AA$ và mẹ $Aa$",
         "Cả bố và mẹ đều đồng hợp trội $AA$",
         "Bố $AA$ và mẹ $aa$"
@@ -669,7 +744,7 @@
       "q": "Vì sao trong chiến tranh Việt Nam, chất độc màu da cam (chứa <strong>dioxin</strong>) mà quân đội Mĩ rải xuống đã để lại di chứng tật di truyền kéo dài qua nhiều thế hệ con cháu?",
       "opts": [
         "Vì dioxin chỉ gây dị ứng ngoài da tạm thời",
-        "Vì dioxin là tác nhân hóa học cực độc gây đột biến gene và đột biến NST ngay trong tế bào sinh dục, từ đó di truyền cho các thế hệ sau",
+        "Dioxin gây đột biến tế bào sinh dục nên di truyền đời sau",
         "Vì dioxin làm tăng tỉ lệ sinh con trai",
         "Vì dioxin là một loại virus lây qua đường hô hấp"
       ],
@@ -685,7 +760,7 @@
       "opts": [
         "Vì các yếu tố đó chỉ làm mẹ tăng cân",
         "Để làm thay đổi giới tính của thai nhi",
-        "Để tránh phát sinh đột biến và rối loạn phân bào trong quá trình hình thành cơ quan của phôi thai, phòng ngừa dị tật bẩm sinh",
+        "Tránh phát sinh đột biến và rối loạn phân bào ở phôi",
         "Vì thai nhi không có quá trình nguyên phân"
       ],
       "ans": 2,
@@ -735,6 +810,81 @@
       ],
       "ans": 1,
       "exp": "Xác suất con bình thường ($A\\_$) $= \\frac{3}{4}$; xác suất sinh con trai $= \\frac{1}{2}$. Do hai sự kiện độc lập: $P = \\frac{3}{4} \\cdot \\frac{1}{2} = \\frac{3}{8} = 37,5\\%$."
+    },
+    {
+      "id": "b47_mc17",
+      "lessonId": "b47",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Đặc điểm biểu hiện bên ngoài dễ nhận thấy nhất của người mắc <strong>bệnh bạch tạng</strong> là gì?",
+      "opts": [
+        "Mắt xếch, cổ ngắn, trí tuệ chậm phát triển",
+        "Da, tóc trắng nhợt, mắt hồng, sợ ánh sáng",
+        "Khe hở ở môi trên",
+        "Bàn tay thừa 1 ngón"
+      ],
+      "ans": 1,
+      "exp": "Bệnh bạch tạng do đột biến gene lặn làm mất khả năng tổng hợp sắc tố melanin ở da, tóc và mắt."
+    },
+    {
+      "id": "b47_mc18",
+      "lessonId": "b47",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Kĩ thuật y học nào sử dụng <strong>mẫu máu của người mẹ mang thai</strong> để phân tích DNA tự do của thai nhi nhằm sàng lọc sớm hội chứng Down mà không xâm lấn thai nhi?",
+      "opts": [
+        "Xét nghiệm sàng lọc trước sinh không xâm lấn",
+        "Xét nghiệm nhóm máu ABO",
+        "Đo cân nặng người mẹ",
+        "Chụp phim X-quang liều cao"
+      ],
+      "ans": 0,
+      "exp": "NIPT phân tích cfDNA của thai nhi trong máu mẹ giúp phát hiện sớm lệch bội NST (như Down) rất an toàn và chính xác."
+    },
+    {
+      "id": "b47_mc19",
+      "lessonId": "b47",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Phương pháp <strong>nghiên cứu phả hệ</strong> (theo dõi sự di truyền một tính trạng qua nhiều thế hệ trong một dòng họ) giúp các bác sĩ tư vấn di truyền xác định điều gì?",
+      "opts": [
+        "Thay đổi trực tiếp màu mắt của thai nhi",
+        "Xác định quy luật di truyền và dự đoán rủi ro đời con",
+        "Chữa khỏi hoàn toàn bệnh cảm cúm",
+        "Tạo ra giống cây trồng mới"
+      ],
+      "ans": 1,
+      "exp": "Phả hệ là phương pháp kinh điển của Di truyền học người để xác định quy luật di truyền của bệnh/tật và tính rủi ro."
+    },
+    {
+      "id": "b47_mc20",
+      "lessonId": "b47",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Bệnh bạch tạng do allele lặn $a$ trên NST thường quy định. Nếu một người bố bị bạch tạng ($aa$) kết hôn với một người mẹ đồng hợp trội bình thường ($AA$) thì các con sinh ra có kiểu hình như thế nào?",
+      "opts": [
+        "$75\\%$ bình thường : $25\\%$ bạch tạng",
+        "$100\\%$ con đều bị bạch tạng",
+        "$50\\%$ bình thường : $50\\%$ bạch tạng",
+        "$100\\%$ con đều bình thường"
+      ],
+      "ans": 3,
+      "exp": "$aa \\times AA \\to 100\\%\\; Aa$ (biểu hiện kiểu hình bình thường nhưng mang 1 allele lặn $a$)."
+    },
+    {
+      "id": "b47_mc21",
+      "lessonId": "b47",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Bệnh câm điếc bẩm sinh do allele lặn $a$ trên NST thường quy định. Một cặp vợ chồng bình thường đều mang kiểu gene dị hợp ($Aa \\times Aa$). Xác suất để họ sinh được 1 người con <strong>không bị bệnh</strong> là bao nhiêu?",
+      "opts": [
+        "$100\\%$",
+        "$75\\%$ ($\\frac{3}{4}$)",
+        "$50\\%$ ($\\frac{1}{2}$)",
+        "$25\\%$ ($\\frac{1}{4}$)"
+      ],
+      "ans": 1,
+      "exp": "$Aa \\times Aa \\to 1AA : 2Aa : 1aa \\Rightarrow$ tỉ lệ con bình thường ($AA, Aa$) chiếm $\\frac{3}{4} = 75\\%$."
     },
     {
       "id": "b47_tf01",
@@ -1001,7 +1151,7 @@
         "Tạo hạt ngô màu xanh dương",
         "Giúp cây ngô sống hoàn toàn không cần nước",
         "Khả năng phát sáng vào ban đêm",
-        "Khả năng kháng sâu đục thân hiệu quả, giúp giảm phun thuốc trừ sâu hóa học"
+        "Kháng sâu đục thân, giảm phun thuốc trừ sâu"
       ],
       "ans": 3,
       "exp": "Ngô Bt tổng hợp protein diệt sâu đục thân đặc hiệu (an toàn với người) giúp giảm chi phí và ô nhiễm thuốc trừ sâu."
@@ -1016,7 +1166,7 @@
         "Vitamin D tổng hợp từ sắt",
         "Chất béo bão hòa động vật",
         "Kim loại nặng chì",
-        "$\\beta$-carotene (tiền chất vitamin A, giúp phòng chống bệnh khô mắt và mù lòa ở trẻ em)"
+        "$\\beta$-carotene"
       ],
       "ans": 3,
       "exp": "Lúa vàng được chuyển gene tổng hợp $\\beta$-carotene ngay trong nội nhũ hạt gạo giúp khắc phục tình trạng thiếu vitamin A."
@@ -1045,7 +1195,7 @@
       "opts": [
         "Thay đổi màu mắt của người trưởng thành",
         "Chữa khỏi ngay lập tức bệnh gãy xương",
-        "Xác định quan hệ huyết thống (cha – con), nhận dạng hài cốt liệt sĩ và truy tìm thủ phạm từ mẫu sinh học siêu nhỏ",
+        "Xác định huyết thống, hài cốt và truy tìm thủ phạm",
         "Dự báo động đất và sóng thần"
       ],
       "ans": 2,
@@ -1060,7 +1210,7 @@
       "q": "Trong xử lí ô nhiễm môi trường biển, các nhà khoa học đã ứng dụng công nghệ di truyền tạo ra chủng sinh vật nào để xử lí <strong>sự cố tràn dầu</strong>?",
       "opts": [
         "Giống lúa nước mọc dưới đáy đại dương",
-        "Chủng vi khuẩn biến đổi gene có khả năng phân hủy nhanh các hydrocarbon trong dầu mỏ",
+        "Chủng vi khuẩn biến đổi gene phân hủy dầu tràn",
         "Giống cá voi ăn nhựa",
         "Vi khuẩn tổng hợp thêm dầu thô"
       ],
@@ -1077,7 +1227,7 @@
         "Thay đổi toàn bộ bộ NST của người tiêm",
         "Tiêm trực tiếp toàn bộ virus sống cực độc vào máu",
         "Chỉ cung cấp đường glucose cho cơ thể",
-        "Đưa đoạn mRNA mã hóa protein kháng nguyên của mầm bệnh vào tế bào để cơ thể tự tổng hợp kháng nguyên, kích thích hệ miễn dịch tạo kháng thể bảo vệ"
+        "Đưa mRNA vào tế bào tạo kháng nguyên kích thích miễn dịch"
       ],
       "ans": 3,
       "exp": "Vaccine mRNA hướng dẫn tế bào tạo protein bề mặt vô hại của virus để huấn luyện hệ miễn dịch mà không gây bệnh."
@@ -1091,7 +1241,7 @@
       "opts": [
         "Uống thật nhiều nước muối",
         "Chỉ dùng thuốc giảm đau tạm thời",
-        "Thay thế gene bị đột biến gây bệnh bằng gene bình thường hoặc sửa chữa trực tiếp gene bệnh (VD: công nghệ CRISPR/Cas9)",
+        "Thay thế hoặc sửa chữa trực tiếp gene gây bệnh",
         "Phẫu thuật cắt bỏ toàn bộ tế bào máu"
       ],
       "ans": 2,
@@ -1107,7 +1257,7 @@
         "Cấm hoàn toàn mọi nghiên cứu khoa học về DNA và y học",
         "Cho phép chỉnh sửa tự do mọi đặc điểm phôi người không cần kiểm soát",
         "Chỉ áp dụng cho ngành xây dựng cầu đường",
-        "Thiết lập các quy chuẩn đạo đức nhằm đánh giá lợi ích – rủi ro, đảm bảo an toàn sinh học, nhân đạo và ngăn ngừa lạm dụng công nghệ (như cấm nhân bản vô tính người)"
+        "Đánh giá lợi ích – rủi ro, đảm bảo an toàn và nhân đạo"
       ],
       "ans": 3,
       "exp": "Đạo đức sinh học giúp định hướng công nghệ di truyền phát triển an toàn, minh bạch và phục vụ lợi ích nhân loại."
@@ -1119,7 +1269,7 @@
       "lvl": "TH",
       "q": "Cơ sở khoa học phân tử nào cho phép các nhà khoa học chuyển được một <strong>gene của người</strong> (như gene insulin) vào <strong>vi khuẩn <em>E. coli</em></strong> mà vi khuẩn vẫn tổng hợp được đúng chuỗi polypeptide insulin của người?",
       "opts": [
-        "Vì mã di truyền có tính phổ biến (các loài sinh vật từ vi khuẩn đến người đều sử dụng chung một bảng mã di truyền)",
+        "Vì mã di truyền có tính phổ biến",
         "Vì vi khuẩn <em>E. coli</em> có bộ NST $2n = 46$ giống hệt người",
         "Vì vi khuẩn tự động biến thành tế bào người",
         "Vì protein của người không cần ribosome tổng hợp"
@@ -1136,7 +1286,7 @@
       "opts": [
         "Vì vi khuẩn chỉ sống được trong chân không",
         "Vì vi khuẩn không có DNA",
-        "Vì vi khuẩn sinh sản cực nhanh (cứ ~20 phút nhân đôi 1 lần), dễ nuôi cấy trong bể lên men công nghiệp với chi phí thấp",
+        "Vi khuẩn sinh sản cực nhanh, dễ nuôi cấy giá rẻ",
         "Vì vi khuẩn có kích thước lớn hơn con bò"
       ],
       "ans": 2,
@@ -1150,7 +1300,7 @@
       "q": "Bên cạnh những lợi ích to lớn, vấn đề rủi ro nào liên quan đến <strong>sinh vật biến đổi gene (GMO)</strong> luôn được các nhà đạo đức sinh học và môi trường giám sát chặt chẽ?",
       "opts": [
         "Thực phẩm GMO hoàn toàn không cần kiểm định an toàn",
-        "Nguy cơ dị ứng thực phẩm ở người nhạy cảm, phát tán gene kháng thuốc diệt cỏ sang cỏ dại và làm giảm đa dạng sinh học giống bản địa",
+        "Nguy cơ dị ứng và suy giảm đa dạng sinh học bản địa",
         "Nguy cơ thực phẩm GMO làm Trái Đất ngừng quay",
         "Nguy cơ cây GMO chuyển hóa thành kim loại sắt"
       ],
@@ -1165,7 +1315,7 @@
       "q": "Trong một vụ án hình sự, cơ quan điều tra chỉ thu được một sợi tóc có chân tóc (chứa lượng DNA rất nhỏ) tại hiện trường. Kĩ thuật nào phải được dùng <strong>trước tiên</strong> để có đủ lượng DNA cho việc phân tích so sánh dấu vân tay DNA?",
       "opts": [
         "Kĩ thuật nuôi cấy mô thực vật",
-        "Kĩ thuật PCR (khuếch đại nhanh hàng triệu bản sao đoạn DNA mục tiêu)",
+        "Kĩ thuật PCR",
         "Kĩ thuật nhiệt luyện",
         "Kĩ thuật chưng cất phân đoạn"
       ],
@@ -1212,7 +1362,7 @@
       "opts": [
         "Phải trùng khớp với người mẹ",
         "Không cần trùng khớp với bất kì ai",
-        "Phải trùng khớp hoàn toàn với các vạch tương ứng trong mẫu DNA của người cha sinh học",
+        "Trùng khớp với các vạch DNA của người cha sinh học",
         "Chỉ trùng khớp ngẫu nhiên 1 vạch với người cha"
       ],
       "ans": 2,
@@ -1227,11 +1377,86 @@
       "opts": [
         "Vì nhân bản vô tính làm giảm tốc độ ánh sáng",
         "Vì kĩ thuật di truyền chỉ áp dụng được cho cây đậu Hà Lan",
-        "Vì vi phạm nghiêm trọng nhân phẩm con người, tiềm ẩn rủi ro dị tật di truyền không lường trước cho thế hệ sau và có thể gây bất bình đẳng xã hội sâu sắc",
+        "Vi phạm nhân phẩm, rủi ro di truyền và bất bình đẳng",
         "Vì con người không có phân tử DNA trong tế bào"
       ],
       "ans": 2,
       "exp": "Đạo đức sinh học chỉ cho phép ứng dụng công nghệ gene vào điều trị bệnh hiểm nghèo an toàn, nghiêm cấm thương mại hóa hay xâm phạm nhân phẩm con người."
+    },
+    {
+      "id": "b48_mc17",
+      "lessonId": "b48",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Thành tựu tạo ra giống <strong>Ngô Bt</strong> kháng sâu đục thân và <strong>Lúa vàng (Golden Rice)</strong> giàu tiền chất vitamin A thuộc lĩnh vực ứng dụng nào của công nghệ di truyền?",
+      "opts": [
+        "Khí tượng thủy văn",
+        "Pháp y hình sự",
+        "Luyện kim công nghiệp",
+        "Nông nghiệp"
+      ],
+      "ans": 3,
+      "exp": "Ngô Bt và Lúa vàng là 2 thành tựu nông nghiệp tiêu biểu của công nghệ chuyển gene."
+    },
+    {
+      "id": "b48_mc18",
+      "lessonId": "b48",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong kĩ thuật chuyển gene sản xuất insulin người ở vi khuẩn <em>E. coli</em>, vòng DNA nhỏ nằm trong tế bào chất của vi khuẩn thường được dùng làm <strong>thể truyền (vector)</strong> là gì?",
+      "opts": [
+        "Lục lạp",
+        "Thành tế bào",
+        "Ribosome",
+        "Plasmid"
+      ],
+      "ans": 3,
+      "exp": "Plasmid (DNA mạch vòng nhỏ của vi khuẩn) có khả năng tự nhân đôi độc lập nên được dùng làm thể truyền gắn gene insulin."
+    },
+    {
+      "id": "b48_mc19",
+      "lessonId": "b48",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Việc bắt buộc <strong>ghi nhãn minh bạch</strong> đối với thực phẩm biến đổi gene (GMO) khi bán ra thị trường thể hiện nguyên tắc nào của đạo đức sinh học?",
+      "opts": [
+        "Chỉ để trang trí bao bì cho đẹp",
+        "Tôn trọng quyền được biết và lựa chọn của người dùng",
+        "Cấm bán hoàn toàn mọi nông sản",
+        "Giảm giá trị dinh dưỡng của sản phẩm"
+      ],
+      "ans": 1,
+      "exp": "Minh bạch thông tin giúp người tiêu dùng chủ động lựa chọn và bảo vệ những người có cơ địa dị ứng thực phẩm."
+    },
+    {
+      "id": "b48_mc20",
+      "lessonId": "b48",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Vì sao dấu vân tay DNA của hai người bình thường không cùng huyết thống lại hầu như <strong>không bao giờ trùng khớp</strong> nhau?",
+      "opts": [
+        "Vì mỗi người có số lượng NST khác nhau",
+        "Trình tự DNA mỗi cá thể có tính đặc thù cao",
+        "Vì DNA thay đổi liên tục sau mỗi bữa ăn",
+        "Vì mỗi người dùng các loại nucleotide hoàn toàn khác nhau"
+      ],
+      "ans": 1,
+      "exp": "Tính đa dạng và đặc thù của trình tự DNA giúp dấu vân tay DNA có độ tin cậy cực cao trong pháp y và xác định huyết thống."
+    },
+    {
+      "id": "b48_mc21",
+      "lessonId": "b48",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong máy PCR, bắt đầu từ $2$ phân tử DNA mục tiêu, sau $5$ chu kì nhân đôi liên tiếp sẽ thu được bao nhiêu bản sao DNA?",
+      "opts": [
+        "$32$ bản sao",
+        "$10$ bản sao",
+        "$128$ bản sao",
+        "$64$ bản sao"
+      ],
+      "ans": 3,
+      "exp": "Số bản sao $= 2 \\cdot 2^5 = 2 \\cdot 32 = 64$ bản sao."
     },
     {
       "id": "b48_tf01",

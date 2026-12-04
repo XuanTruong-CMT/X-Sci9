@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 1 (Gói 5.3): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 7, Bài 8, Bài 9)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 1 (Gói 5.3): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 7, Bài 8, Bài 9)
  * Đường dẫn: data/q-b07-b09.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -14,7 +14,7 @@
       "q": "Lăng kính quang học thường được cấu tạo từ vật liệu nào và có tiết diện thẳng phổ biến là hình gì?",
       "opts": [
         "Khối gỗ rỗng hình hộp chữ nhật",
-        "Khối chất trong suốt đồng chất (thủy tinh, nhựa), tiết diện thẳng thường là hình tam giác",
+        "Khối trong suốt đồng chất, tiết diện tam giác",
         "Khối kim loại mờ đục hình trụ tròn",
         "Tấm gương phẳng mạ bạc hai mặt"
       ],
@@ -75,7 +75,7 @@
       "lvl": "NB",
       "q": "Ánh sáng <strong>đơn sắc</strong> là ánh sáng có đặc điểm nào sau đây khi đi qua lăng kính?",
       "opts": [
-        "Có một màu nhất định và không bị tán sắc thành các màu khác",
+        "Có một màu nhất định, không bị tán sắc",
         "Bị tách thành 7 màu cầu vồng",
         "Không bị khúc xạ khi qua lăng kính",
         "Luôn bị lăng kính hấp thụ hoàn toàn"
@@ -108,7 +108,7 @@
         "Cánh hoa tự phát ra ánh sáng đỏ trong bóng tối",
         "Cánh hoa phản xạ đều tất cả 7 màu cầu vồng",
         "Cánh hoa hấp thụ ánh sáng màu đỏ và phản xạ các màu khác",
-        "Cánh hoa phản xạ tốt ánh sáng màu đỏ và hấp thụ hầu hết các ánh sáng màu còn lại"
+        "Phản xạ tốt ánh sáng đỏ, hấp thụ các màu khác"
       ],
       "ans": 3,
       "exp": "Vật có màu nào là do phản xạ tốt ánh sáng màu đó tới mắt và hấp thụ các ánh sáng màu khác."
@@ -137,7 +137,7 @@
       "opts": [
         "Lăng kính tự nhuộm màu cho ánh sáng trắng đi qua nó",
         "Không khí xung quanh lăng kính có 7 lớp màu khác nhau",
-        "Ánh sáng trắng là hỗn hợp nhiều ánh sáng màu và chiết suất của lăng kính khác nhau đối với mỗi màu",
+        "Ánh sáng trắng gồm nhiều màu có chiết suất khác nhau",
         "Lăng kính làm thay đổi tần số của ánh sáng trắng"
       ],
       "ans": 2,
@@ -195,7 +195,7 @@
       "lvl": "TH",
       "q": "Mùa hè nắng gắt, người ta thường thích mặc áo quần màu <strong>sáng (trắng)</strong> hơn màu <strong>đen</strong> vì lí do nào?",
       "opts": [
-        "Áo màu trắng phản xạ hầu hết ánh sáng Mặt Trời nên hấp thụ ít nhiệt năng hơn áo màu đen",
+        "Áo trắng phản xạ nhiều ánh sáng, hấp thụ ít nhiệt hơn",
         "Áo màu trắng nặng hơn áo màu đen",
         "Áo màu đen phản xạ mạnh ánh sáng Mặt Trời gây nóng",
         "Áo màu trắng hấp thụ toàn bộ ánh sáng giúp làm mát cơ thể"
@@ -228,7 +228,7 @@
         "Cả nền bìa và chữ đều biến thành màu đen",
         "Chữ hiện màu xanh trên nền trắng",
         "Chữ hiện màu đen nổi bật trên nền đỏ",
-        "Khó đọc được chữ vì cả nền bìa trắng và chữ đỏ đều phản xạ ánh sáng đỏ"
+        "Khó đọc vì nền trắng và chữ đỏ đều phản xạ ánh sáng đỏ"
       ],
       "ans": 3,
       "exp": "Nền trắng phản xạ ánh sáng đỏ (thành màu đỏ) và mực đỏ cũng phản xạ ánh sáng đỏ nên chữ bị hòa lẫn vào nền."
@@ -247,6 +247,81 @@
       ],
       "ans": 1,
       "exp": "Hai tia tới song song nên góc giữa hai tia ló bằng hiệu hai góc lệch: $\\Delta D = D_{\\text{tím}} - D_{\\text{đỏ}} = 35,5^\\circ - 32^\\circ = 3,5^\\circ$."
+    },
+    {
+      "id": "b07_mc17",
+      "lessonId": "b07",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Nguồn sáng nào sau đây phát ra <strong>ánh sáng trắng</strong>?",
+      "opts": [
+        "Đèn LED đơn sắc màu lam",
+        "Đèn laser bút chỉ bảng màu đỏ",
+        "Mặt Trời và bóng đèn LED trắng",
+        "Đèn laser màu xanh lục"
+      ],
+      "ans": 2,
+      "exp": "Ánh sáng Mặt Trời và bóng đèn sợi đốt/LED trắng là ánh sáng trắng (hỗn hợp nhiều màu)."
+    },
+    {
+      "id": "b07_mc18",
+      "lessonId": "b07",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong thí nghiệm tạo cầu vồng nhân tạo bằng vòi phun nước mịn ngược hướng nắng Mặt Trời, các hạt nước nhỏ đóng vai trò giống dụng cụ quang học nào?",
+      "opts": [
+        "Tấm kính lọc chỉ cho ánh sáng màu đỏ đi qua",
+        "Tấm gương phẳng phản xạ toàn bộ ánh sáng trắng",
+        "Thấu kính phân kì làm ánh sáng hội tụ một điểm",
+        "Hàng nghìn lăng kính nhỏ làm tán sắc ánh sáng"
+      ],
+      "ans": 3,
+      "exp": "Các giọt nước li ti khúc xạ, phản xạ bên trong và tán sắc ánh sáng Mặt Trời thành dải 7 màu tương tự lăng kính."
+    },
+    {
+      "id": "b07_mc19",
+      "lessonId": "b07",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một tấm bảng màu <strong>đen</strong> đặt dưới ánh sáng trắng rồi đặt dưới ánh sáng đơn sắc màu vàng. Trong cả hai trường hợp, mắt ta nhìn thấy tấm bảng có màu gì?",
+      "opts": [
+        "Vàng rồi trắng",
+        "Đều có màu đen",
+        "Đen rồi vàng",
+        "Trắng rồi vàng"
+      ],
+      "ans": 1,
+      "exp": "Vật màu đen hấp thụ hầu hết mọi ánh sáng màu chiếu tới nó nên dưới ánh sáng nào cũng thấy màu đen."
+    },
+    {
+      "id": "b07_mc20",
+      "lessonId": "b07",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Chiếu một chùm sáng trắng đi qua <strong>tấm lọc màu đỏ</strong> rồi chiếu tiếp qua <strong>tấm lọc màu lục</strong>. Phía sau tấm lọc màu lục ta quan sát được gì?",
+      "opts": [
+        "Chùm sáng màu trắng",
+        "Hầu như tối đen",
+        "Chùm sáng màu vàng tươi",
+        "Chùm sáng màu đỏ rực"
+      ],
+      "ans": 1,
+      "exp": "Tấm lọc đỏ chỉ cho ánh sáng đỏ đi qua; tấm lọc lục hấp thụ ánh sáng đỏ nên hầu như không có ánh sáng lọt qua."
+    },
+    {
+      "id": "b07_mc21",
+      "lessonId": "b07",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một học sinh mặc áo phông trắng in dòng chữ màu <strong>lam</strong> đứng trong phòng tối chỉ bật đèn đơn sắc màu <strong>đỏ</strong>. Người khác nhìn vào áo sẽ thấy màu nền áo và màu chữ lần lượt là:",
+      "opts": [
+        "Cả áo và chữ đều màu đỏ",
+        "Nền áo màu đen, dòng chữ màu đỏ",
+        "Nền áo màu trắng, dòng chữ màu lam",
+        "Nền áo màu đỏ, dòng chữ màu đen"
+      ],
+      "ans": 3,
+      "exp": "Nền trắng phản xạ ánh sáng đỏ (thấy đỏ); mực chữ lam hấp thụ ánh sáng đỏ (thấy đen)."
     },
     {
       "id": "b07_tf01",
@@ -536,7 +611,7 @@
         "Song song với trục chính",
         "Đi qua tiêu điểm $F'$",
         "Bị phản xạ toàn phần",
-        "Tiếp tục truyền thẳng theo phương của tia tới"
+        "Truyền thẳng không đổi hướng"
       ],
       "ans": 3,
       "exp": "Mọi tia sáng đi qua quang tâm $O$ đều truyền thẳng không bị đổi hướng."
@@ -597,7 +672,7 @@
       "opts": [
         "Ảnh ảo, cùng chiều với vật",
         "Ảnh ảo, ngược chiều với vật",
-        "Ảnh thật, ngược chiều với vật (hứng được trên màn)",
+        "Ảnh thật, ngược chiều với vật",
         "Ảnh thật, cùng chiều với vật"
       ],
       "ans": 2,
@@ -688,7 +763,7 @@
       "opts": [
         "Cho ảnh ảo bằng vật tại $O$",
         "Bị phản xạ trở lại",
-        "Là chùm tia song song (ảnh ở vô cực)",
+        "Là chùm tia song song",
         "Hội tụ tại $2F'$"
       ],
       "ans": 2,
@@ -738,6 +813,81 @@
       ],
       "ans": 2,
       "exp": "Với TKPK: $\\frac{1}{f} = \\frac{1}{d'} - \\frac{1}{d} \\Rightarrow \\frac{1}{d'} = \\frac{1}{12} + \\frac{1}{12} = \\frac{1}{6} \\Rightarrow d' = 6\\text{ cm}$; $h' = h \\cdot \\frac{d'}{d} = 6 \\cdot \\frac{6}{12} = 3\\text{ cm}$."
+    },
+    {
+      "id": "b08_mc17",
+      "lessonId": "b08",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Đặc điểm hình dạng của <strong>thấu kính phân kì (TKPK)</strong> đặt trong không khí là gì?",
+      "opts": [
+        "Phần rìa mỏng hơn phần giữa",
+        "Phần rìa dày hơn phần giữa",
+        "Hai mặt phẳng song song nhau",
+        "Phủ lớp bạc phản xạ toàn bộ"
+      ],
+      "ans": 1,
+      "exp": "Thấu kính phân kì còn gọi là thấu kính rìa dày (phần rìa dày hơn phần giữa)."
+    },
+    {
+      "id": "b08_mc18",
+      "lessonId": "b08",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Đường thẳng đi qua quang tâm $O$ và vuông góc với mặt của thấu kính được gọi là gì?",
+      "opts": [
+        "Tia khúc xạ",
+        "Đường pháp tuyến đáy",
+        "Trục chính của thấu kính",
+        "Tiêu điểm chính"
+      ],
+      "ans": 2,
+      "exp": "Trục chính ($\\Delta$) đi qua quang tâm $O$ và vuông góc với tiết diện thấu kính."
+    },
+    {
+      "id": "b08_mc19",
+      "lessonId": "b08",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Đặt một vật sáng nhỏ ở rất xa một thấu kính hội tụ (ví dụ hứng ảnh Mặt Trời hoặc cửa sổ xa). Ảnh thật rõ nét hiện trên màn sẽ cách thấu kính một khoảng xấp xỉ bằng bao nhiêu?",
+      "opts": [
+        "Bằng $2f$",
+        "Đúng bằng tiêu cự $f$",
+        "Bằng $0$",
+        "Bằng $4f$"
+      ],
+      "ans": 1,
+      "exp": "Chùm sáng từ vật ở rất xa coi như song song trục chính nên hội tụ ngay tại tiêu điểm $F'$ ($d' = f$)."
+    },
+    {
+      "id": "b08_mc20",
+      "lessonId": "b08",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Đặt một vật sáng vuông góc trục chính trước một thấu kính hội tụ có tiêu cự $f = 16\\text{ cm}$ ở vị trí $d = 40\\text{ cm}$. Tính chất ảnh thu được là gì?",
+      "opts": [
+        "Ảnh thật, ngược chiều và lớn hơn vật",
+        "Ảnh thật, ngược chiều và nhỏ hơn vật",
+        "Ảnh thật, ngược chiều và bằng vật",
+        "Ảnh ảo, cùng chiều và lớn hơn vật"
+      ],
+      "ans": 1,
+      "exp": "Vì $d = 40\\text{ cm} > 2f = 32\\text{ cm}$ nên ảnh thật, ngược chiều, nhỏ hơn vật."
+    },
+    {
+      "id": "b08_mc21",
+      "lessonId": "b08",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một học sinh dùng thấu kính hội tụ hứng ảnh rõ nét của khung cửa sổ phía xa lên màn chắn rồi di chuyển màn ra xa kính thêm $5\\text{ cm}$. Hiện tượng xảy ra trên màn là:",
+      "opts": [
+        "Ảnh trở nên to gấp đôi và sắc nét hơn trước",
+        "Ảnh bị nhòe mờ vì màn rời khỏi tiêu diện",
+        "Ảnh lộn ngược chiều thành ảnh cùng chiều với vật",
+        "Ảnh chuyển từ ảnh thật sang ảnh ảo hứng trên màn"
+      ],
+      "ans": 1,
+      "exp": "Chùm tia từ vật ở xa hội tụ đúng tại mặt phẳng tiêu diện ($d' = f$); dịch màn khỏi vị trí này khiến ảnh bị mờ nhòe."
     },
     {
       "id": "b08_tf01",
@@ -1003,7 +1153,7 @@
       "lvl": "NB",
       "q": "Trong bài thực hành đo tiêu cự thấu kính hội tụ theo <strong>phương pháp Silbermann</strong>, cần điều chỉnh sao cho ảnh thu được trên màn có đặc điểm gì?",
       "opts": [
-        "Ảnh thật, ngược chiều, rõ nét và có chiều cao đúng bằng vật ($h' = h$)",
+        "Ảnh thật, ngược chiều, rõ nét và có chiều cao đúng bằng vật",
         "Ảnh ảo, cùng chiều và lớn gấp đôi vật",
         "Ảnh thật, ngược chiều và nhỏ bằng nửa vật",
         "Ảnh mờ nhòe nhưng cách thấu kính $100\\text{ cm}$"
@@ -1036,7 +1186,7 @@
       "q": "Bộ dụng cụ chính để thực hành đo tiêu cự thấu kính hội tụ trên giá quang học gồm những gì?",
       "opts": [
         "Lăng kính tam giác và tấm lọc màu",
-        "Nguồn sáng (vật sáng hình chữ F), thấu kính hội tụ cần đo, màn chắn và giá quang học có thước đo",
+        "Nguồn sáng chữ F, TKHT, màn chắn và giá quang học",
         "Bản bán trụ thủy tinh, đèn laser và thước đo góc",
         "Ampe kế, vôn kế và biến trở"
       ],
@@ -1051,7 +1201,7 @@
       "q": "Trong quá trình lắp đặt dụng cụ trên giá quang học, yêu cầu bắt buộc về vị trí tâm vật sáng, quang tâm $O$ và tâm màn chắn là gì?",
       "opts": [
         "Thấu kính đặt nằm ngang song song với mặt bàn",
-        "Phải cùng độ cao và nằm trên cùng một đường thẳng (đồng trục)",
+        "Phải cùng độ cao và nằm trên cùng một đường thẳng",
         "Màn chắn phải đặt cao hơn thấu kính 10 cm",
         "Vật sáng đặt lệch sang mép trái của giá quang học"
       ],
@@ -1081,7 +1231,7 @@
       "q": "Thao tác dịch chuyển vật và màn trong phương pháp Silbermann được tiến hành như thế nào?",
       "opts": [
         "Giữ cố định màn, chỉ dịch chuyển vật lại gần thấu kính",
-        "Đặt vật và màn sát thấu kính, rồi dịch đều cả hai ra xa thấu kính cùng khoảng cách ($d = d'$) cho tới khi ảnh rõ nét và $h' = h$",
+        "Dịch đều vật và màn giữ $d = d'$ tới khi $h' = h$",
         "Giữ cố định vật ở sát thấu kính, chỉ dịch chuyển màn ra xa",
         "Tháo thấu kính ra khỏi giá quang học rồi đo bằng thước kẹp"
       ],
@@ -1111,7 +1261,7 @@
       "q": "Vì sao có thể đo tiêu cự thấu kính hội tụ bằng cách hứng ảnh Mặt Trời (hoặc vật ở rất xa) lên màn chắn?",
       "opts": [
         "Vì ánh sáng Mặt Trời không bị khúc xạ qua thấu kính",
-        "Vì chùm sáng từ vật ở rất xa coi như chùm song song, hội tụ ngay tại tiêu điểm $F'$ nên $d' \\approx f$",
+        "Chùm tia song song hội tụ tại tiêu điểm $F'$",
         "Vì Mặt Trời cách thấu kính đúng $2f$",
         "Vì ảnh Mặt Trời là ảnh ảo"
       ],
@@ -1170,7 +1320,7 @@
       "lvl": "TH",
       "q": "Khi làm thí nghiệm Silbermann, nếu màn hứng được ảnh thật rõ nét nhưng đo thấy chiều cao ảnh <strong>lớn hơn</strong> chiều cao vật ($h' > h$) thì chứng tỏ vị trí vật đang ở đâu?",
       "opts": [
-        "Vật đang nằm trong khoảng $f < d < 2f$ (cần dịch vật ra xa kính hơn nữa)",
+        "Vật đang nằm trong khoảng $f < d < 2f$",
         "Vật đang nằm trong khoảng $d < f$",
         "Vật đang nằm ở $d > 2f$",
         "Vật đang ở đúng $d = 2f$"
@@ -1233,10 +1383,85 @@
         "Vì thước đo không đo được khoảng cách ngắn",
         "Vì $d$ luôn lớn gấp đôi $d'$",
         "Vì thấu kính không có tâm đối xứng",
-        "Vì rất khó xác định chính xác vị trí quang tâm $O$ nằm bên trong khối thủy tinh dày của thấu kính, còn đo giữa hai mặt phẳng vật và màn dễ và chính xác hơn"
+        "Khó xác định đúng quang tâm $O$ nằm trong khối kính dày"
       ],
       "ans": 3,
       "exp": "Đo tổng $L = d + d'$ loại bỏ được sai số hệ thống khi ước lượng vị trí mặt phẳng chính (quang tâm $O$) bên trong thấu kính."
+    },
+    {
+      "id": "b09_mc17",
+      "lessonId": "b09",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong bài thực hành đo tiêu cự TKHT, tại sao vật sáng thường có dạng khe hình <strong>chữ F</strong> (hoặc chữ L) bất đối xứng?",
+      "opts": [
+        "Dễ nhận biết ảnh ngược chiều và đo $h' = h$",
+        "Vì đèn không thể tạo ra hình tròn",
+        "Để biến thấu kính hội tụ thành phân kì",
+        "Để tăng công suất bóng đèn"
+      ],
+      "ans": 0,
+      "exp": "Khe hình chữ F bất đối xứng giúp quan sát rõ sự đảo chiều (trên–dưới, trái–phải) và đo chính xác $h' = h$."
+    },
+    {
+      "id": "b09_mc18",
+      "lessonId": "b09",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi thực hành đo tiêu cự TKHT theo Silbermann, nếu đo được khoảng cách từ vật tới thấu kính $d = 24\\text{ cm}$ và từ thấu kính tới màn $d' = 24\\text{ cm}$ (với $h' = h$), tiêu cự $f$ bằng bao nhiêu?",
+      "opts": [
+        "$24\\text{ cm}$",
+        "$6\\text{ cm}$",
+        "$48\\text{ cm}$",
+        "$12\\text{ cm}$"
+      ],
+      "ans": 3,
+      "exp": "$f = \\frac{d + d'}{4} = \\frac{24 + 24}{4} = 12\\text{ cm}$."
+    },
+    {
+      "id": "b09_mc19",
+      "lessonId": "b09",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong quá trình dịch chuyển vật và màn (giữ $d = d'$) theo phương pháp Silbermann, nếu màn hứng được ảnh thật rõ nét nhưng đo thấy chiều cao ảnh <strong>nhỏ hơn</strong> chiều cao vật ($h' < h$) thì cần điều chỉnh thế nào?",
+      "opts": [
+        "Thay màn chắn bằng gương phẳng",
+        "Dịch vật và màn ra xa thấu kính hơn nữa",
+        "Giữ nguyên vị trí rồi chia $L$ cho $2$",
+        "Dịch cả vật và màn lại gần thấu kính hơn"
+      ],
+      "ans": 3,
+      "exp": "Ảnh thật nhỏ hơn vật ứng với $d > 2f$, nên cần giảm khoảng cách để về đúng $d = d' = 2f$."
+    },
+    {
+      "id": "b09_mc20",
+      "lessonId": "b09",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một học sinh đo tiêu cự TKHT bằng cách hứng ảnh rõ nét của một tòa nhà ở rất xa lên tờ giấy trắng và đo được khoảng cách từ thấu kính đến giấy là $15,2\\text{ cm}$. Tiêu cự thấu kính này xấp xỉ bằng bao nhiêu?",
+      "opts": [
+        "$3,8\\text{ cm}$",
+        "$30,4\\text{ cm}$",
+        "$7,6\\text{ cm}$",
+        "$15,2\\text{ cm}$"
+      ],
+      "ans": 3,
+      "exp": "Vật ở rất xa ($d \\gg f$) tạo ảnh rõ nét ngay tại tiêu diện nên $f \\approx d' = 15,2\\text{ cm}$."
+    },
+    {
+      "id": "b09_mc21",
+      "lessonId": "b09",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Kết quả 3 lần đo khoảng cách $L = d + d'$ (tại vị trí $h' = h$) của một nhóm học sinh lần lượt là $35,8\\text{ cm}$; $36,2\\text{ cm}$; $36,0\\text{ cm}$. Tiêu cự trung bình $\\bar{f}$ đo được bằng bao nhiêu?",
+      "opts": [
+        "$18,0\\text{ cm}$",
+        "$9,0\\text{ cm}$",
+        "$36,0\\text{ cm}$",
+        "$12,0\\text{ cm}$"
+      ],
+      "ans": 1,
+      "exp": "$\\bar{L} = \\frac{35,8 + 36,2 + 36,0}{3} = 36,0\\text{ cm} \\Rightarrow \\bar{f} = \\frac{36,0}{4} = 9,0\\text{ cm}$."
     },
     {
       "id": "b09_tf01",

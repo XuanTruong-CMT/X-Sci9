@@ -3,58 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>X-Sci 9 Pro | Sơ đồ tư duy, Mini-Lab &amp; 1.530 câu hỏi KHTN 9 (KNTT)</title>
-  <meta name="description" content="Ứng dụng học tập KHTN 9 Kết nối tri thức (X-Sci 9 Pro): 51 Sơ đồ tư duy có hình họa SVG, Toolkit 5 Tab, 6 Mini-Lab tương tác, 1.530 câu hỏi & 21 đề thi chuẩn CV 7991 hỗ trợ PWA Offline." />
+  <title>X-Sci 9 Pro | Sơ đồ tư duy, Mini-Lab &amp; 1.785 câu hỏi KHTN 9 (KNTT)</title>
+  <meta name="description" content="Ứng dụng học tập KHTN 9 Kết nối tri thức (X-Sci 9 Pro): 51 Sơ đồ tư duy có hình họa SVG, Toolkit 5 Tab, 6 Mini-Lab tương tác, 1.785 câu hỏi & 21 đề thi chuẩn CV 7991 hỗ trợ PWA Offline." />
   <meta name="theme-color" content="#1d4ed8" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./icon-192.png" />
 
-  <!-- Fonts & Tailwind CSS -->
+  <!-- Fonts & Prebuilt Static CSS (Offline-First) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./css/style.css" />
 
   <!-- KaTeX + mhchem (\ce{...}) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/mhchem.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-
-  <style>
-    body { font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif; }
-    .dark body { background: #0b1120; color: #e2e8f0; }
-    .dark .bg-white { background-color: #111827 !important; color: #e2e8f0; }
-    .dark .bg-slate-50 { background-color: #0f172a !important; }
-    .dark .bg-slate-100 { background-color: #1e293b !important; color: #e2e8f0; }
-    .dark .border-slate-200, .dark .border-slate-100 { border-color: #263244 !important; }
-    .dark .text-slate-900, .dark .text-slate-800 { color: #f1f5f9 !important; }
-    .dark .text-slate-700, .dark .text-slate-600 { color: #cbd5e1 !important; }
-    .dark .bg-blue-50, .dark .bg-blue-50\/40 { background-color: rgba(30,58,138,0.34) !important; border-color: rgba(59,130,246,0.4) !important; }
-    .dark .bg-emerald-50, .dark .bg-emerald-50\/40, .dark .bg-emerald-50\/20 { background-color: rgba(6,78,59,0.36) !important; border-color: rgba(16,185,129,0.4) !important; }
-    .dark .bg-amber-50, .dark .bg-amber-50\/40 { background-color: rgba(120,53,15,0.34) !important; border-color: rgba(245,158,11,0.4) !important; }
-    .dark .bg-rose-50, .dark .bg-rose-50\/40, .dark .bg-rose-50\/20 { background-color: rgba(136,19,55,0.34) !important; border-color: rgba(244,63,94,0.4) !important; }
-    .dark .bg-indigo-50 { background-color: rgba(49,46,129,0.36) !important; border-color: rgba(99,102,241,0.4) !important; }
-    .dark .bg-teal-50 { background-color: rgba(19,78,74,0.36) !important; border-color: rgba(20,184,166,0.4) !important; }
-    .dark .bg-violet-50, .dark .bg-violet-50\/40 { background-color: rgba(76,29,149,0.34) !important; border-color: rgba(139,92,246,0.4) !important; }
-    .dark .text-blue-950, .dark .text-blue-900, .dark .text-blue-800 { color: #bfdbfe !important; }
-    .dark .text-emerald-950, .dark .text-emerald-900, .dark .text-emerald-800 { color: #a7f3d0 !important; }
-    .dark .text-amber-950, .dark .text-amber-900 { color: #fde68a !important; }
-    .dark .text-rose-950, .dark .text-rose-900, .dark .text-rose-800 { color: #fecdd3 !important; }
-    .dark .text-indigo-950, .dark .text-indigo-900, .dark .text-indigo-800 { color: #c7d2fe !important; }
-    .dark .text-teal-900, .dark .text-teal-800 { color: #99f6e4 !important; }
-    .dark .text-violet-900 { color: #ddd6fe !important; }
-    .dark input, .dark select, .dark textarea { background-color: #0f172a !important; color: #f1f5f9 !important; border-color: #334155 !important; }
-    .katex-display { margin: 0.45rem 0 !important; overflow-x: auto; overflow-y: hidden; }
-    #print-exam-sheet { display: none; }
-    @media print {
-      body.printing-exam > *:not(#print-exam-sheet) { display: none !important; }
-      body.printing-exam #print-exam-sheet { display: block !important; background: #fff !important; color: #0f172a !important; }
-      .no-print { display: none !important; }
-      body { background: #fff !important; color: #0f172a !important; }
-    }
-  </style>
 </head>
 <body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
 
@@ -69,7 +35,7 @@
             <span>X-Sci 9 Pro</span>
             <span class="px-1.5 py-0.5 rounded-md bg-sky-500/20 text-sky-300 text-[10px] font-extrabold">KHTN 9 KNTT</span>
           </div>
-          <div class="text-[10.5px] text-slate-400 font-semibold hidden sm:block">51 Sơ đồ tư duy SVG • 6 Mini-Lab • 1.530 câu &amp; 21 Đề CV 7991</div>
+          <div class="text-[10.5px] text-slate-400 font-semibold hidden sm:block">51 Sơ đồ tư duy SVG • 6 Mini-Lab • 1.785 câu &amp; 21 Đề CV 7991</div>
         </div>
       </div>
 
@@ -120,7 +86,7 @@
           <div class="no-print flex flex-wrap items-center gap-1.5 shrink-0">
             <button id="btn-prev" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-extrabold">← Trước</button>
             <button id="btn-next" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-extrabold">Sau →</button>
-            <button id="btn-open-drawer" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-xs font-black shadow-md">📝 Luyện 30 câu bài này</button>
+            <button id="btn-open-drawer" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-xs font-black shadow-md">📝 Luyện 35 câu bài này</button>
           </div>
         </div>
         <div id="ls-actions" class="no-print flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100"></div>
@@ -155,7 +121,7 @@
       <div class="px-5 py-3.5 bg-rose-900 text-white flex items-center justify-between gap-2">
         <div>
           <div class="text-sm sm:text-base font-black">🏆 Phòng thi Chuẩn CV 7991 — X-Sci 9 Pro</div>
-          <div class="text-[11px] text-rose-200 font-semibold">14 Đề Chương • 7 Đề Học kì &amp; Vào 10 • Kho câu làm sai • Nạp/Xuất JSON</div>
+          <div class="text-[11px] text-rose-200 font-semibold">14 Đề Chương • 7 Đề GK, CK &amp; Tổng ôn • Kho câu làm sai • Nạp/Xuất JSON</div>
         </div>
         <button id="exam-room-close" class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 font-black">✕</button>
       </div>
@@ -542,7 +508,7 @@
         return `<article class="bg-white rounded-3xl border-2 p-4 shadow-sm space-y-2.5 ${pal[bi % pal.length]}">
           <div class="flex items-center gap-2">
             <span class="w-6 h-6 rounded-lg text-white text-xs font-black flex items-center justify-center shrink-0 ${badgePal[bi % badgePal.length]}">${bi + 1}</span>
-            <h2 class="text-sm sm:text-base font-black text-slate-900">${br[0]}</h2>
+            <h2 class="text-sm sm:text-base font-black text-slate-900">${String(br[0] || '').replace(/^\d+\.\s*/, '')}</h2>
           </div>
           <ul class="space-y-2 text-xs sm:text-[13px] text-slate-800 leading-relaxed list-disc pl-5">${itemsHtml}</ul>
         </article>`;
@@ -653,7 +619,7 @@
         <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black ${ok?'bg-emerald-100 text-emerald-800':'bg-amber-100 text-amber-800'}">${ok?'PASS':'INFO'} • ${val}</span>
       </div>`;
 
-      X.openModal('📦 Kiểm định Chất lượng (QA) &amp; PWA Offline', 'Kiểm tra tức thì toàn bộ module X-Sci 9 Pro v1.0.2', `
+      X.openModal('📦 Kiểm định Chất lượng (QA) &amp; PWA Offline', 'Kiểm tra tức thì toàn bộ module X-Sci 9 Pro v1.0.3 (CSS tĩnh • GK/CK • 1.785 câu)', `
         <div class="space-y-3 text-xs">
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             ${row('Kho hình họa SVG (3 phân môn)', svgCnt >= 40, svgCnt + '/40 SVG')}
@@ -663,14 +629,14 @@
             ${row('Drawer 4 dạng & Biến thể', !!X.EXAM_DRAWER, X.EXAM_DRAWER ? 'OK (Trộn TN+ĐS)' : 'Thiếu')}
             ${row('Phòng thi 21 Đề CV 7991', !!X.EXAM_ROOM, X.EXAM_ROOM ? 'OK (21 đề)' : 'Thiếu')}
             ${row('In A4 2 chế độ & JSON', !!X.EXAM_TOOLS, X.EXAM_TOOLS ? 'OK' : 'Thiếu')}
-            ${row('Câu hỏi đã nạp vào RAM (Lazy)', true, qLoaded + ' / 1.530 câu')}
+            ${row('Câu hỏi đã nạp vào RAM (Lazy)', true, qLoaded + ' / 1.785 câu')}
           </div>
           <div class="p-4 rounded-2xl bg-slate-900 text-white flex flex-wrap items-center justify-between gap-3">
             <div>
               <div class="font-black text-sm">📲 Trạng thái PWA Offline: ${swOn ? '✅ Service Worker đang hoạt động' : '⏳ Chạy trên HTTPS (Netlify/GitHub Pages) để kích hoạt SW'}</div>
-              <div class="text-[11px] text-slate-300 mt-0.5">Bấm nút bên cạnh để tải trước toàn bộ 17 gói ngân hàng 1.530 câu hỏi vào bộ nhớ đệm Offline.</div>
+              <div class="text-[11px] text-slate-300 mt-0.5">Bấm nút bên cạnh để tải trước toàn bộ 17 gói ngân hàng 1.785 câu hỏi vào bộ nhớ đệm Offline.</div>
             </div>
-            <button id="qa-cache-all" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black">⬇️ Tải Offline đủ 1.530 câu</button>
+            <button id="qa-cache-all" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black">⬇️ Tải Offline đủ 1.785 câu</button>
           </div>
           <div id="qa-cache-msg" class="text-center font-bold text-emerald-700"></div>
         </div>`, 'bg-slate-900 text-white');
@@ -689,7 +655,7 @@
             if (arr.length) ok++;
           }
           const tot = Object.values(X.QUESTIONS).reduce((s, a) => s + a.length, 0);
-          msg.textContent = `✅ Đã nạp thành công ${ok}/17 gói (${tot}/1.530 câu hỏi vào RAM)!`;
+          msg.textContent = `✅ Đã nạp thành công ${ok}/17 gói (${tot}/1.785 câu hỏi vào RAM)!`;
         }
       });
     }

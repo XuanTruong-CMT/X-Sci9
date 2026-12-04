@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 3 (Gói 5.7): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 19, Bài 20, Bài 21)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 3 (Gói 5.7): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 19, Bài 20, Bài 21)
  * Đường dẫn: data/q-b19-b21.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -104,7 +104,7 @@
       "lvl": "NB",
       "q": "Kim loại nào sau đây hoạt động hóa học <strong>mạnh nhất</strong> trong 4 kim loại: Al, Fe, Cu, Mg?",
       "opts": [
-        "Magie (Mg)",
+        "Magie",
         "Sắt (Fe)",
         "Đồng (Cu)",
         "Nhôm (Al)"
@@ -136,7 +136,7 @@
       "opts": [
         "Có lớp đồng màu đỏ bám ngoài mẩu Na, không có khí thoát ra",
         "Mẩu Na không tan và không có hiện tượng gì",
-        "Sủi bọt khí không màu $\\ce{H2}$ và xuất hiện kết tủa keo màu xanh lam $\\ce{Cu(OH)2}$",
+        "Sủi khí $\\ce{H2}$ và kết tủa xanh lam $\\ce{Cu(OH)2}$",
         "Xuất hiện kết tủa màu trắng và khí có mùi hắc"
       ],
       "ans": 2,
@@ -152,7 +152,7 @@
         "$\\ce{Y > Zn > X}$",
         "$\\ce{X > Zn > Cu}$",
         "$\\ce{Cu > X > Zn}$",
-        "$\\ce{Zn > X > Cu}$ (và Y đứng sau H)"
+        "$\\ce{Zn > X > Cu}$"
       ],
       "ans": 3,
       "exp": "X đẩy được Cu ($\\ce{X > Cu}$) nhưng không đẩy được Zn ($\\ce{Zn > X}$); Y không tác dụng HCl nên Y đứng sau H."
@@ -181,7 +181,7 @@
       "opts": [
         "4 ống nghiệm",
         "3 ống nghiệm",
-        "1 ống nghiệm (chỉ với $\\ce{AgNO3}$)",
+        "1 ống nghiệm",
         "2 ống nghiệm"
       ],
       "ans": 2,
@@ -197,7 +197,7 @@
         "Vì $\\ce{CuSO4}$ chỉ hòa tan trong chậu sắt",
         "Vì $\\ce{CuSO4}$ làm đông đặc nhôm và sắt",
         "Vì Al và Fe không dẫn điện trong dung dịch muối",
-        "Vì Al và Fe đứng trước Cu nên sẽ phản ứng với $\\ce{CuSO4}$ làm hỏng dụng cụ và mất tác dụng thuốc"
+        "Al, Fe đẩy Cu khỏi $\\ce{CuSO4}$ làm hỏng dụng cụ"
       ],
       "ans": 3,
       "exp": "Al và Fe đẩy Cu ra khỏi $\\ce{CuSO4}$, làm ăn mòn thủng xô chậu và biến đổi thành phần hóa học của dung dịch thuốc."
@@ -242,10 +242,85 @@
         "Chỉ có Mg phản ứng, tạo $0,1\\text{ mol Cu}$",
         "Fe phản ứng hết trước, Mg không phản ứng",
         "Cả Mg và Fe đều tan hết, không còn kim loại dư",
-        "Mg phản ứng hết trước, sau đó $0,05\\text{ mol Fe}$ phản ứng; chất rắn gồm $0,15\\text{ mol Cu}$ và $0,05\\text{ mol Fe}$ dư"
+        "Mg hết trước, Fe dư; rắn gồm $0,15\\text{ mol Cu}$ và Fe dư"
       ],
       "ans": 3,
       "exp": "Mg mạnh hơn Fe nên phản ứng hết trước với $0,1\\text{ mol }\\ce{CuSO4}$; còn lại $0,05\\text{ mol }\\ce{CuSO4}$ phản ứng với $0,05\\text{ mol Fe}$ $\\Rightarrow$ dư $0,05\\text{ mol Fe}$ và tạo $0,15\\text{ mol Cu}$."
+    },
+    {
+      "id": "b19_mc17",
+      "lessonId": "b19",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong dãy hoạt động hóa học của kim loại, nguyên tố <strong>Hydrogen (H)</strong> được đặt vào vị trí nào?",
+      "opts": [
+        "Giữa Magie (Mg) và Nhôm (Al)",
+        "Đứng cuối cùng sau Vàng (Au)",
+        "Đứng đầu tiên trước Kali (K)",
+        "Giữa Chì (Pb) và Đồng (Cu)"
+      ],
+      "ans": 3,
+      "exp": "Thứ tự chuẩn SGK KNTT: $\\ce{K, Na, Ca, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au}$."
+    },
+    {
+      "id": "b19_mc18",
+      "lessonId": "b19",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Kim loại nào sau đây <strong>đẩy được đồng (Cu)</strong> ra khỏi dung dịch $\\ce{CuCl2}$?",
+      "opts": [
+        "Sắt (Fe)",
+        "Vàng (Au)",
+        "Đồng (Cu)",
+        "Bạc (Ag)"
+      ],
+      "ans": 0,
+      "exp": "Fe đứng trước Cu (từ Mg trở đi) nên $\\ce{Fe + CuCl2 -> FeCl2 + Cu v}$."
+    },
+    {
+      "id": "b19_mc19",
+      "lessonId": "b19",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Cho 3 kim loại Mg, Fe, Cu vào 3 ống nghiệm riêng biệt đều chứa dung dịch HCl loãng cùng nồng độ. Sắp xếp theo thứ tự <strong>tốc độ sủi bọt khí $\\ce{H2}$ giảm dần</strong>:",
+      "opts": [
+        "Mg > Fe > Cu",
+        "Cả 3 sủi bọt khí mạnh như nhau",
+        "Fe > Mg > Cu",
+        "Cu > Fe > Mg"
+      ],
+      "ans": 0,
+      "exp": "Mg hoạt động mạnh hơn Fe nên sủi bọt khí nhanh hơn; Cu đứng sau H nên không phản ứng."
+    },
+    {
+      "id": "b19_mc20",
+      "lessonId": "b19",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Để chứng minh kim loại kẽm (Zn) hoạt động hóa học mạnh hơn sắt (Fe), cách làm thực nghiệm đơn giản nhất là:",
+      "opts": [
+        "Nhúng thanh kẽm vào dd $\\ce{FeSO4}$ thấy sắt bám ngoài",
+        "Thả cả hai vào cốc nước cất lạnh",
+        "Đặt thanh kẽm cạnh thanh sắt trên bàn khô",
+        "Cho cả hai tác dụng với khí nitrogen"
+      ],
+      "ans": 0,
+      "exp": "Zn đẩy được Fe ra khỏi dung dịch $\\ce{FeSO4}$ ($\\ce{Zn + FeSO4 -> ZnSO4 + Fe v}$) chứng tỏ Zn mạnh hơn Fe."
+    },
+    {
+      "id": "b19_mc21",
+      "lessonId": "b19",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Nhúng một thanh đồng sạch vào dung dịch $\\ce{AgNO3}$ dư. Sau phản ứng thu được $21,6\\text{ g}$ bạc (Ag = 108) bám lên thanh đồng (Cu = 64). Khối lượng đồng đã tan vào dung dịch là bao nhiêu?",
+      "opts": [
+        "$3,2\\text{ g}$",
+        "$12,8\\text{ g}$",
+        "$10,8\\text{ g}$",
+        "$6,4\\text{ g}$"
+      ],
+      "ans": 3,
+      "exp": "$n_{\\ce{Ag}} = 21,6/108 = 0,2\\text{ mol}$. PTHH: $\\ce{Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag} \\Rightarrow n_{\\ce{Cu}} = 0,1\\text{ mol} \\Rightarrow m_{\\ce{Cu}} = 6,4\\text{ g}$."
     },
     {
       "id": "b19_tf01",
@@ -526,7 +601,7 @@
         "Chưng cất phân đoạn",
         "Phương pháp điện phân nóng chảy",
         "Hòa tan trực tiếp quặng vào nước lạnh",
-        "Phương pháp nhiệt luyện (dùng C, CO khử oxide kim loại ở nhiệt độ cao)"
+        "Phương pháp nhiệt luyện"
       ],
       "ans": 3,
       "exp": "Nhiệt luyện dùng chất khử C, CO khử oxide kim loại trung bình ở nhiệt độ cao: $\\ce{Fe2O3 + 3CO ->[t^\\circ] 2Fe + 3CO2}$, $\\ce{ZnO + C ->[t^\\circ] Zn + CO}$.",
@@ -601,7 +676,7 @@
       "opts": [
         "Bạc (Ag) và Vàng (Au)",
         "Chì (Pb) và Thủy ngân (Hg)",
-        "Chromium (Cr) và Nickel (Ni)",
+        "Chromium (Cr) và Nickel",
         "Natri (Na) và Kali (K)"
       ],
       "ans": 2,
@@ -631,7 +706,7 @@
       "opts": [
         "Tạo hợp kim với nhôm ở đáy bể",
         "Làm tăng nhiệt độ nóng chảy của $\\ce{Al2O3}$ lên $3000^\\circ\\text{C}$",
-        "Hạ nhiệt độ nóng chảy của $\\ce{Al2O3}$ từ ~$2050^\\circ\\text{C}$ xuống ~$950^\\circ\\text{C}$ để tiết kiệm điện năng",
+        "Hạ $t^\\circ_{nc}$ của $\\ce{Al2O3}$ từ $2050^\\circ\\text{C}$ xuống $950^\\circ\\text{C}$",
         "Đóng vai trò chất khử trực tiếp thay cho dòng điện"
       ],
       "ans": 2,
@@ -647,7 +722,7 @@
       "opts": [
         "Làm giảm nhiệt độ trong lò cao xuống $100^\\circ\\text{C}$",
         "Tạo ra khí HCl làm sạch quặng sắt",
-        "Phân hủy tạo CaO rồi kết hợp với tạp chất $\\ce{SiO2}$ tạo xỉ $\\ce{CaSiO3}$ nổi lên bảo vệ gang lỏng",
+        "Tạo CaO kết hợp $\\ce{SiO2}$ thành xỉ $\\ce{CaSiO3}$",
         "Cung cấp khí oxygen để đốt cháy sắt"
       ],
       "ans": 2,
@@ -663,7 +738,7 @@
       "opts": [
         "Đun gang lỏng với nước đá để làm giòn",
         "Điện phân dung dịch muối sắt",
-        "Thổi khí oxygen vào gang nóng chảy để oxi hóa giảm hàm lượng C xuống dưới $2\\%$ và loại bỏ tạp chất Si, Mn, S, P",
+        "Thổi $\\ce{O2}$ vào gang lỏng giảm C xuống dưới $2\\%$",
         "Trộn thêm thật nhiều than cốc vào gang để tăng hàm lượng carbon lên $10\\%$"
       ],
       "ans": 2,
@@ -679,7 +754,7 @@
         "(1) Điện phân nóng chảy $\\ce{ZnS}$; (2) Nung với đá vôi",
         "(1) Hòa tan $\\ce{ZnS}$ vào nước; (2) Lọc lấy Zn",
         "(1) Cho $\\ce{ZnS}$ tác dụng với Cu; (2) Chưng cất",
-        "(1) Đốt quặng $\\ce{2ZnS + 3O2 ->[t^\\circ] 2ZnO + 2SO2 ^}$; (2) Khử $\\ce{ZnO + C ->[t^\\circ] Zn + CO ^}$"
+        "(1) Đốt $\\ce{ZnS}$ tạo $\\ce{ZnO}$; (2) Khử $\\ce{ZnO}$ bằng C"
       ],
       "ans": 3,
       "exp": "Chuyển muối sulfide thành oxide ZnO bằng cách đốt trong không khí, sau đó nhiệt luyện ZnO bằng carbon."
@@ -743,6 +818,81 @@
       ],
       "ans": 2,
       "exp": "$m_{\\ce{Fe2O3}} = 800\\text{ kg}$. Theo lí thuyết $m_{\\ce{Fe}} = 800 \\cdot \\frac{112}{160} = 560\\text{ kg}$. Với $H = 90\\%$: $m_{\\ce{Fe}} = 560 \\cdot 0,9 = 504\\text{ kg}$."
+    },
+    {
+      "id": "b20_mc17",
+      "lessonId": "b20",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Quặng <strong>bauxite</strong> có thành phần hóa học chính là hợp chất nào, dùng làm nguyên liệu tách nhôm?",
+      "opts": [
+        "Calcium carbonate ($\\ce{CaCO3}$)",
+        "Iron(III) oxide ($\\ce{Fe2O3}$)",
+        "Aluminium oxide ($\\ce{Al2O3}$)",
+        "Zinc sulfide ($\\ce{ZnS}$)"
+      ],
+      "ans": 2,
+      "exp": "Quặng bauxite giàu $\\ce{Al2O3}$, dùng để điện phân nóng chảy tách Al."
+    },
+    {
+      "id": "b20_mc18",
+      "lessonId": "b20",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Hợp kim nào sau đây có thành phần chính là sắt và carbon ($< 2\\%$ C) kết hợp thêm <strong>Cr và Ni</strong> giúp chống gỉ rất tốt?",
+      "opts": [
+        "Gang trắng",
+        "Đồng thau",
+        "Thép không gỉ",
+        "Duralumin"
+      ],
+      "ans": 2,
+      "exp": "Inox (thép không gỉ) chứa Fe–C cùng Cr và Ni tạo lớp màng thụ động chống ăn mòn."
+    },
+    {
+      "id": "b20_mc19",
+      "lessonId": "b20",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong phương pháp nhiệt luyện tách sắt từ $\\ce{Fe2O3}$ bằng khí CO ($\\ce{Fe2O3 + 3CO ->[t^\\circ] 2Fe + 3CO2}$), chất đóng vai trò <strong>chất khử</strong> (chiếm oxygen) là chất nào?",
+      "opts": [
+        "Khí $\\ce{CO2}$",
+        "Đá vôi ($\\ce{CaCO3}$)",
+        "Sắt (Fe)",
+        "Khí carbon monoxide"
+      ],
+      "ans": 3,
+      "exp": "Khí CO chiếm oxygen của $\\ce{Fe2O3}$ chuyển thành $\\ce{CO2}$ nên CO là chất khử."
+    },
+    {
+      "id": "b20_mc20",
+      "lessonId": "b20",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Vì sao hợp kim <strong>Duralumin</strong> (hợp kim của nhôm) lại được ưu tiên dùng chế tạo vỏ máy bay và khung tàu cao tốc thay vì dùng nhôm nguyên chất?",
+      "opts": [
+        "Vì nhôm nguyên chất không dẫn điện",
+        "Nhẹ tương đương nhôm nhưng cứng và bền hơn rất nhiều",
+        "Vì Duralumin nặng gấp 5 lần sắt",
+        "Vì Duralumin rẻ hơn cát xây dựng"
+      ],
+      "ans": 1,
+      "exp": "Nhôm nguyên chất khá mềm; pha thêm Cu, Mg, Mn tạo Duralumin tăng vượt trội độ bền cơ học mà vẫn giữ được đặc tính siêu nhẹ."
+    },
+    {
+      "id": "b20_mc21",
+      "lessonId": "b20",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Khử hoàn toàn $8,1\\text{ g}$ $\\ce{ZnO}$ ($M = 81$) bằng bột carbon dư ở nhiệt độ cao ($\\ce{ZnO + C ->[t^\\circ] Zn + CO ^}$). Thể tích khí CO thu được ở đkc ($24,79\\text{ L/mol}$) là bao nhiêu?",
+      "opts": [
+        "$1,240\\text{ L}$",
+        "$7,437\\text{ L}$",
+        "$4,958\\text{ L}$",
+        "$2,479\\text{ L}$"
+      ],
+      "ans": 3,
+      "exp": "$n_{\\ce{ZnO}} = 8,1/81 = 0,1\\text{ mol} = n_{\\ce{CO}} \\Rightarrow V_{\\ce{CO}} = 0,1 \\cdot 24,79 = 2,479\\text{ L}$."
     },
     {
       "id": "b20_tf01",
@@ -1037,7 +1187,7 @@
         "Khí oxygen ($\\ce{O2}$)",
         "Photpho trắng (P)",
         "Lưu huỳnh (S)",
-        "Than chì (graphite — đơn chất của Carbon)"
+        "Than chì"
       ],
       "ans": 3,
       "exp": "Ngoại lệ quan trọng: Hầu hết phi kim không dẫn điện, trừ than chì dẫn điện tốt."
@@ -1052,7 +1202,7 @@
         "Làm dây dẫn điện cao áp",
         "Chế tạo vi mạch bán dẫn",
         "Khử trùng nước máy sinh hoạt",
-        "Sản xuất sulfuric acid ($\\ce{H2SO4}$) và lưu hóa cao su"
+        "Sản xuất $\\ce{H2SO4}$ và lưu hóa cao su"
       ],
       "ans": 3,
       "exp": "Phần lớn lưu huỳnh dùng sản xuất $\\ce{H2SO4}$, lưu hóa cao su (tăng độ bền đàn hồi) và làm diêm/thuốc trừ nấm."
@@ -1113,7 +1263,7 @@
         "Dung dịch kiềm",
         "Oxide base (VD: $\\ce{Na2O, CuO}$)",
         "Kim loại nguyên chất",
-        "Oxide acid (VD: $\\ce{CO2, SO2, P2O5}$)"
+        "Oxide acid"
       ],
       "ans": 3,
       "exp": "Phi kim + $\\ce{O2}$ thường tạo oxide acid; kim loại + $\\ce{O2}$ thường tạo oxide base.",
@@ -1127,7 +1277,7 @@
       "q": "So sánh tính chất vật lí chung giữa <strong>phi kim</strong> và <strong>kim loại</strong>, nhận xét nào sau đây là đúng?",
       "opts": [
         "Phi kim luôn dẫn điện và dẫn nhiệt tốt hơn kim loại",
-        "Phi kim thường không dẫn điện, không có ánh kim, nhiệt độ nóng chảy và khối lượng riêng thường nhỏ hơn kim loại",
+        "Thường cách điện, không ánh kim, $t^\\circ_{nc}$ thấp hơn",
         "Phi kim luôn có tính dẻo rất cao, dễ kéo sợi",
         "Tất cả các phi kim đều có nhiệt độ nóng chảy cao hơn sắt"
       ],
@@ -1188,7 +1338,7 @@
       "opts": [
         "Vì than hoạt tính tỏa ra khí chlorine diệt mùi",
         "Vì than hoạt tính có độ cứng như kim cương",
-        "Vì cấu trúc nhiều lỗ xốp li ti của than hoạt tính giúp hấp phụ giữ lại các phân tử khí độc và mùi hôi",
+        "Cấu trúc xốp giúp hấp phụ giữ lại khí độc và mùi",
         "Vì than hoạt tính phản ứng nổ với mọi khí độc"
       ],
       "ans": 2,
@@ -1238,6 +1388,81 @@
       ],
       "ans": 3,
       "exp": "$n_{\\ce{C}} = 3,6/12 = 0,3\\text{ mol} = n_{\\ce{CO2}} = n_{\\ce{CaCO3}} \\Rightarrow m_{\\ce{CaCO3}} = 0,3 \\cdot 100 = 30\\text{ g}$."
+    },
+    {
+      "id": "b21_mc17",
+      "lessonId": "b21",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Ở điều kiện thường, đơn chất phi kim <strong>Lưu huỳnh (S)</strong> tồn tại ở trạng thái và màu sắc nào?",
+      "opts": [
+        "Chất khí, màu vàng lục, rất độc",
+        "Chất lỏng, màu nâu đỏ",
+        "Chất rắn, màu vàng, không tan trong nước",
+        "Chất rắn, trong suốt cứng nhất tự nhiên"
+      ],
+      "ans": 2,
+      "exp": "Lưu huỳnh là chất rắn màu vàng, không tan trong nước."
+    },
+    {
+      "id": "b21_mc18",
+      "lessonId": "b21",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Dạng đơn chất nào của Carbon mềm, màu đen xám và để lại vết đen trên giấy nên được dùng làm <strong>ruột bút chì</strong>?",
+      "opts": [
+        "Than chì",
+        "Than hoạt tính",
+        "Kim cương",
+        "Khí $\\ce{CO2}$"
+      ],
+      "ans": 0,
+      "exp": "Than chì có cấu trúc lớp dễ trượt lên nhau tạo vết đen trên giấy và dẫn điện tốt."
+    },
+    {
+      "id": "b21_mc19",
+      "lessonId": "b21",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi đốt cháy một mẫu <strong>Carbon (C)</strong> trong khí oxygen dư rồi dẫn khí thu được vào nước vôi trong $\\ce{Ca(OH)2}$, hiện tượng xảy ra là:",
+      "opts": [
+        "Xuất hiện kết tủa màu nâu đỏ",
+        "Không có hiện tượng gì",
+        "Nước vôi trong chuyển sang màu xanh lam",
+        "Nước vôi trong bị vẩn đục trắng"
+      ],
+      "ans": 3,
+      "exp": "$\\ce{C + O2 ->[t^\\circ] CO2}$; $\\ce{CO2 + Ca(OH)2 -> CaCO3 v + H2O}$ làm đục nước vôi trong."
+    },
+    {
+      "id": "b21_mc20",
+      "lessonId": "b21",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong sản xuất cao su làm lốp xe ô tô, người ta thường cho thêm một lượng nhỏ <strong>lưu huỳnh (S)</strong> nung nóng (quá trình lưu hóa cao su) nhằm mục đích gì?",
+      "opts": [
+        "Làm cao su chuyển thành chất khí",
+        "Làm cao su mất hoàn toàn tính đàn hồi",
+        "Làm cao su tan nhanh trong nước",
+        "Tăng độ đàn hồi, độ bền cơ học và chịu nhiệt"
+      ],
+      "ans": 3,
+      "exp": "Lưu hóa cao su bằng lưu huỳnh tạo cầu nối giúp cao su bền chắc, chịu nhiệt tốt hơn nhiều."
+    },
+    {
+      "id": "b21_mc21",
+      "lessonId": "b21",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Cho $0,2\\text{ mol}$ khí chlorine ($\\ce{Cl2}$) tác dụng hoàn toàn với dung dịch NaOH dư ở nhiệt độ thường để điều chế nước Javel ($\\ce{Cl2 + 2NaOH -> NaCl + NaClO + H2O}$). Số mol muối $\\ce{NaClO}$ tạo thành là bao nhiêu?",
+      "opts": [
+        "$0,6\\text{ mol}$",
+        "$0,4\\text{ mol}$",
+        "$0,1\\text{ mol}$",
+        "$0,2\\text{ mol}$"
+      ],
+      "ans": 3,
+      "exp": "Theo tỉ lệ phương trình $1 : 1$, $n_{\\ce{NaClO}} = n_{\\ce{Cl2}} = 0,2\\text{ mol}$."
     },
     {
       "id": "b21_tf01",

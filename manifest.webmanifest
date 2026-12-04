@@ -1,7 +1,7 @@
 {
   "name": "X-Sci 9 Pro — Học & Ôn thi KHTN 9 (KNTT)",
   "short_name": "X-Sci 9 Pro",
-  "description": "Ứng dụng học tập KHTN 9 Kết nối tri thức: 51 Sơ đồ tư duy SVG, Toolkit 5 Tab, 6 Mini-Lab tương tác, 1.530 câu hỏi & 21 đề thi chuẩn CV 7991 hoạt động Offline.",
+  "description": "Ứng dụng học tập KHTN 9 Kết nối tri thức (Trọng tâm GK/CK): 51 Sơ đồ tư duy từ khóa có hình họa SVG, Toolkit 5 Tab, 6 Mini-Lab, 1.785 câu hỏi & 21 đề chuẩn CV 7991 hoạt động Offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

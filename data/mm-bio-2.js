@@ -1,280 +1,276 @@
 /**
- * X-Sci 9 Pro — Nhóm 4, Chặng 4F: Nâng cấp Sơ đồ tư duy Sinh học 9 — Chương XII, XIII & XIV (Bài 42 → Bài 51)
+ * X-Sci 9 Pro — Sơ đồ tư duy Sinh học 9 (Chương XII–XIV: Bài 42 → Bài 51)
  * Đường dẫn: data/mm-bio-2.js
- * Chuẩn hóa 5 nhánh/bài, nhúng trực tiếp hình họa SVG từ js/svg-bio.js & liên kết Toolkit / Mini-Lab.
+ * Phong cách v1.0.2-GK-CK: Thẻ 5 nhánh • Từ khóa + Công thức + Mũi tên (→) • Trọng tâm GK/CK chuẩn SGK KNTT.
  */
 (function () {
   const S = (text, svg, caption) => ({ text, t: text, svg, caption, cap: caption });
 
   const MM_BIO_2 = {
-    // ==================== CHƯƠNG XII: DI TRUYỀN NHIỄM SẮC THỂ ====================
     b42: {
-      goal: 'Mô tả hình dạng, cấu trúc siêu hiển vi của nhiễm sắc thể (DNA + protein histone), phân biệt bộ NST lưỡng bội ($2n$) với đơn bội ($n$) và giải thích tính đặc trưng của bộ NST ở mỗi loài.',
+      goal: 'Mô tả cấu trúc NST ở kì giữa, phân biệt bộ NST lưỡng bội (2n) – đơn bội (n) và tính đặc trưng bộ NST loài.',
       toolkitTab: 'bio',
       branches: [
-        ['1. Khái niệm, Hình dạng & Cấu trúc NST', [
-          '<strong>Khái niệm:</strong> Nhiễm sắc thể (NST) là cấu trúc nằm trong nhân tế bào sinh vật nhân thực, dễ bắt màu thuốc nhuộm kiềm tính, mang thông tin di truyền (chứa gene).',
-          '<strong>Hình dạng (quan sát rõ nhất ở kì giữa):</strong> Gồm <strong>2 chromatid chị em</strong> gắn với nhau tại <strong>tâm động</strong>; hình dạng đặc trưng (hình hạt, hình que, chữ V, chữ J...).',
-          '<strong>Cấu trúc hóa học:</strong> Mỗi NST cấu tạo từ <strong>1 phân tử DNA</strong> xoắn quanh các khối <strong>protein histone</strong> (tạo nên chuỗi nucleosome → sợi chất nhiễm sắc → đóng xoắn cực đại thành NST).'
+        ['1. Cấu trúc hóa học & Hình thái NST', [
+          '<strong>Vị trí:</strong> Trong nhân tế bào sinh vật nhân thực • <strong>Cấu tạo:</strong> <strong>DNA + protein histone</strong>.',
+          '<strong>Kì giữa phân bào (đóng xoắn cực đại, rõ nhất):</strong> NST kép = <strong>2 chromatid chị em</strong> dính tại <strong>1 tâm động</strong>.'
         ]],
         ['2. Bộ NST Lưỡng bội ($2n$) & Đơn bội ($n$)', [
-          '<strong>Bộ NST lưỡng bội ($2n$):</strong> Tồn tại trong <strong>tế bào sinh dưỡng (soma)</strong> và tế bào sinh dục sơ khai; các NST xếp thành <strong>từng cặp tương đồng</strong> (1 chiếc có nguồn gốc từ bố, 1 chiếc từ mẹ).',
-          '<strong>Bộ NST đơn bội ($n$):</strong> Tồn tại trong <strong>giao tử</strong> (trứng, tinh trùng); chỉ chứa 1 NST của mỗi cặp tương đồng.',
-          '<strong>Bộ NST đặc trưng một số loài (SGK):</strong> Người $2n = 46$; Tinh tinh $2n = 48$; Gà/Chó $2n = 78$; Ruồi giấm $2n = 8$; Đậu Hà Lan $2n = 14$; Ngô $2n = 20$; Cà chua & Lúa nước $2n = 24$.'
+          '<strong>Lưỡng bội ($2n$):</strong> Trong <strong>TB sinh dưỡng</strong> & TB sinh dục sơ khai → xếp thành từng cặp tương đồng (1 từ bố, 1 từ mẹ).',
+          '<strong>Đơn bội ($n$):</strong> Trong <strong>giao tử</strong> (trứng, tinh trùng) → chỉ chứa 1 chiếc của mỗi cặp.',
+          '<strong>Phân loại:</strong> NST thường (ở người: 22 cặp giống nhau 2 giới) + NST giới tính (1 cặp: XX ở nữ, XY ở nam).'
         ]],
-        ['3. Hình họa Cấu trúc NST & Bộ 2n / n', [
-          S('Cấu tạo NST kép ở kì giữa (2 chromatid gắn tâm động) và phân biệt bộ NST lưỡng bội ($2n$) với đơn bội ($n$):', 'bio_chromosome', 'Cấu trúc NST kép (DNA + Histone) và bảng bộ NST đặc trưng loài')
+        ['3. Hình họa NST & Mốc $2n$ các loài', [
+          S('Cấu trúc NST kép kì giữa và bảng bộ NST $2n$ đặc trưng loài:', 'bio_chromosome', 'Ruồi giấm 8 • Đậu Hà Lan 14 • Ngô 20 • Cà chua & Lúa 24 • Người 46 • Gà 78')
         ]],
-        ['4. Phân loại NST & Tra cứu nhanh', [
-          '<strong>NST thường (Autosome):</strong> Giống nhau ở cả giới đực và giới cái (ở người có 22 cặp NST thường = $44A$).',
-          '<strong>NST giới tính:</strong> Khác nhau giữa giới đực và cái, thường gồm 1 cặp (ở người: nữ $XX$, nam $XY$). Dùng <strong>Toolkit Tab 4</strong> để tra nhanh bảng $2n$ các loài.'
+        ['4. Tính đặc trưng của bộ NST', [
+          'Đặc trưng mỗi loài ở cả <strong>3 mặt:</strong> Số lượng • Hình dạng/kích thước • Cấu trúc (trình tự phân bố gene).',
+          'Kì giữa nguyên phân của TB ($2n$): có $2n$ NST kép, $2n$ tâm động và <strong>$4n$ chromatid</strong>.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy Cà chua & Lúa nước cùng $2n = 24$:</strong> Tuy cùng số lượng 24 NST nhưng chúng <strong>KHÔNG có chung bộ NST</strong> vì khác nhau về <strong>hình dạng, kích thước và cấu trúc gene</strong> trên NST.',
-          '⚠️ <strong>Bẫy số lượng NST vs trình độ tiến hóa:</strong> Số lượng NST $2n$ nhiều hơn không đồng nghĩa với sinh vật tiến hóa cao hơn (VD: gà $2n = 78$, người $2n = 46$).'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Cà chua & Lúa nước cùng $2n = 24$ nên có chung bộ NST → <strong>Chốt:</strong> Khác nhau hoàn toàn về <strong>hình dạng và cấu trúc gene</strong>.',
+          '⚠️ <strong>Hay gài:</strong> Gà ($2n=78$) nhiều NST hơn Người ($2n=46$) nên tiến hóa cao hơn → <strong>Chốt:</strong> Số lượng NST <strong>KHÔNG</strong> phản ánh trình độ tiến hóa.'
         ]]
       ]
     },
 
     b43: {
-      goal: 'Phân biệt diễn biến, kết quả và ý nghĩa sinh học của Nguyên phân và Giảm phân; giải thích cơ chế ổn định bộ NST $2n$ qua các thế hệ và tạo biến dị tổ hợp.',
+      goal: 'So sánh Nguyên phân và Giảm phân, giải bài toán phân bào cơ bản và nêu mối liên hệ Nguyên phân – Giảm phân – Thụ tinh.',
       branches: [
-        ['1. Nguyên phân (Phân bào nguyên nhiễm)', [
-          '<strong>Đối tượng:</strong> Xảy ra ở <strong>tế bào sinh dưỡng</strong> và tế bào sinh dục sơ khai.',
-          '<strong>Cơ chế & Kết quả:</strong> NST nhân đôi <strong>1 lần</strong>, phân bào <strong>1 lần</strong> (4 kì: Kì đầu → Kì giữa xếp 1 hàng → Kì sau tách chromatid → Kì cuối). Từ 1 tế bào mẹ ($2n$) tạo ra <strong>2 tế bào con ($2n$)</strong> có bộ NST giống hệt nhau và giống mẹ.',
-          '<strong>Công thức:</strong> 1 tế bào nguyên phân $k$ lần liên tiếp tạo <strong>$2^k$ tế bào con</strong>.',
-          '<strong>Ý nghĩa & Ứng dụng:</strong> Giúp cơ thể đa bào lớn lên, thay thế tế bào già/chết; là cơ sở của sinh sản vô tính và công nghệ <strong>nuôi cấy mô thực vật</strong> nhân nhanh giống sạch bệnh.'
+        ['1. Nguyên phân (TB sinh dưỡng)', [
+          '<strong>Diễn biến:</strong> Nhân đôi NST <strong>1 lần</strong> → phân bào <strong>1 lần</strong> (4 kì: Đầu → Giữa [1 hàng] → Sau → Cuối).',
+          '<strong>Kết quả:</strong> 1 TB ($2n$) $\\to$ <strong>2 TB con ($2n$)</strong> giống hệt mẹ • $k$ lần NP $\\to 2^k$ TB con; NST môi trường cung cấp $= 2n(2^k - 1)$.',
+          '<strong>Ứng dụng:</strong> Cơ thể lớn lên, liền vết thương, <strong>nuôi cấy mô thực vật</strong> nhân nhanh giống sạch bệnh.'
         ]],
-        ['2. Giảm phân (Phân bào giảm nhiễm)', [
-          '<strong>Đối tượng:</strong> Xảy ra ở <strong>tế bào sinh dục chín</strong> (tạo giao tử).',
-          '<strong>Cơ chế & Kết quả:</strong> NST nhân đôi <strong>1 lần</strong> (trước Giảm phân I) nhưng tế bào phân chia liên tiếp <strong>2 lần</strong> (Giảm phân I: NST kép xếp 2 hàng rồi phân li độc lập; Giảm phân II: tách chromatid). Từ 1 tế bào mẹ ($2n$) tạo ra <strong>4 tế bào con đơn bội ($n$)</strong> khác nhau về tổ hợp NST.',
-          '<strong>Ở động vật:</strong> 1 tế bào sinh tinh ($2n$) $\\to$ <strong>4 tinh trùng ($n$)</strong>; 1 tế bào sinh trứng ($2n$) $\\to$ <strong>1 trứng ($n$)</strong> và 3 thể cực tiêu biến.'
+        ['2. Giảm phân (TB sinh dục chín)', [
+          '<strong>Diễn biến:</strong> Nhân đôi NST <strong>1 lần</strong> → phân bào <strong>2 lần liên tiếp</strong> (Kì giữa GP I xếp <strong>2 hàng</strong> tương đồng).',
+          '<strong>Kết quả:</strong> 1 TB ($2n$) $\\to$ <strong>4 TB con ($n$)</strong> đa dạng tổ hợp NST.',
+          '<strong>Tạo giao tử ở động vật:</strong> 1 TB sinh tinh $\\to$ <strong>4 tinh trùng ($n$)</strong> • 1 TB sinh trứng $\\to$ <strong>1 trứng ($n$)</strong> + 3 thể cực tiêu biến.'
         ]],
-        ['3. Hình họa Đối chiếu Nguyên phân vs Giảm phân', [
-          S('So sánh số lần phân chia và bộ NST của tế bào con trong Nguyên phân ($2n \\to 2n$) và Giảm phân ($2n \\to n$):', 'bio_mitosis_meiosis', 'Đối chiếu kết quả Nguyên phân (2 TB 2n) và Giảm phân (4 giao tử n)')
+        ['3. Hình họa Đối chiếu Nguyên phân & Giảm phân', [
+          S('So sánh kết quả tạo tế bào con của Nguyên phân và Giảm phân:', 'bio_mitosis_meiosis', 'Nguyên phân: 2n → 2 TB (2n) ↔ Giảm phân: 2n → 4 TB (n)')
         ]],
         ['4. Mối liên hệ Nguyên phân – Giảm phân – Thụ tinh', [
-          '<strong>Ổn định bộ NST loài:</strong> Giảm phân giảm số lượng NST còn một nửa ($2n \\to n$); <strong>thụ tinh</strong> kết hợp giao tử đực ($n$) và cái ($n$) khôi phục bộ NST lưỡng bội ($2n$); nguyên phân giúp hợp tử phát triển thành cơ thể trưởng thành.',
-          '<strong>Tạo biến dị tổ hợp:</strong> Sự phân li độc lập của các cặp NST trong giảm phân kết hợp với sự tổ hợp ngẫu nhiên của giao tử khi thụ tinh tạo vô số kiểu hình đa dạng.'
+          'Giảm phân ($2n \\to n$) + Thụ tinh ($n + n \\to 2n$) → <strong>duy trì ổn định bộ $2n$ đặc trưng loài</strong>.',
+          'Phân li độc lập + tổ hợp ngẫu nhiên → tạo nguồn <strong>biến dị tổ hợp</strong> cực kì phong phú.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy số lần nhân đôi NST trong Giảm phân:</strong> Dù có 2 lần phân bào (GP I và GP II), NST chỉ nhân đôi đúng <strong>1 lần duy nhất</strong> ở kì trung gian trước GP I!',
-          '⚠️ <strong>Bẫy số lượng tinh trùng vs trứng:</strong> Từ $a$ tế bào sinh tinh tạo $4a$ tinh trùng, nhưng từ $a$ tế bào sinh trứng chỉ tạo <strong>$a$ tế bào trứng</strong> có khả năng thụ tinh.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Giảm phân gồm 2 lần phân bào nên NST nhân đôi 2 lần → <strong>Chốt:</strong> NST chỉ nhân đôi <strong>DUY NHẤT 1 LẦN</strong> trước GP I.',
+          '⚠️ <strong>Hay gài:</strong> 1 TB nguyên phân 3 lần tạo $2 \\times 3 = 6$ TB con → <strong>Chốt:</strong> Tính theo lũy thừa <strong>$2^3 = 8$</strong> tế bào con.'
         ]]
       ]
     },
 
     b44: {
-      goal: 'Phân biệt NST thường với NST giới tính, trình bày cơ chế xác định giới tính tỉ lệ 1:1 ở người và phân tích các yếu tố môi trường, hormone ảnh hưởng đến giới tính.',
-      labId: 'punnett', lab: 'punnett',
+      goal: 'Viết sơ đồ cơ chế xác định giới tính ở người, phân biệt 3 kiểu NST giới tính và yếu tố ảnh hưởng phân hóa giới tính.',
+      labId: 'punnett',
       branches: [
-        ['1. Nhiễm sắc thể giới tính', [
-          '<strong>Khái niệm:</strong> Là loại NST mang gene quy định giới tính (và một số tính trạng liên quan hoặc không liên quan đến giới tính).',
-          '<strong>Các kiểu cặp NST giới tính ở sinh vật:</strong><br/>• <em>Đực XY – Cái XX:</em> Người, động vật có vú, ruồi giấm.<br/>• <em>Đực XX – Cái XY (hoặc ZW):</em> Chim, ếch nhái, bò sát, bướm.<br/>• <em>Đực XO – Cái XX:</em> Châu chấu, bọ xít.'
+        ['1. NST giới tính & 3 kiểu phổ biến', [
+          '<strong>Đực XY – Cái XX:</strong> Người, động vật có vú, ruồi giấm.',
+          '<strong>Đực XX – Cái XY (ZW):</strong> Chim, ếch nhái, bò sát, bướm.',
+          '<strong>Đực XO – Cái XX:</strong> Châu chấu, bọ xít (con đực ít hơn con cái 1 NST).'
         ]],
-        ['2. Cơ chế xác định giới tính ở người (Tỉ lệ 1 : 1)', [
-          '<strong>Bộ NST ở người ($2n = 46$):</strong> Nam giới là $44A + XY$; Nữ giới là $44A + XX$.',
-          '<strong>Sơ đồ lai xác định giới tính:</strong><br/>$P$: Bố ($44A + XY$) $\\times$ Mẹ ($44A + XX$)<br/>$G$: $(22A + X),\\; (22A + Y)$ $\\times$ $(22A + X)$<br/>$F_1$: $1\\;(44A + XX)$ (Con gái) : $1\\;(44A + XY)$ (Con trai).',
-          '<strong>Kết luận:</strong> Người bố tạo 2 loại tinh trùng $X$ và $Y$ với tỉ lệ ngang nhau ($50\\% : 50\\%$), nên <strong>tinh trùng của bố quyết định giới tính con</strong> (tỉ lệ nam : nữ xấp xỉ $1 : 1$ trên quy mô lớn).'
+        ['2. Cơ chế xác định giới tính ở Người', [
+          '$P$: Bố ($44A + XY$) $\\times$ Mẹ ($44A + XX$) → $G$: Bố cho $1(22A+X) : 1(22A+Y)$; Mẹ cho $100\\%(22A+X)$.',
+          '$F_1$: <strong>$50\\%\\;(44A+XX)$ Con gái : $50\\%\\;(44A+XY)$ Con trai</strong> → tỉ lệ nam : nữ xấp xỉ $1 : 1$.',
+          '<strong>Tinh trùng bố (X hay Y)</strong> quyết định giới tính con.'
         ]],
-        ['3. Hình họa Cơ chế Xác định giới tính', [
-          S('Minh họa sự phân li cặp NST giới tính $XY \\times XX$ cho tỉ lệ $1\\text{ gái} : 1\\text{ trai}$:', 'bio_sex_linkage', 'Cơ chế xác định giới tính 1:1 ở người và so sánh với di truyền liên kết')
+        ['3. Hình họa Sơ đồ Giới tính', [
+          S('Cơ chế xác định giới tính tỉ lệ 1 : 1 ở người:', 'bio_sex_linkage', 'Bố (XY) cho 2 loại tinh trùng X, Y tỉ lệ 1:1 → quyết định giới tính con')
         ]],
-        ['4. Yếu tố ảnh hưởng đến sự phân hóa giới tính', [
-          '<strong>Hormone sinh dục:</strong> Sử dụng hormone <em>methyltestosterone</em> sớm ở cá rô phi bột có thể chuyển cá cái thành cá đực (lớn nhanh, năng suất cao hơn).',
-          '<strong>Nhiệt độ môi trường ấp trứng:</strong> Ở một số loài bò sát như rùa biển xanh, trứng ấp ở nhiệt độ <strong>$> 30,3^\\circ\\text{C}$</strong> nở toàn con cái, <strong>$< 27,7^\\circ\\text{C}$</strong> nở toàn con đực; nhiệt độ trung gian nở cả hai giới.'
+        ['4. Ảnh hưởng của Môi trường & Hormone', [
+          '<strong>Nhiệt độ:</strong> Trứng rùa biển ấp $> 30,3^\\circ\\text{C}$ → toàn cái; $< 27,7^\\circ\\text{C}$ → toàn đực.',
+          '<strong>Hormone:</strong> Trộn methyltestosterone cho cá rô phi bột → đàn cá rô phi đơn tính đực năng suất cao.'
         ]],
-        ['5. Bẫy đề & Ý nghĩa xã hội', [
-          '⚠️ <strong>Ý nghĩa nhân văn:</strong> Hiểu rõ tỉ lệ trai : gái $1 : 1$ là quy luật tự nhiên giúp bác bỏ quan niệm trọng nam khinh nữ; pháp luật <strong>nghiêm cấm lựa chọn giới tính thai nhi</strong> để tránh mất cân bằng giới tính.',
-          '⚠️ <strong>Thử nhanh trên Mini-Lab Lưới Punnett:</strong> Chọn chế độ <em>Giới tính (XX/XY)</em> để quan sát bảng tổ hợp giao tử.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Đã sinh 2 con gái thì lần 3 xác suất sinh con trai cao hơn $50\\%$ → <strong>Chốt:</strong> Mỗi lần thụ tinh là độc lập, xác suất luôn đúng <strong>$50\\%$</strong>.',
+          '⚠️ <strong>Hay gài:</strong> Tế bào da không có NST giới tính → <strong>Chốt:</strong> Mọi tế bào sinh dưỡng có nhân đều mang đủ $44A + XX$ hoặc $44A + XY$.'
         ]]
       ]
     },
 
     b45: {
-      goal: 'Trình bày thí nghiệm phát hiện Di truyền liên kết của Thomas Morgan (1910) trên ruồi giấm, giải thích cơ sở tế bào học và phân biệt với Quy luật phân li độc lập của Mendel.',
+      goal: 'Trình bày thí nghiệm phát hiện Di truyền liên kết của Morgan, so sánh với Phân li độc lập và nêu ý nghĩa chọn giống.',
       branches: [
-        ['1. Khái niệm Di truyền liên kết', [
-          '<strong>Định nghĩa:</strong> Là hiện tượng một nhóm tính trạng được <strong>di truyền cùng nhau</strong>, do các gene quy định chúng cùng nằm trên <strong>một nhiễm sắc thể</strong> và cùng phân li về giao tử trong giảm phân.'
+        ['1. Khái niệm & Cơ sở tế bào học', [
+          '<strong>Di truyền liên kết:</strong> Nhóm tính trạng di truyền cùng nhau do các gene quy định chúng <strong>cùng nằm trên 1 NST</strong>.',
+          '<strong>Nhóm gene liên kết:</strong> Tập hợp các gene trên cùng 1 NST → số nhóm gene liên kết của loài = bộ đơn bội <strong>$n$</strong>.'
         ]],
-        ['2. Thí nghiệm của Morgan trên Ruồi giấm (1910)', [
-          '<strong>Đối tượng:</strong> Ruồi giấm (dễ nuôi, đẻ nhiều, vòng đời ngắn 10–14 ngày, $2n = 8$ dễ quan sát, nhiều biến dị).',
-          '<strong>Diễn biến phép lai:</strong><br/>• $P_{tc}$: Thân xám, cánh dài ($\\frac{BV}{BV}$) $\\times$ Thân đen, cánh cụt ($\\frac{bv}{bv}$) $\\to F_1$: $100\\%$ Xám, dài ($\\frac{BV}{bv}$).<br/>• <strong>Lai phân tích ruồi đực $F_1$:</strong> $\\text{♂ } \\frac{BV}{bv}$ (Xám, dài) $\\times$ $\\text{♀ } \\frac{bv}{bv}$ (Đen, cụt).',
-          '<strong>Kết quả $F_a$:</strong> Thu tỉ lệ <strong>$1$ Xám, dài : $1$ Đen, cụt</strong> (chỉ có 2 kiểu hình giống $P$, <strong>KHÔNG</strong> ra $1:1:1:1$).',
-          '<strong>Giải thích:</strong> Hai gene $B$ và $V$ cùng nằm trên 1 NST nên ruồi đực $F_1$ chỉ tạo <strong>2 loại giao tử</strong> ($\\underline{BV}$ và $\\underline{bv}$).'
+        ['2. Thí nghiệm Morgan trên Ruồi giấm ($2n=8$)', [
+          'Lai phân tích ruồi đực $F_1$: $\\text{♂ }\\frac{BV}{bv}$ (Xám, dài) $\\times \\text{♀ }\\frac{bv}{bv}$ (Đen, cụt).',
+          'Ruồi đực $F_1$ chỉ cho <strong>2 loại giao tử</strong> $\\underline{BV}, \\underline{bv}$ → đời con <strong>$1\\text{ Xám, dài} : 1\\text{ Đen, cụt}$</strong> (khác $1:1:1:1$).'
         ]],
-        ['3. Hình họa NST mang gene liên kết (Morgan)', [
-          S('Hai cặp gene $B/b$ và $V/v$ cùng nằm trên 1 cặp NST tương đồng nên luôn đi cùng nhau khi giảm phân:', 'bio_sex_linkage', 'Thí nghiệm Morgan: Lai phân tích thu tỉ lệ 1:1 (chỉ 2 kiểu hình)')
+        ['3. Hình họa Thí nghiệm Morgan', [
+          S('Sơ đồ di truyền liên kết hoàn toàn trên cặp NST tương đồng:', 'bio_sex_linkage', 'Liên kết hoàn toàn: ♂ BV/bv chỉ tạo 2 giao tử → lai phân tích ra 1 : 1')
         ]],
-        ['4. Đối chiếu Phân li độc lập vs Di truyền liên kết', [
-          '<strong>Vị trí gene:</strong> Phân li độc lập (nằm trên các cặp NST khác nhau) $\\leftrightarrow$ Liên kết (cùng nằm trên 1 cặp NST).',
-          '<strong>Số loại giao tử cơ thể dị hợp 2 cặp:</strong> Phân li độc lập tạo 4 loại ($AB, Ab, aB, ab$) $\\leftrightarrow$ Liên kết hoàn toàn chỉ tạo <strong>2 loại</strong> ($\\underline{BV}, \\underline{bv}$).',
-          '<strong>Tỉ lệ lai phân tích:</strong> Phân li độc lập $1:1:1:1$ $\\leftrightarrow$ Liên kết hoàn toàn <strong>$1:1$</strong>.',
-          '<strong>Ý nghĩa chọn giống:</strong> Di truyền liên kết <strong>hạn chế biến dị tổ hợp</strong>, đảm bảo sự di truyền bền vững của từng nhóm tính trạng quý luôn đi kèm nhau.'
+        ['4. So sánh với Phân li độc lập & Ý nghĩa', [
+          '<strong>Phân li độc lập ($AaBb$):</strong> 4 giao tử • Lai phân tích $1:1:1:1$ • $F_2$: $9:3:3:1$ (nhiều biến dị tổ hợp).',
+          '<strong>Liên kết hoàn toàn ($\\frac{AB}{ab}$):</strong> 2 giao tử • Lai phân tích $1:1$ • $F_2$: $3:1$ (hạn chế biến dị tổ hợp).',
+          '<strong>Ý nghĩa chọn giống:</strong> Giữ bền vững từng nhóm tính trạng quý luôn đi kèm nhau.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy nhận diện quy luật từ tỉ lệ $F_2$:</strong> Khi lai $F_1$ dị hợp 2 cặp tự thụ/giao phối: nếu ra $9:3:3:1$ là <strong>Phân li độc lập</strong>; nếu ra <strong>$3:1$</strong> (hoặc lai phân tích ra <strong>$1:1$</strong>) là <strong>Di truyền liên kết</strong>!'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Viết sai tỉ lệ $F_2$ của phép lai $\\frac{Ab}{aB} \\times \\frac{Ab}{aB}$ là $3:1$ → <strong>Chốt:</strong> $\\frac{Ab}{aB} \\times \\frac{Ab}{aB}$ cho <strong>$1\\text{ trội–lặn} : 2\\text{ trội–trội} : 1\\text{ lặn–trội}$</strong>.',
+          '⚠️ <strong>Hay gài:</strong> Nhầm số nhóm gene liên kết bằng $2n$ → <strong>Chốt:</strong> Số nhóm gene liên kết luôn bằng <strong>$n$</strong> (VD: Ruồi giấm $n=4$, Người $n=23$).'
         ]]
       ]
     },
 
     b46: {
-      goal: 'Phân biệt Đột biến cấu trúc NST (4 dạng) và Đột biến số lượng NST (lệch bội, đa bội); nêu được ví dụ bệnh ở người và ứng dụng trong chọn giống cây trồng.',
+      goal: 'Phân biệt 4 dạng đột biến cấu trúc NST và 2 dạng đột biến số lượng NST (lệch bội & đa bội) kèm ví dụ thực tiễn.',
       branches: [
         ['1. Đột biến Cấu trúc NST (4 dạng)', [
-          '<strong>Khái niệm:</strong> Là những biến đổi trong cấu trúc của một hay nhiều NST do đứt gãy và nối lại bất thường.',
-          '<strong>4 Dạng cơ bản (trên NST gốc $A\\,B\\,C\\,D\\,E$):</strong><br/>1. <strong>Mất đoạn:</strong> Mất 1 đoạn NST (giảm số gene; VD: hội chứng tiếng mèo kêu do mất đoạn NST số 5).<br/>2. <strong>Lặp đoạn:</strong> Một đoạn lặp lại nhiều lần (tăng cường/giảm biểu hiện tính trạng; VD: lặp đoạn ở đại mạch tăng hoạt tính enzyme amylase sản xuất bia).<br/>3. <strong>Đảo đoạn:</strong> Một đoạn đứt ra quay $180^\\circ$ nối lại (không đổi số lượng gene, đổi trật tự).<br/>4. <strong>Chuyển đoạn:</strong> Trao đổi đoạn giữa 2 NST không tương đồng (VD: chuyển đoạn NST 9–22 gây bệnh ung thư bạch cầu tủy mạn tính).'
+          'Trên NST gốc $[A|B|C|D|E]$: <strong>Mất đoạn</strong> ($ABDE$, hại nặng: tiếng mèo kêu) • <strong>Lặp đoạn</strong> ($ABCBCDE$, tăng amylase đại mạch).',
+          '<strong>Đảo đoạn</strong> ($ADCBE$, không đổi số gene) • <strong>Chuyển đoạn</strong> (giữa 2 NST không tương đồng, VD: NST 9–22).'
         ]],
-        ['2. Đột biến Số lượng NST (Lệch bội & Đa bội)', [
-          '<strong>1. Đột biến lệch bội (dị bội):</strong> Thay đổi số lượng NST ở <strong>một hoặc một vài cặp</strong> tương đồng ($2n+1, 2n-1, 2n+2...$). Cơ chế: 1 cặp NST không phân li trong giảm phân tạo giao tử $(n+1)$ hoặc $(n-1)$.<br/>• <em>Ví dụ ở người:</em> <strong>Hội chứng Down</strong> (3 NST số 21, $2n+1 = 47$), <strong>Turner</strong> ($XO$, $2n-1 = 45$), <strong>Klinefelter</strong> ($XXY$, $2n+1 = 47$).',
-          '<strong>2. Đột biến đa bội:</strong> Tăng số lượng NST lên <strong>một số nguyên lần bộ đơn bội $n$</strong> (lớn hơn $2n$: $3n, 4n, 5n...$) ở <strong>tất cả các cặp NST</strong>.<br/>• <em>Đặc điểm:</em> Tế bào to, cơ quan sinh dưỡng lớn, sinh trưởng mạnh, chống chịu tốt; đa bội lẻ ($3n$) thường <strong>không hạt</strong>.'
+        ['2. Đột biến Lệch bội (1 hoặc vài cặp)', [
+          'Thay đổi số lượng ở 1 hoặc vài cặp NST ($2n+1, 2n-1$) do cặp NST không phân li trong giảm phân.',
+          '<strong>Hội chứng ở Người:</strong> <strong>Down</strong> ($2n+1=47$, 3 NST 21) • <strong>Turner</strong> ($2n-1=45$, $XO$) • <strong>Klinefelter</strong> ($2n+1=47$, $XXY$).'
         ]],
-        ['3. Hình họa 4 Dạng Cấu trúc & Số lượng NST', [
-          S('Sơ đồ trực quan phân biệt 4 dạng đột biến cấu trúc (Mất, Lặp, Đảo, Chuyển đoạn) và 2 dạng số lượng (Lệch bội, Đa bội):', 'bio_chrom_mutation', 'Phân biệt Đột biến cấu trúc và Đột biến số lượng NST')
+        ['3. Đột biến Đa bội (Tất cả các cặp)', [
+          'Tăng nguyên lần bộ đơn bội $> 2n$ ($3n, 4n, 5n...$) → phổ biến ở thực vật, hiếm ở động vật.',
+          '<strong>Đặc điểm & Ứng dụng:</strong> Cơ quan sinh dưỡng to, khỏe, năng suất cao • <strong>Đa bội lẻ ($3n$) bất thụ → quả không hạt</strong> (dưa hấu $3n$, chuối $3n$).'
         ]],
-        ['4. Ứng dụng & Tác hại thực tiễn', [
-          '<strong>Ứng dụng đa bội ở thực vật:</strong> Tạo <strong>dưa hấu tam bội ($3n$) không hạt</strong>, chuối nhà ($3n$) không hạt, nho không hạt, dâu tằm tứ bội ($4n$) lá to nuôi tằm năng suất cao.',
-          '<strong>Tác hại:</strong> Đa số đột biến cấu trúc và lệch bội gây mất cân bằng hệ gene, làm giảm sức sống, giảm khả năng sinh sản hoặc gây hội chứng/bệnh di truyền nguy hiểm ở người.'
+        ['4. Hình họa Tổng hợp Đột biến NST', [
+          S('Phân biệt 4 dạng đột biến cấu trúc và 2 dạng đột biến số lượng NST:', 'bio_chrom_mutation', 'Cấu trúc (4 dạng) ↔ Số lượng (Lệch bội 2n±1 và Đa bội 3n, 4n)')
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy Lệch bội vs Đa bội:</strong> <strong>Lệch bội</strong> chỉ tăng/giảm ở <em>1 hoặc vài cặp</em> (VD: $2n+1$); <strong>Đa bội</strong> tăng đều ở <em>tất cả các cặp</em> ($3n, 4n$). Thể đa bội rất phổ biến ở thực vật nhưng hiếm gặp ở động vật bậc cao.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Xếp Hội chứng Down ($47$ NST) là đột biến đa bội → <strong>Chốt:</strong> Chỉ dư ở cặp 21 nên là <strong>lệch bội thể ba ($2n+1$)</strong>.',
+          '⚠️ <strong>Hay gài:</strong> Lấy hạt từ quả dưa hấu $3n$ gieo cho vụ sau → <strong>Chốt:</strong> Dưa $3n$ không có hạt (bất thụ), mỗi vụ phải lai lại <strong>$4n \\times 2n$</strong>.'
         ]]
       ]
     },
 
-    // ==================== CHƯƠNG XIII: DI TRUYỀN HỌC VỚI CON NGƯỜI ====================
     b47: {
-      goal: 'Phân biệt bệnh và tật di truyền ở người, nêu biện pháp hạn chế phát sinh và giải thích cơ sở di truyền của Luật Hôn nhân và Gia đình (tuổi kết hôn, cấm cận huyết 3 đời).',
+      goal: 'Phân biệt bệnh – tật di truyền ở người, giải thích cơ sở di truyền của Luật HN&GĐ và nêu biện pháp phòng ngừa.',
       branches: [
-        ['1. Bệnh & Tật di truyền ở người', [
-          '<strong>Bệnh di truyền:</strong> Rối loạn chức năng sinh lí/chuyển hóa của cơ thể do đột biến gene hoặc đột biến NST:<br/>• <em>Do đột biến NST:</em> Hội chứng <strong>Down</strong> (3 NST 21 — mắt xếch, cổ ngắn, si đần), <strong>Turner</strong> ($XO$ — nữ thấp, không có kinh nguyệt, vô sinh).<br/>• <em>Do đột biến gene:</em> <strong>Bệnh bạch tạng</strong> (da/tóc trắng, mắt hồng — lặn NST thường), <strong>câm điếc bẩm sinh</strong>, bệnh mù màu, máu khó đông.',
-          '<strong>Tật di truyền:</strong> Những bất thường về hình thái cơ quan xuất hiện ngay khi sinh: <strong>tật hở khe môi – hàm (sứt môi)</strong>, <strong>dính ngón tay/chân</strong>, <strong>thừa ngón</strong>, bàn chân mất ngón.'
+        ['1. Bệnh di truyền & Tật di truyền', [
+          '<strong>Bệnh di truyền (rối loạn chức năng):</strong> Do ĐB NST (Down, Turner) hoặc ĐB gene (bạch tạng, câm điếc bẩm sinh, hồng cầu hình liềm).',
+          '<strong>Tật di truyền (bất thường hình thái bẩm sinh):</strong> Hở khe môi – hàm, dính ngón, thừa ngón.'
         ]],
-        ['2. Di truyền học với Hôn nhân & Gia đình', [
-          '<strong>Độ tuổi kết hôn hợp pháp (Luật HN&GĐ Việt Nam):</strong> <strong>Nam từ đủ 20 tuổi trở lên, Nữ từ đủ 18 tuổi trở lên</strong> (đảm bảo phát triển thể chất, tâm lí và sinh con khỏe mạnh).',
-          '<strong>Cấm kết hôn cận huyết trong phạm vi 3 đời:</strong> Vì những người có quan hệ huyết thống gần có xác suất cao cùng mang các <strong>allele đột biến lặn có hại</strong> giống nhau $\\to$ kết hôn gần làm tăng vọt tỉ lệ sinh con đồng hợp lặn ($aa$) mắc bệnh di truyền, dị tật bẩm sinh (lên tới 20–30%).',
-          '<strong>Nghiêm cấm lựa chọn giới tính thai nhi</strong> dưới mọi hình thức; bảo vệ chế độ hôn nhân một vợ một chồng.'
+        ['2. Cơ sở di truyền của Luật HN&GĐ Việt Nam', [
+          '<strong>Cấm kết hôn cận huyết trong phạm vi 3 đời:</strong> Người cùng huyết thống dễ cùng mang allele lặn có hại → kết hôn gần làm tăng vọt tỉ lệ đồng hợp lặn $aa$ gây bệnh ($20\\text{–}30\\%$).',
+          '<strong>Tuổi kết hôn (Nam $\\ge 20$, Nữ $\\ge 18$) & cấm chọn giới tính thai nhi:</strong> Đảm bảo sức khỏe sinh sản & cân bằng nam : nữ $1:1$.'
         ]],
-        ['3. Hình họa Cơ sở NST của các Hội chứng Di truyền', [
-          S('Các bất thường NST (Down 3 NST 21, Turner XO, mất đoạn NST 5) là nguyên nhân hàng đầu gây hội chứng bẩm sinh:', 'bio_chrom_mutation', 'Minh họa đột biến lệch bội (Down, Turner) và cấu trúc NST ở người')
+        ['3. Biện pháp phòng ngừa & Bảo vệ vốn gene', [
+          '<strong>Tiền hôn nhân & Thai kì:</strong> Khám tiền hôn nhân, tư vấn di truyền (phả hệ), sàng lọc trước sinh (siêu âm, NIPT, chọc ối).',
+          '<strong>Môi trường:</strong> Tránh tác nhân đột biến (tia X, phóng xạ, dioxin, thuốc trừ sâu); phụ nữ nên hạn chế sinh con sau 35 tuổi.'
         ]],
-        ['4. Biện pháp hạn chế Bệnh/Tật di truyền', [
-          '<strong>Tư vấn di truyền & Sàng lọc trước sinh:</strong> Khám sức khỏe tiền hôn nhân, lập phả hệ gia đình, siêu âm và xét nghiệm sàng lọc (NIPT, chọc ối) phát hiện sớm thai nhi bất thường NST.',
-          '<strong>Bảo vệ môi trường sống:</strong> Đấu tranh chống vũ khí hạt nhân/hóa học, hạn chế lạm dụng thuốc trừ sâu, hóa chất độc hại, không tiếp xúc nguồn phóng xạ; phụ nữ mang thai tránh sinh con ở độ tuổi quá muộn ($> 35$ tuổi làm tăng nguy cơ sinh con mắc Down).'
+        ['4. Bài toán phả hệ cơ bản (GK/CK)', [
+          'Bố mẹ bình thường sinh con bệnh ($aa$) $\\Rightarrow$ bệnh do allele lặn trên NST thường và bố mẹ đều dị hợp <strong>$Aa \\times Aa$</strong>.',
+          'Xác suất con bệnh $aa = 25\\%$ • Con trai/gái bị bệnh $= 25\\% \\times 50\\% = 12,5\\%$.'
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy giải thích kết hôn cận huyết:</strong> Kết hôn gần <strong>KHÔNG</strong> làm phát sinh đột biến mới; bản chất là làm <strong>tăng xác suất các allele lặn có hại sẵn có</strong> gặp nhau ở trạng thái đồng hợp lặn ($aa$) để biểu hiện thành bệnh!'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Kết hôn cận huyết trực tiếp tạo ra nhiều đột biến gene mới → <strong>Chốt:</strong> KHÔNG tạo đột biến mới, chỉ làm <strong>tăng xác suất allele lặn có hại sẵn có gặp nhau thành $aa$</strong>.',
+          '⚠️ <strong>Hay gài:</strong> Bệnh bạch tạng lây qua tiếp xúc gần → <strong>Chốt:</strong> Bệnh di truyền chỉ truyền qua tế bào sinh dục (thế hệ trước → sau), <strong>không lây nhiễm</strong>.'
         ]]
       ]
     },
 
     b48: {
-      goal: 'Nêu được các ứng dụng tiêu biểu của công nghệ di truyền trong nông nghiệp, y học, pháp y, môi trường và trình bày ý nghĩa của vấn đề đạo đức sinh học.',
+      goal: 'Nêu 4 lĩnh vực ứng dụng công nghệ di truyền (Nông nghiệp, Y học, Pháp y, Môi trường) và ý nghĩa Đạo đức sinh học.',
       branches: [
-        ['1. Ứng dụng trong Nông nghiệp', [
-          '<strong>Cây trồng biến đổi gene (GMO):</strong> <strong>Ngô Bt</strong> kháng sâu đục thân (giảm thuốc trừ sâu), <strong>Lúa vàng (Golden Rice)</strong> giàu $\\beta$-carotene (tiền vitamin A chống khô mắt/mù lòa ở trẻ em), đậu tương kháng thuốc diệt cỏ, cây chịu hạn/mặn.',
-          '<strong>Chăn nuôi:</strong> Tạo giống vật nuôi tăng trưởng nhanh, giàu dinh dưỡng (cá hồi biến đổi gene, cừu/bò tiết protein dược phẩm trong sữa).'
+        ['1. Nông nghiệp & Môi trường', [
+          '<strong>Nông nghiệp:</strong> <strong>Ngô Bt</strong> (kháng sâu đục thân) • <strong>Lúa vàng – Golden Rice</strong> (giàu $\\beta$-carotene tiền vitamin A) • cây chịu hạn/mặn.',
+          '<strong>Môi trường:</strong> Tạo chủng vi khuẩn biến đổi gene phân hủy <strong>dầu tràn</strong> trên biển, xử lí chất thải độc.'
         ]],
-        ['2. Ứng dụng trong Y học & Dược phẩm', [
-          '<strong>Sản xuất dược phẩm sinh học:</strong> Chuyển gene người vào vi khuẩn <em>E. coli</em> sản xuất lượng lớn <strong>hormone Insulin</strong> chữa tiểu đường, hormone sinh trưởng người, kháng thể đơn dòng.',
-          '<strong>Vaccine & Điều trị hiện đại:</strong> <strong>Vaccine mRNA</strong> phòng bệnh truyền nhiễm; <strong>Liệu pháp gene</strong> (thay thế hoặc sửa chữa gene bệnh); công nghệ chỉnh sửa gene chính xác <strong>CRISPR/Cas9</strong>.'
+        ['2. Y học – Dược phẩm', [
+          '<strong>Insulin người từ <em>E. coli</em>:</strong> Chuyển gene insulin người vào plasmid vi khuẩn → sinh sản cực nhanh, sản lượng lớn, an toàn (nhờ tính phổ biến của mã di truyền).',
+          '<strong>Hiện đại:</strong> <strong>Vaccine mRNA</strong> (tạo kháng nguyên kích thích miễn dịch) • <strong>Liệu pháp gene</strong> (CRISPR/Cas9 thay/sửa gene bệnh).'
         ]],
-        ['3. Ứng dụng trong Pháp y & Môi trường', [
-          '<strong>Pháp y & Huyết thống:</strong> Phân tích dấu vân tay DNA (kết hợp kĩ thuật nhân bản PCR) để xác định quan hệ cha–con, nhận dạng hài cốt liệt sĩ, truy tìm thủ phạm từ mẫu tóc/máu/tế bào siêu nhỏ.',
-          '<strong>Xử lí ô nhiễm môi trường:</strong> Tạo chủng <strong>vi khuẩn biến đổi gene phân hủy dầu tràn</strong> trên biển, vi sinh vật hấp thụ kim loại nặng và phân giải chất thải độc hại.'
+        ['3. Pháp y & Huyết thống', [
+          '<strong>Dấu vân tay DNA + PCR:</strong> Xác định quan hệ cha – con, truy tìm thủ phạm, xác định danh tính hài cốt liệt sĩ.',
+          S('Cơ sở phân tử của kĩ thuật nhân bản PCR & công nghệ gene:', 'bio_dna_rep_trans', 'PCR khuếch đại 1 đoạn DNA sau k chu kì thành 2ᵏ bản sao')
         ]],
-        ['4. Hình họa Cơ sở Phân tử của Công nghệ Di truyền', [
-          S('Kĩ thuật PCR nhân bản DNA và công nghệ tái tổ hợp dựa trên nguyên tắc bổ sung phổ biến ở mọi loài sinh vật:', 'bio_dna_rep_trans', 'Tái bản DNA (PCR) và phiên mã — nền tảng kĩ thuật công nghệ di truyền')
+        ['4. Đạo đức sinh học', [
+          'Đánh giá lợi ích – rủi ro, đảm bảo an toàn sinh học, minh bạch ghi nhãn sản phẩm GMO, bảo mật dữ liệu DNA cá nhân.',
+          '<strong>Nghiêm cấm tuyệt đối:</strong> Nhân bản vô tính người và chỉnh sửa phôi tạo "em bé thiết kế".'
         ]],
-        ['5. Đạo đức Sinh học & Lưu ý ôn tập', [
-          '<strong>Đạo đức sinh học:</strong> Là hệ thống quy chuẩn đạo đức đánh giá <strong>lợi ích và rủi ro</strong> (an toàn thực phẩm GMO, nguy cơ mất đa dạng sinh học, cấm nhân bản vô tính người, bảo mật dữ liệu gene cá nhân) nhằm kiểm soát ứng dụng công nghệ vì mục đích nhân đạo, an toàn.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Vi khuẩn <em>E. coli</em> dịch mã được gene người vì có cùng bộ NST $2n=46$ → <strong>Chốt:</strong> Do <strong>tính phổ biến của mã di truyền</strong> (mọi loài dùng chung bảng mã).',
+          '⚠️ <strong>Hay gài:</strong> Anh chị em ruột bình thường có dấu vân tay DNA giống nhau 100% → <strong>Chốt:</strong> Chỉ cặp <strong>sinh đôi cùng trứng</strong> mới có hệ gene giống nhau gần như 100%.'
         ]]
       ]
     },
 
-    // ==================== CHƯƠNG XIV: TIẾN HOÁ ====================
     b49: {
-      goal: 'Phát biểu khái niệm tiến hóa sinh học, so sánh Chọn lọc nhân tạo với Chọn lọc tự nhiên và lấy được ví dụ sinh động cho mỗi hình thức chọn lọc.',
+      goal: 'Nắm khái niệm Tiến hóa và phân biệt Chọn lọc nhân tạo (CLNT) với Chọn lọc tự nhiên (CLTN) qua các ví dụ kinh điển.',
       branches: [
         ['1. Khái niệm Tiến hóa sinh học', [
-          '<strong>Định nghĩa:</strong> Tiến hóa là quá trình <strong>biến đổi đặc điểm di truyền của quần thể sinh vật</strong> qua nhiều thế hệ, dẫn đến hình thành các đặc điểm thích nghi và các loài sinh vật mới từ tổ tiên chung.'
+          '<strong>Tiến hóa:</strong> Quá trình biến đổi đặc điểm di truyền (vốn gene) của <strong>quần thể</strong> qua nhiều thế hệ → hình thành đặc điểm thích nghi & loài mới.',
+          '<strong>Nguồn nguyên liệu chung của CLNT & CLTN:</strong> Các <strong>biến dị di truyền</strong> trong quần thể.'
         ]],
-        ['2. Chọn lọc Nhân tạo (CLNT)', [
-          '<strong>Động lực:</strong> Do <strong>con người</strong> tiến hành dựa trên nhu cầu kinh tế và thị hiếu (chọn giữ cá thể có biến dị có lợi cho con người để nhân giống, loại bỏ cá thể không mong muốn).',
-          '<strong>Kết quả:</strong> Tạo ra hàng loạt giống vật nuôi, cây trồng phong phú thích nghi với nhu cầu con người.',
-          '<strong>Ví dụ kinh điển:</strong> Từ 1 loài <strong>cây mù tạc hoang dại</strong> (<em>Brassica oleracea</em>) chọn lọc tạo ra bắp cải, súp lơ trắng, bông cải xanh, su hào, cải xoăn; giống gà siêu thịt/siêu trứng; các giống chó cảnh đa dạng.'
+        ['2. Chọn lọc nhân tạo (CLNT)', [
+          '<strong>Động lực:</strong> Nhu cầu kinh tế & thị hiếu <strong>con người</strong> • <strong>Tốc độ:</strong> Nhanh (vài chục – vài trăm năm).',
+          '<strong>Kết quả:</strong> Tạo giống vật nuôi, cây trồng đa dạng (VD kinh điển: từ 1 loài <strong>mù tạc dại</strong> → bắp cải, súp lơ, su hào; các giống chó cảnh/gà).'
         ]],
-        ['3. Chọn lọc Tự nhiên (CLTN)', [
-          '<strong>Động lực:</strong> Do <strong>điều kiện tự nhiên</strong> (đấu tranh sinh tồn với môi trường, vật ăn thịt, dịch bệnh). Cá thể mang biến dị <strong>thích nghi hơn</strong> sẽ sống sót nhiều hơn và sinh sản để lại nhiều con cháu hơn.',
-          '<strong>Kết quả:</strong> Hình thành quần thể sinh vật thích nghi với môi trường sống và dần hình thành loài mới.',
-          '<strong>Ví dụ kinh điển:</strong> Sự <strong>hóa đen của quần thể bướm sâu đo bạch dương</strong> (<em>Biston betularia</em>) ở vùng công nghiệp khói bụi nước Anh; sự xuất hiện các chủng <strong>vi khuẩn kháng thuốc kháng sinh</strong>.'
+        ['3. Chọn lọc tự nhiên (CLTN)', [
+          '<strong>Động lực:</strong> Đấu tranh sinh tồn với môi trường, vật ăn thịt, dịch bệnh • <strong>Tốc độ:</strong> Lâu dài.',
+          '<strong>Kết quả:</strong> Hình thành quần thể thích nghi & loài mới (VD kinh điển: <strong>Bướm sâu đo bạch dương hóa đen</strong>, <strong>Vi khuẩn kháng kháng sinh</strong>).'
         ]],
-        ['4. Hình họa Tiến trình Tiến hóa Sinh giới', [
-          S('Chọn lọc tự nhiên là nhân tố định hướng xuyên suốt lịch sử tiến hóa của sinh giới:', 'bio_evolution_human', 'Chọn lọc tự nhiên định hướng quá trình tiến hóa và thích nghi')
+        ['4. Minh họa Tiến hóa & Chọn lọc', [
+          S('Liên hệ quá trình chọn lọc trong lịch sử tiến hóa sinh giới:', 'bio_evolution_human', 'CLTN sàng lọc biến dị di truyền sẵn có → tích lũy đặc điểm thích nghi')
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy vi khuẩn kháng kháng sinh:</strong> Kháng sinh <strong>KHÔNG</strong> trực tiếp tạo ra đột biến kháng thuốc; đột biến kháng thuốc đã phát sinh ngẫu nhiên từ trước, kháng sinh chỉ đóng vai trò <strong>tác nhân chọn lọc</strong> tiêu diệt vi khuẩn nhạy cảm và giữ lại chủng kháng thuốc!'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Thuốc kháng sinh trực tiếp tạo ra đột biến kháng thuốc ở vi khuẩn → <strong>Chốt:</strong> Đột biến kháng thuốc <strong>vốn đã có sẵn ngẫu nhiên</strong>; kháng sinh chỉ đóng vai trò <strong>tác nhân chọn lọc</strong> giữ lại chủng kháng.',
+          '⚠️ <strong>Hay gài:</strong> Dùng kháng sinh chữa cảm cúm do virus hoặc tự bỏ thuốc sớm → <strong>Chốt:</strong> Kháng sinh chỉ diệt vi khuẩn; bỏ thuốc sớm làm bùng phát vi khuẩn đa kháng thuốc.'
         ]]
       ]
     },
 
     b50: {
-      goal: 'So sánh quan điểm tiến hóa của Lamarck và Darwin; trình bày nội dung Thuyết tiến hóa tổng hợp hiện đại (tiến hóa nhỏ, tiến hóa lớn) và vai trò của 5 nhân tố tiến hóa.',
+      goal: 'So sánh quan điểm Lamarck – Darwin (hươu cao cổ), nắm 5 nhân tố tiến hóa hiện đại và phân biệt Tiến hóa nhỏ – lớn.',
       branches: [
-        ['1. Quan điểm Lamarck vs Darwin (VD Hươu cao cổ)', [
-          '<strong>Quan điểm Lamarck (1809):</strong> Cho rằng sinh vật <em>chủ động biến đổi</em> theo sự thay đổi ngoại cảnh (hươu rướn cổ ăn lá cao nên cổ dài ra) và truyền đặc điểm tập nhiễm đó cho đời sau → <strong>Sai về cơ chế di truyền biến dị</strong>.',
-          '<strong>Học thuyết Darwin (1859):</strong> Trong quần thể vốn có sẵn các <strong>biến dị cá thể vô hướng</strong> (con cổ ngắn, con cổ dài); khi thức ăn dưới thấp cạn dần, <strong>Chọn lọc tự nhiên</strong> giữ lại những con cổ dài (dễ ăn lá cao, sống sót và sinh sản nhiều hơn), đào thải con cổ ngắn $\\to$ hình thành loài hươu cao cổ.'
+        ['1. Lamarck (1809) vs Darwin (1859)', [
+          '<strong>Lamarck (SAI):</strong> Hươu rướn cổ ăn lá cao → cổ dài ra và di truyền đặc điểm tập nhiễm đó cho con.',
+          '<strong>Darwin (ĐÚNG):</strong> Quần thể vốn có <strong>biến dị cá thể vô hướng</strong> (cổ ngắn/cổ dài) → <strong>CLTN</strong> giữ lại con cổ dài, đào thải con cổ ngắn qua nhiều thế hệ.'
         ]],
-        ['2. Thuyết Tiến hóa Tổng hợp hiện đại', [
-          'Kết hợp học thuyết Chọn lọc tự nhiên của Darwin với thành tựu Di truyền học hiện đại (Mendel, di truyền học quần thể, sinh học phân tử).',
-          '<strong>Tiến hóa nhỏ:</strong> Quá trình biến đổi tần số allele và thành phần kiểu gene của <strong>quần thể</strong> (đơn vị tiến hóa cơ bản), kết quả hình thành <strong>loài mới</strong>.',
-          '<strong>Tiến hóa lớn:</strong> Quá trình hình thành các đơn vị phân loại trên loài (chi, họ, bộ, lớp, ngành, giới) trong lịch sử địa chất lâu dài.'
+        ['2. 5 Nhân tố tiến hóa hiện đại', [
+          '<strong>(1) Đột biến:</strong> Tạo allele mới (nguyên liệu sơ cấp) • <strong>(2) Di – nhập gene:</strong> Đổi nhanh vốn gene giữa các quần thể.',
+          '<strong>(3) Chọn lọc tự nhiên:</strong> Tác động trực tiếp lên <strong>kiểu hình</strong> → nhân tố <strong>DUY NHẤT định hướng tiến hóa</strong>.',
+          '<strong>(4) Yếu tố ngẫu nhiên:</strong> Thiên tai, dịch bệnh làm đổi đột ngột tần số allele (có thể xóa mất allele có lợi).',
+          '<strong>(5) Giao phối không ngẫu nhiên:</strong> Tự thụ phấn/cận huyết → tăng đồng hợp, giảm dị hợp.'
         ]],
-        ['3. 5 Nhân tố Tiến hóa (Trọng tâm thi)', [
-          '<strong>1. Đột biến:</strong> Tạo allele mới — nguồn <strong>nguyên liệu sơ cấp</strong>, thay đổi tần số allele rất chậm, vô hướng.',
-          '<strong>2. Di – nhập gene:</strong> Trao đổi cá thể/giao tử giữa các quần thể $\\to$ làm giàu hoặc thay đổi vốn gene nhanh chóng.',
-          '<strong>3. Chọn lọc tự nhiên (CLTN):</strong> Tác động trực tiếp lên <strong>kiểu hình</strong>, gián tiếp làm đổi tần số allele <strong>theo một hướng xác định</strong> (nhân tố duy nhất quy định chiều hướng tiến hóa).',
-          '<strong>4. Yếu tố ngẫu nhiên (phiêu bạt di truyền):</strong> Bão lũ, cháy rừng, dịch bệnh làm đổi đột ngột tần số allele vô hướng, mạnh ở quần thể kích thước nhỏ (có thể loại bỏ cả allele có lợi).',
-          '<strong>5. Giao phối không ngẫu nhiên:</strong> Tự thụ phấn, giao phối cận huyết $\\to$ <strong>KHÔNG làm đổi tần số allele</strong>, chỉ đổi thành phần kiểu gene (tăng đồng hợp, giảm dị hợp).'
+        ['3. Tiến hóa nhỏ & Tiến hóa lớn', [
+          '<strong>Đơn vị tiến hóa cơ bản:</strong> <strong>Quần thể</strong> (cá thể không tiến hóa).',
+          '<strong>Tiến hóa nhỏ:</strong> Biến đổi tần số allele & thành phần KG trong quần thể → <strong>hình thành loài mới</strong>.',
+          '<strong>Tiến hóa lớn:</strong> Quy mô rộng, thời gian địa chất dài → hình thành đơn vị <strong>trên loài</strong> (chi, họ, bộ, lớp, ngành, giới).'
         ]],
-        ['4. Hình họa Hệ thống 5 Nhân tố Tiến hóa', [
-          S('Tổng kết 5 nhân tố tiến hóa cốt lõi trong Thuyết tiến hóa tổng hợp hiện đại:', 'bio_evolution_human', '5 nhân tố tiến hóa hiện đại (duy nhất CLTN có tính định hướng)')
+        ['4. Sơ đồ Tổng hợp Tiến hóa', [
+          S('5 nhân tố tiến hóa và tiến trình phát triển sinh giới:', 'bio_evolution_human', '5 nhân tố tiến hóa: Đột biến • Di–nhập gene • CLTN • Ngẫu nhiên • GP không ngẫu nhiên')
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy 1 (Tác động của CLTN):</strong> CLTN tác động trực tiếp lên <strong>kiểu hình</strong> (KHÔNG tác động trực tiếp lên kiểu gene!).',
-          '⚠️ <strong>Bẫy 2 (Giao phối không ngẫu nhiên):</strong> Là nhân tố duy nhất trong 5 nhân tố <strong>không làm thay đổi tần số allele</strong> của quần thể, chỉ làm nghèo vốn gene do giảm dị hợp.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Giao phối không ngẫu nhiên làm thay đổi tần số allele → <strong>Chốt:</strong> Đây là nhân tố <strong>DUY NHẤT KHÔNG làm đổi tần số allele</strong> ($p, q$ giữ nguyên), chỉ tăng đồng hợp, giảm dị hợp.',
+          '⚠️ <strong>Hay gài:</strong> CLTN tác động trực tiếp lên kiểu gene → <strong>Chốt:</strong> CLTN tác động trực tiếp lên <strong>KIỂU HÌNH</strong>, gián tiếp làm đổi tần số allele (allele lặn có hại ẩn trong $Aa$ nên khó bị loại sạch sau 1 thế hệ).'
         ]]
       ]
     },
 
     b51: {
-      goal: 'Trình bày 3 giai đoạn phát sinh và phát triển sự sống trên Trái Đất (từ hóa học đến sinh học) và nêu đúng trình tự các dạng tổ tiên trong quá trình phát sinh loài người.',
+      goal: 'Trình bày 3 giai đoạn phát sinh sự sống trên Trái Đất, thí nghiệm Miller – Urey (1953) và quá trình phát sinh loài người.',
       branches: [
-        ['1. Giai đoạn 1: Tiến hóa Hóa học', [
-          '<strong>Bối cảnh Trái Đất sơ khai (~4,5 tỉ năm trước):</strong> Khí quyển nguyên thủy chưa có oxygen tự do ($\\ce{O2}$), giàu $\\ce{CH4, NH3, H2, H2O}$, nhiều nguồn năng lượng (sấm sét, tia UV, núi lửa).',
-          '<strong>Diễn biến:</strong> Chất vô cơ $\\to$ Hợp chất hữu cơ đơn giản (amino acid, nucleotide, đường đơn) $\\to$ Đại phân tử hữu cơ (protein, nucleic acid).',
-          '<strong>Chứng minh thực nghiệm:</strong> <strong>Thí nghiệm Miller – Urey (1953)</strong> phóng tia lửa điện qua hỗn hợp khí $\\ce{CH4, NH3, H2, H2O}$ thu được các amino acid hữu cơ.'
+        ['1. Giai đoạn 1: Tiến hóa hóa học', [
+          '<strong>Điều kiện sơ khai (~4,5 tỉ năm trước):</strong> Khí quyển <strong>KHÔNG có $\\ce{O2}$ tự do</strong> (giàu $\\ce{CH4, NH3, H2, H2O}$) + sấm sét, tia UV, núi lửa.',
+          '<strong>Diễn biến:</strong> Chất vô cơ → hữu cơ đơn giản (amino acid, nu) → đại phân tử (protein, nucleic acid).',
+          '<strong>Chứng minh thực nghiệm:</strong> Thí nghiệm <strong>Miller – Urey (1953)</strong> phóng tia lửa điện qua $\\ce{CH4, NH3, H2, H2O}$ thu được amino acid.'
         ]],
-        ['2. Giai đoạn 2: Tiến hóa Tiền sinh học', [
-          'Các đại phân tử hữu cơ (protein, nucleic acid, lipid) tập trung trong đại dương nguyên thủy, được bao bọc bởi lớp màng lipid tạo thành các giọt <strong>tế bào sơ khai (protobiont)</strong>.',
-          'Chọn lọc tự nhiên tác động giữ lại những tế bào sơ khai có khả năng trao đổi chất, sinh trưởng và tự nhân đôi → hình thành những <strong>tế bào sống đầu tiên</strong> (~3,5–3,8 tỉ năm trước).'
+        ['2. Giai đoạn 2 & 3: Tiền sinh học → Sinh học', [
+          '<strong>Tiền sinh học:</strong> Đại phân tử hữu cơ trong đại dương được màng lipid bao bọc → giọt tế bào sơ khai → tế bào sống đầu tiên.',
+          '<strong>Tiến hóa sinh học:</strong> Nhân sơ đơn bào → Nhân thực đơn bào → Đa bào → Di cư từ nước <strong>lên cạn</strong> (nhờ vi khuẩn lam quang hợp tạo $\\ce{O2}$ và <strong>tầng ozone $\\ce{O3}$</strong> chắn tia UV).'
         ]],
-        ['3. Giai đoạn 3: Tiến hóa Sinh học', [
-          'Sự sống phát triển liên tục từ đơn giản đến phức tạp dưới tác động của các nhân tố tiến hóa:',
-          '<strong>Trình tự phát triển:</strong> Sinh vật <strong>nhân sơ đơn bào</strong> (vi khuẩn) $\\to$ Sinh vật <strong>nhân thực đơn bào</strong> $\\to$ Sinh vật <strong>đa bào</strong> $\\to$ Sinh vật di cư từ <strong>dưới nước lên cạn</strong> và phân hóa thành 5 giới sinh vật đa dạng ngày nay.'
+        ['3. Quá trình phát sinh loài người', [
+          '<strong>Trình tự chuẩn SGK:</strong> <em>Australopithecus</em> (đi 2 chân) → <em>Homo habilis</em> (công cụ đá) → <em>Homo erectus</em> (dáng thẳng, dùng lửa) → <em>H. neanderthalensis</em> → <strong><em>Homo sapiens</em></strong> (người hiện đại).',
+          'Ở giai đoạn người hiện đại: <strong>nhân tố xã hội</strong> (lao động, tiếng nói, tư duy, giáo dục) đóng vai trò quyết định.'
         ]],
-        ['4. Phát sinh Loài người & Hình họa Tổng hợp', [
-          '<strong>Nguồn gốc:</strong> Người và vượn người ngày nay (tinh tinh, gorila, đười ươi) có <strong>chung một nguồn gốc</strong> từ vượn người hóa thạch cổ đại (chứ người không tiến hóa trực tiếp từ tinh tinh hiện đại).',
-          '<strong>Trình tự tiến hóa các loài thuộc chi Người:</strong><br/><em>Australopithecus</em> (Vượn người phương Nam — đi bằng 2 chân) $\\to$ <em>Homo habilis</em> (Người khéo léo — biết chế tạo công cụ đá) $\\to$ <em>Homo erectus</em> (Người đứng thẳng — biết dùng lửa) $\\to$ <em>Homo neanderthalensis</em> $\\to$ <strong><em>Homo sapiens</em> (Người hiện đại)</strong>.',
-          S('Chuỗi 3 giai đoạn phát sinh sự sống và cây tiến hóa hình thành loài người hiện đại Homo sapiens:', 'bio_evolution_human', '3 giai đoạn phát sinh sự sống và trình tự phát sinh loài người')
+        ['4. Hình họa Phát sinh sự sống & Loài người', [
+          S('3 giai đoạn phát sinh sự sống và trình tự tiến hóa loài người:', 'bio_evolution_human', 'Hóa học → Tiền sinh học → Sinh học • Australopithecus → Homo sapiens')
         ]],
-        ['5. Bẫy đề & Trọng tâm vào 10', [
-          '⚠️ <strong>Bẫy khí quyển sơ khai:</strong> Trong thí nghiệm Miller – Urey và bầu khí quyển Trái Đất sơ khai <strong>KHÔNG có khí $\\ce{O2}$ tự do</strong> (oxygen tự do chỉ xuất hiện dồi dào về sau nhờ vi khuẩn lam và thực vật quang hợp).',
-          '⚠️ <strong>Bẫy nguồn gốc loài người:</strong> Con người <strong>không</strong> tiến hóa từ tinh tinh/khỉ ngày nay, mà tiến hóa từ <strong>tổ tiên chung</strong> đã tuyệt chủng.'
+        ['5. Bẫy kiểm tra GK/CK & Lưu ý', [
+          '⚠️ <strong>Hay gài:</strong> Con người tiến hóa trực tiếp từ tinh tinh/khỉ đang sống hiện nay → <strong>Chốt:</strong> Người và vượn người ngày nay là <strong>2 nhánh cùng tách từ 1 tổ tiên chung cổ đại</strong> đã tuyệt chủng.',
+          '⚠️ <strong>Hay gài:</strong> Khí quyển sơ khai (và thí nghiệm Miller – Urey) có nhiều khí $\\ce{O2}$ → <strong>Chốt:</strong> <strong>KHÔNG có $\\ce{O2}$ tự do</strong> (có $\\ce{O2}$ sẽ oxi hóa hỏng ngay chất hữu cơ sơ khai).'
         ]]
       ]
     }
-  };
+};
 
   if (window.XSCI9) {
     if (typeof window.XSCI9.registerMindmap === 'function') window.XSCI9.registerMindmap(MM_BIO_2);

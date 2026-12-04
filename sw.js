@@ -1,12 +1,13 @@
 /**
- * X-Sci 9 Pro | KHTN 9 KNTT — Service Worker PWA Offline-First (v1.0.2)
+ * X-Sci 9 Pro | KHTN 9 KNTT — Service Worker PWA Offline-First (v1.0.3-GK-CK)
  * Đã vá lỗi kiểm tra fresh.ok và chống cache poisoning (chặn HTML giả mạo tệp .js).
  */
-const CACHE_NAME = 'xsci9-pro-v1.0.2';
+const CACHE_NAME = 'xsci9-pro-v1.0.3-gkck';
 
 const CORE_ASSETS = [
   './',
   './index.html',
+  './css/style.css',
   './manifest.webmanifest',
   './icon.svg',
   './icon-192.png',
@@ -54,7 +55,7 @@ function isValidResponseForUrl(reqUrl, res) {
   const ct = (res.headers.get('content-type') || '').toLowerCase();
   const path = new URL(reqUrl, self.location.href).pathname.toLowerCase();
   // Chặn tuyệt đối tình trạng server trả text/html cho tệp .js / .svg / .png / .webmanifest
-  if ((path.endsWith('.js') || path.endsWith('.svg') || path.endsWith('.png') || path.endsWith('.webmanifest')) && ct.includes('text/html')) {
+  if ((path.endsWith('.js') || path.endsWith('.css') || path.endsWith('.svg') || path.endsWith('.png') || path.endsWith('.webmanifest')) && ct.includes('text/html')) {
     return false;
   }
   return true;

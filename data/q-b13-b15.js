@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 2 (Gói 5.5): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 13, Bài 14, Bài 15)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 2 (Gói 5.5): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 13, Bài 14, Bài 15)
  * Đường dẫn: data/q-b13-b15.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -75,7 +75,7 @@
       "opts": [
         "Vôn kế",
         "Ampe kế",
-        "Công tơ điện (đồng hồ đo điện)",
+        "Công tơ điện",
         "Biến trở"
       ],
       "ans": 2,
@@ -88,7 +88,7 @@
       "lvl": "NB",
       "q": "Trên một bóng đèn có ghi <strong>$220\\text{ V} - 60\\text{ W}$</strong>. Các số ghi này cho biết điều gì?",
       "opts": [
-        "Hiệu điện thế định mức là $220\\text{ V}$ và công suất định mức là $60\\text{ W}$",
+        "Hiệu điện thế định mức $220\\text{ V}$, công suất $60\\text{ W}$",
         "Cường độ dòng điện định mức của đèn là $60\\text{ A}$",
         "Đèn luôn tiêu thụ đúng $60\\text{ J}$ mỗi giờ",
         "Điện trở của đèn bằng $220\\ \\Omega$"
@@ -148,7 +148,7 @@
       "lvl": "TH",
       "q": "Một bếp điện có công suất $1000\\text{ W}$ hoạt động liên tục trong $30\\text{ phút}$. Năng lượng điện mà bếp tiêu thụ bằng bao nhiêu?",
       "opts": [
-        "$1,8 \\cdot 10^6\\text{ J}$ (hay $0,5\\text{ kWh}$)",
+        "$1,8 \\cdot 10^6\\text{ J}$",
         "$3,6 \\cdot 10^6\\text{ J}$",
         "$30\\,000\\text{ J}$",
         "$180\\,000\\text{ J}$"
@@ -178,7 +178,7 @@
       "lvl": "TH",
       "q": "Nếu mắc một bóng đèn ghi $220\\text{ V} - 100\\text{ W}$ vào nguồn điện có hiệu điện thế $U = 110\\text{ V}$ (coi điện trở đèn không đổi) thì công suất thực tế của đèn bằng bao nhiêu?",
       "opts": [
-        "$25\\text{ W}$ (đèn sáng yếu hơn bình thường)",
+        "$25\\text{ W}$",
         "$50\\text{ W}$",
         "$400\\text{ W}$",
         "$100\\text{ W}$"
@@ -239,13 +239,88 @@
       "lvl": "VD",
       "q": "Một ấm điện ghi $220\\text{ V} - 1100\\text{ W}$ dùng đúng hiệu điện thế $220\\text{ V}$ để đun sôi $2\\text{ lít}$ nước từ $20^\\circ\\text{C}$ (biết nhiệt lượng cần thiết là $672\\text{ kJ}$, hiệu suất ấm đạt $80\\%$). Thời gian đun sôi nước là bao nhiêu?",
       "opts": [
-        "$763,6\\text{ s}$ (khoảng $12,7\\text{ phút}$)",
+        "$763,6\\text{ s}$",
         "$488,7\\text{ s}$",
         "$960\\text{ s}$",
         "$610,9\\text{ s}$"
       ],
       "ans": 0,
       "exp": "Điện năng toàn phần cần cung cấp: $W = \\frac{Q_{ci}}{H} = \\frac{672\\,000}{0,8} = 840\\,000\\text{ J} \\Rightarrow t = \\frac{840\\,000}{1100} \\approx 763,6\\text{ s}$."
+    },
+    {
+      "id": "b13_mc17",
+      "lessonId": "b13",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong gia đình, số đếm trên <strong>công tơ điện</strong> tăng thêm $1$ đơn vị tương ứng với việc gia đình đã sử dụng lượng điện năng bằng bao nhiêu?",
+      "opts": [
+        "$1\\text{ J}$",
+        "$1000\\text{ J}$",
+        "$1\\text{ W}$",
+        "$1\\text{ kWh}$"
+      ],
+      "ans": 3,
+      "exp": "Mỗi số đếm của công tơ điện tương ứng với $1\\text{ kWh} = 3,6\\cdot 10^6\\text{ J}$."
+    },
+    {
+      "id": "b13_mc18",
+      "lessonId": "b13",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Một ấm điện có công suất $1500\\text{ W}$ đổi ra đơn vị kilôoát (kW) bằng bao nhiêu?",
+      "opts": [
+        "$15\\text{ kW}$",
+        "$0,15\\text{ kW}$",
+        "$1,5\\text{ kW}$",
+        "$150\\text{ kW}$"
+      ],
+      "ans": 2,
+      "exp": "$1500\\text{ W} = \\frac{1500}{1000}\\text{ kW} = 1,5\\text{ kW}$."
+    },
+    {
+      "id": "b13_mc19",
+      "lessonId": "b13",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Hai bóng đèn sợi đốt $Đ_1$ ($220\\text{ V} - 40\\text{ W}$) và $Đ_2$ ($220\\text{ V} - 100\\text{ W}$) cùng được mắc song song vào lưới điện $220\\text{ V}$. So sánh điện trở của hai bóng đèn khi sáng bình thường:",
+      "opts": [
+        "Hai bóng đèn có điện trở hoàn toàn bằng nhau",
+        "Điện trở đèn $Đ_2$ lớn hơn điện trở đèn $Đ_1$",
+        "Điện trở đèn $Đ_1$ lớn hơn điện trở đèn $Đ_2$",
+        "Điện trở đèn $Đ_2$ lớn gấp $2,5$ lần đèn $Đ_1$"
+      ],
+      "ans": 2,
+      "exp": "Từ $R = \\frac{U^2}{\\mathcal{P}}$, cùng $U = 220\\text{ V}$ thì bóng có công suất nhỏ hơn ($40\\text{ W}$) có điện trở lớn hơn ($1210\\ \\Omega > 484\\ \\Omega$)."
+    },
+    {
+      "id": "b13_mc20",
+      "lessonId": "b13",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một dây dẫn có điện trở $R = 20\\ \\Omega$ được mắc vào hiệu điện thế $U = 10\\text{ V}$. Công suất điện tiêu thụ trên dây dẫn bằng bao nhiêu?",
+      "opts": [
+        "$50\\text{ W}$",
+        "$2\\text{ W}$",
+        "$5\\text{ W}$",
+        "$200\\text{ W}$"
+      ],
+      "ans": 2,
+      "exp": "$\\mathcal{P} = \\frac{U^2}{R} = \\frac{10^2}{20} = 5\\text{ W}$."
+    },
+    {
+      "id": "b13_mc21",
+      "lessonId": "b13",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một máy bơm nước công suất $750\\text{ W}$ hoạt động trung bình $2\\text{ giờ}$ mỗi ngày. Trong $30\\text{ ngày}$, tiền điện phải trả riêng cho máy bơm (với giá $2500\\text{ đ/kWh}$) là bao nhiêu?",
+      "opts": [
+        "$56\\,250\\text{ đồng}$",
+        "$75\\,000\\text{ đồng}$",
+        "$112\\,500\\text{ đồng}$",
+        "$225\\,000\\text{ đồng}$"
+      ],
+      "ans": 2,
+      "exp": "$W = 0,75 \\cdot 2 \\cdot 30 = 45\\text{ kWh} \\Rightarrow$ Tiền điện $= 45 \\cdot 2500 = 112\\,500\\text{ đồng}$."
     },
     {
       "id": "b13_tf01",
@@ -527,7 +602,7 @@
       "opts": [
         "Dòng điện tĩnh",
         "Dòng điện không đổi",
-        "Dòng điện xoay chiều (AC)",
+        "Dòng điện xoay chiều",
         "Dòng điện một chiều (DC)"
       ],
       "ans": 2,
@@ -556,7 +631,7 @@
       "lvl": "NB",
       "q": "Hai bộ phận chính bắt buộc phải có trong mọi <strong>máy phát điện xoay chiều</strong> là gì?",
       "opts": [
-        "Nam châm (tạo từ trường) và cuộn dây dẫn",
+        "Nam châm và cuộn dây dẫn",
         "Pin và bóng đèn sợi đốt",
         "Tụ điện và cầu chì",
         "Bản bán trụ và đèn laser"
@@ -587,7 +662,7 @@
       "q": "Trong thí nghiệm cảm ứng điện từ (Faraday), khi đưa cực Bắc (N) của nam châm thẳng <strong>lại gần</strong> cuộn dây dẫn kín nối với điện kế, ta quan sát thấy hiện tượng gì?",
       "opts": [
         "Kim điện kế quay tròn liên tục không dừng",
-        "Kim điện kế bị lệch khỏi vạch số 0 rồi trở về 0 khi nam châm dừng lại",
+        "Kim điện kế lệch rồi trở về 0 khi dừng lại",
         "Kim điện kế đứng yên tại vạch số 0 suốt quá trình",
         "Cuộn dây bốc khói và tan chảy"
       ],
@@ -604,7 +679,7 @@
       "opts": [
         "Chỉ có 1 cách duy nhất là đặt nam châm đứng yên trong cuộn dây",
         "Không thể tạo dòng xoay chiều bằng nam châm vĩnh cửu",
-        "2 cách: quay nam châm trước cuộn dây đứng yên hoặc quay cuộn dây trong từ trường nam châm đứng yên",
+        "2 cách: quay nam châm hoặc quay cuộn dây kín",
         "Chỉ có 1 cách là đun nóng cuộn dây"
       ],
       "ans": 2,
@@ -632,7 +707,7 @@
       "lvl": "TH",
       "q": "Trong thí nghiệm với nam châm và cuộn dây kín, trường hợp nào sau đây <strong>không</strong> xuất hiện dòng điện cảm ứng?",
       "opts": [
-        "Nam châm và cuộn dây cùng tịnh tiến với cùng tốc độ và cùng hướng",
+        "Nam châm và cuộn dây chuyển động cùng tốc độ, hướng",
         "Đưa nam châm lại gần cuộn dây đứng yên",
         "Kéo cuộn dây ra xa nam châm đứng yên",
         "Quay nam châm trước đầu cuộn dây đứng yên"
@@ -647,7 +722,7 @@
       "lvl": "TH",
       "q": "Khi đưa cực Bắc (N) của nam châm lại gần cuộn dây kín thì kim điện kế lệch sang <strong>phải</strong>. Nếu ta kéo cực Bắc (N) đó <strong>ra xa</strong> cuộn dây thì kim điện kế sẽ lệch như thế nào?",
       "opts": [
-        "Lệch sang trái (ngược chiều lúc trước)",
+        "Lệch sang trái",
         "Lệch sang phải mạnh gấp đôi",
         "Đứng yên tại vạch số 0",
         "Tiếp tục lệch sang phải"
@@ -662,7 +737,7 @@
       "lvl": "TH",
       "q": "Vì sao trong mạch thí nghiệm dùng <strong>cuộn dây nối với 2 đèn LED mắc song song ngược cực</strong>, khi quay liên tục nam châm trước cuộn dây ta thấy cả hai đèn LED luân phiên nhấp nháy?",
       "opts": [
-        "Vì dòng điện cảm ứng sinh ra là dòng xoay chiều, đổi chiều luân phiên liên tục",
+        "Dòng cảm ứng là dòng xoay chiều đổi chiều liên tục",
         "Vì nam châm làm hỏng một bóng đèn",
         "Vì dòng điện cảm ứng chỉ có một chiều duy nhất",
         "Vì hai đèn LED mắc nối tiếp nhau"
@@ -693,7 +768,7 @@
       "q": "Ưu điểm lớn nhất khiến lưới điện quốc gia sử dụng <strong>dòng điện xoay chiều</strong> thay vì dòng một chiều là gì?",
       "opts": [
         "Chỉ cần dùng 1 sợi dây dẫn duy nhất",
-        "Dễ dàng tăng hoặc hạ hiệu điện thế bằng máy biến áp để truyền tải điện đi xa ít hao phí",
+        "Dễ tăng hạ áp bằng máy biến áp giảm hao phí truyền tải",
         "Có thể lưu trữ trực tiếp trong pin tiểu",
         "Không bao giờ gây giật điện cho con người"
       ],
@@ -724,7 +799,7 @@
       "opts": [
         "Đèn tắt hẳn vì mất từ trường",
         "Độ sáng đèn hoàn toàn không thay đổi",
-        "Đèn sáng mạnh hơn vì tốc độ biến thiên số đường sức từ qua cuộn dây tăng lên làm dòng cảm ứng mạnh hơn",
+        "Đèn sáng hơn vì đường sức từ biến thiên nhanh hơn",
         "Đèn tối dần đi vì nam châm quay quá nhanh"
       ],
       "ans": 2,
@@ -744,6 +819,81 @@
       ],
       "ans": 1,
       "exp": "Số vòng quay trong 1 giây là $\\frac{1500}{60} = 25\\text{ vòng/s}$. Mỗi vòng tương ứng 1 chu kì (đổi chiều 2 lần) nên tần số $f = 25\\text{ Hz}$."
+    },
+    {
+      "id": "b14_mc17",
+      "lessonId": "b14",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Kí hiệu tiêu chuẩn trên các dụng cụ đo hoặc thiết bị dùng <strong>dòng điện xoay chiều</strong> là gì?",
+      "opts": [
+        "Kí hiệu dấu cộng (+) và trừ (−)",
+        "Chữ Ohm ($\\Omega$)",
+        "Dấu ngã ($\\sim$) hoặc chữ AC",
+        "Dấu bằng ($=$) hoặc chữ DC"
+      ],
+      "ans": 2,
+      "exp": "Dòng xoay chiều kí hiệu là AC hoặc $\\sim$; dòng một chiều kí hiệu là DC hoặc $=$."
+    },
+    {
+      "id": "b14_mc18",
+      "lessonId": "b14",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong máy phát điện xoay chiều, bộ phận đứng yên và bộ phận quay lần lượt được gọi là gì?",
+      "opts": [
+        "Stato (đứng yên) và Rôto (quay)",
+        "Rôto (đứng yên) và Stato (quay)",
+        "Cực dương và Cực âm",
+        "Lõi sắt và Cầu chì"
+      ],
+      "ans": 0,
+      "exp": "Stato là phần đứng yên, Rôto là phần quay của máy phát điện."
+    },
+    {
+      "id": "b14_mc19",
+      "lessonId": "b14",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Thao tác nào sau đây làm xuất hiện <strong>dòng điện cảm ứng</strong> trong một cuộn dây dẫn kín đặt gần một thanh nam châm?",
+      "opts": [
+        "Quay thanh nam châm liên tục trước đầu cuộn dây",
+        "Đặt thanh nam châm đứng yên sát đầu cuộn dây",
+        "Cắt hở một đoạn dây của cuộn dây rồi kéo nam châm ra xa",
+        "Nối hai đầu cuộn dây với một thanh gỗ khô và giữ yên nam châm"
+      ],
+      "ans": 0,
+      "exp": "Quay nam châm làm số đường sức từ xuyên qua tiết diện cuộn dây dẫn kín luân phiên tăng giảm → xuất hiện dòng cảm ứng."
+    },
+    {
+      "id": "b14_mc20",
+      "lessonId": "b14",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi đưa cực Nam (S) của nam châm lại gần cuộn dây kín thấy kim điện kế lệch sang trái. Nếu giữ nguyên tốc độ nhưng đổi đầu đưa <strong>cực Bắc (N)</strong> lại gần cuộn dây thì kim điện kế sẽ lệch thế nào?",
+      "opts": [
+        "Đứng yên tại vạch số 0",
+        "Quay tròn liên tục",
+        "Lệch sang phải",
+        "Vẫn lệch sang trái"
+      ],
+      "ans": 2,
+      "exp": "Đổi cực nam châm làm đảo chiều đường sức từ xuyên qua cuộn dây nên chiều dòng điện cảm ứng đảo ngược."
+    },
+    {
+      "id": "b14_mc21",
+      "lessonId": "b14",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một dòng điện xoay chiều có tần số $50\\text{ Hz}$ chạy qua bóng đèn trong thời gian $10\\text{ giây}$. Trong khoảng thời gian đó, dòng điện đã đổi chiều tất cả bao nhiêu lần?",
+      "opts": [
+        "$500\\text{ lần}$",
+        "$1000\\text{ lần}$",
+        "$250\\text{ lần}$",
+        "$100\\text{ lần}$"
+      ],
+      "ans": 1,
+      "exp": "Mỗi giây đổi chiều $50 \\times 2 = 100$ lần $\\Rightarrow$ trong $10\\text{ s}$ đổi chiều $100 \\times 10 = 1000$ lần."
     },
     {
       "id": "b14_tf01",
@@ -1073,7 +1223,7 @@
       "opts": [
         "Đèn chiếu sáng phòng mổ",
         "Quạt thông gió bệnh viện",
-        "Máy khử rung tim cấp cứu và máy vật lí trị liệu điện xung",
+        "Máy khử rung tim và máy vật lí trị liệu",
         "Ấm đun nước sôi tiệt trùng"
       ],
       "ans": 2,
@@ -1118,7 +1268,7 @@
       "opts": [
         "Vì dòng xoay chiều không chạy qua được dung dịch muối",
         "Vì dòng xoay chiều có hiệu điện thế quá nhỏ",
-        "Vì chiều dòng điện xoay chiều liên tục đảo ngược nên kim loại vừa bám vào lại bị hòa tan trở lại",
+        "Chiều dòng xoay chiều đảo liên tục nên kim loại hòa tan lại",
         "Vì dòng xoay chiều không có tác dụng nhiệt"
       ],
       "ans": 2,
@@ -1131,7 +1281,7 @@
       "lvl": "TH",
       "q": "Khi cho dòng điện xoay chiều chạy qua một cuộn dây có lõi sắt non đặt gần một kim nam châm, ta thấy kim nam châm bị rung lắc liên tục. Hiện tượng này chứng tỏ điều gì?",
       "opts": [
-        "Dòng điện xoay chiều có tác dụng từ và từ trường của nó đổi chiều liên tục",
+        "Có tác dụng từ và từ trường đổi chiều liên tục",
         "Kim nam châm bị nóng chảy do tác dụng nhiệt",
         "Dòng điện xoay chiều không có tác dụng từ",
         "Cuộn dây không dẫn điện"
@@ -1148,7 +1298,7 @@
       "opts": [
         "Tác dụng sinh lí và tác dụng hóa học",
         "Chỉ có tác dụng phát sáng",
-        "Tác dụng nhiệt (làm nóng dây mayso) và tác dụng từ (quay động cơ quạt thổi gió)",
+        "Tác dụng nhiệt và tác dụng từ",
         "Chỉ có tác dụng nhiệt"
       ],
       "ans": 2,
@@ -1162,7 +1312,7 @@
       "q": "Trong bóng đèn sợi đốt, tác dụng nào xảy ra trước để dẫn đến tác dụng phát sáng của dây tóc vonfram?",
       "opts": [
         "Tác dụng từ kéo giãn dây tóc",
-        "Tác dụng nhiệt làm dây tóc nóng sáng tới hàng nghìn độ C rồi phát sáng",
+        "Tác dụng nhiệt làm dây tóc nóng sáng trắng",
         "Tác dụng sinh lí",
         "Tác dụng hóa học đốt cháy vonfram"
       ],
@@ -1176,7 +1326,7 @@
       "lvl": "TH",
       "q": "Vì sao vỏ kim loại của máy giặt, bình nóng lạnh, tủ lạnh trong gia đình cần được <strong>nối đất (dây tiếp địa)</strong>?",
       "opts": [
-        "Để nếu có sự cố rò điện ra vỏ máy, dòng điện truyền xuống đất tránh gây giật điện cho người chạm vào",
+        "Dẫn dòng điện rò xuống đất, tránh gây điện giật",
         "Để giúp máy giặt quay nhanh gấp đôi",
         "Để giảm số điện hiển thị trên công tơ",
         "Để làm tăng nhiệt độ của nước trong máy giặt"
@@ -1193,7 +1343,7 @@
       "opts": [
         "Lao vào dùng tay trần kéo mạnh nạn nhân ra khỏi dây điện",
         "Tạt ngay một xô nước lạnh lên người nạn nhân để hạ nhiệt",
-        "Nhanh chóng ngắt nguồn điện (aptomat/cầu dao) hoặc dùng vật cách điện khô (gậy gỗ khô) tách dây điện khỏi nạn nhân",
+        "Ngắt nguồn điện hoặc dùng vật cách điện khô tách dây",
         "Đứng chờ cho đến khi cầu chì tự đứt"
       ],
       "ans": 2,
@@ -1209,7 +1359,7 @@
         "$25\\text{ lần/giây}$",
         "$0\\text{ lần}$ (không bao giờ sáng)",
         "$100\\text{ lần/giây}$",
-        "$50\\text{ lần/giây}$ (chỉ sáng ở nửa chu kì thuận chiều)"
+        "$50\\text{ lần/giây}$"
       ],
       "ans": 3,
       "exp": "LED chỉ dẫn điện theo 1 chiều nên trong 1 chu kì chỉ sáng 1 nửa chu kì $\\Rightarrow$ với $50\\text{ Hz}$ đèn chớp $50$ lần/giây (mắt người có hiện tượng lưu ảnh nên thấy sáng liên tục)."
@@ -1222,12 +1372,87 @@
       "q": "Xét một chiếc <strong>máy giặt cửa ngang có chế độ giặt nước nóng</strong>. Khi hoạt động ở chế độ này, các tác dụng của dòng điện xoay chiều xuất hiện trong máy gồm:",
       "opts": [
         "Chỉ có tác dụng từ",
-        "Tác dụng từ (quay lồng giặt, bơm xả), tác dụng nhiệt (đun nước nóng) và tác dụng phát sáng (màn hình LED báo hiệu)",
+        "Tác dụng từ, tác dụng nhiệt và tác dụng phát sáng",
         "Chỉ có tác dụng hóa học",
         "Chỉ có tác dụng nhiệt và sinh lí"
       ],
       "ans": 1,
       "exp": "Máy giặt nước nóng tích hợp đồng thời động cơ quay (tác dụng từ), thanh gia nhiệt (tác dụng nhiệt) và đèn báo/màn hình (tác dụng phát sáng)."
+    },
+    {
+      "id": "b15_mc17",
+      "lessonId": "b15",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Tại sao các thiết bị điện tử như điện thoại, máy tính xách tay khi cắm vào ổ điện xoay chiều $220\\text{ V}$ đều phải đi qua một cục sạc (adapter)?",
+      "opts": [
+        "Hạ điện áp và đổi dòng xoay chiều sang một chiều",
+        "Biến dòng điện một chiều thành dòng điện xoay chiều",
+        "Tăng hiệu điện thế từ $220\\text{ V}$ lên $1000\\text{ V}$",
+        "Tăng tần số dòng điện từ $50\\text{ Hz}$ lên $5000\\text{ Hz}$"
+      ],
+      "ans": 0,
+      "exp": "Pin và linh kiện điện tử dùng điện áp thấp một chiều (5V–20V DC), nên adapter hạ áp và đổi AC thành DC."
+    },
+    {
+      "id": "b15_mc18",
+      "lessonId": "b15",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi dòng điện chạy qua cuộn dây của chuông điện hoặc loa điện, tác dụng nào của dòng điện xoay chiều đóng vai trò quyết định?",
+      "opts": [
+        "Tác dụng phát sáng",
+        "Tác dụng hóa học",
+        "Tác dụng từ",
+        "Tác dụng sinh lí"
+      ],
+      "ans": 2,
+      "exp": "Chuông điện, loa điện, động cơ quạt đều hoạt động nhờ lực từ (tác dụng từ)."
+    },
+    {
+      "id": "b15_mc19",
+      "lessonId": "b15",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong một chiếc <strong>bếp hồng ngoại</strong> đang đun nấu (mặt bếp phát ra ánh sáng đỏ rực và tỏa nhiệt rất mạnh), dòng điện xoay chiều đã thể hiện rõ nhất hai tác dụng nào?",
+      "opts": [
+        "Chỉ có tác dụng từ",
+        "Tác dụng hóa học và tác dụng sinh lí",
+        "Tác dụng nhiệt và tác dụng phát sáng",
+        "Tác dụng từ và tác dụng sinh lí"
+      ],
+      "ans": 2,
+      "exp": "Dây điện trở/bóng halogen trong bếp hồng ngoại nóng rực tỏa nhiệt (tác dụng nhiệt) kèm phát sáng đỏ (tác dụng phát sáng)."
+    },
+    {
+      "id": "b15_mc20",
+      "lessonId": "b15",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Vì sao khi nhà bị ngập nước lụt, việc đầu tiên và quan trọng nhất về an toàn điện là phải <strong>ngắt ngay cầu dao / aptomat tổng</strong>?",
+      "opts": [
+        "Để công tơ điện quay ngược lại",
+        "Để làm mát dây dẫn điện",
+        "Để nước rút nhanh hơn",
+        "Nước lũ dẫn điện dễ gây rò điện, giật và chập cháy"
+      ],
+      "ans": 3,
+      "exp": "Nước tự nhiên chứa nhiều muối khoáng nên dẫn điện tốt, dễ dẫn dòng $220\\text{ V}$ qua cơ thể người gây tử vong."
+    },
+    {
+      "id": "b15_mc21",
+      "lessonId": "b15",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một ổ cắm điện nối dài ghi thông số tối đa <strong>$220\\text{ V} - 10\\text{ A}$</strong>. Có thể cắm đồng thời cặp thiết bị nào sau đây vào ổ cắm này mà <strong>không gây quá tải</strong>?",
+      "opts": [
+        "1 bếp từ $2000\\text{ W}$ và 1 ấm siêu tốc $1500\\text{ W}$",
+        "1 lò nướng $1800\\text{ W}$ và 1 bàn là $1200\\text{ W}$",
+        "2 bình nóng lạnh, mỗi bình $2000\\text{ W}$",
+        "1 nồi cơm điện $800\\text{ W}$ và 1 ấm siêu tốc $1200\\text{ W}$"
+      ],
+      "ans": 3,
+      "exp": "Công suất chịu tải tối đa của ổ cắm: $\\mathcal{P}_{\\max} = 220 \\cdot 10 = 2200\\text{ W}$. Chỉ cặp $800 + 1200 = 2000\\text{ W} < 2200\\text{ W}$ là an toàn."
     },
     {
       "id": "b15_tf01",

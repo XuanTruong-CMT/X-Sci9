@@ -1,7 +1,7 @@
 /**
  * X-Sci 9 Pro — Nhóm 3, Chặng 3B: Phòng thi 21 Đề chuẩn CV 7991
  * Đường dẫn: js/exam-room.js
- * Gồm: 14 Đề kiểm tra cuối Chương (45') + 7 Đề Học kì / Ôn vào 10 (60–90')
+ * Gồm: 14 Đề kiểm tra cuối Chương (45') + 7 Đề GK, CK & Tổng ôn cuối năm (60–90')
  * Tính năng: Tự động bốc đề theo ma trận CV 7991 (70% TNKQ + 30% Tự luận),
  * đồng hồ đếm ngược, bảng điều hướng câu + đánh dấu xem lại, xác nhận nộp/thoát,
  * lưu lịch sử điểm & Kho câu làm sai, tích hợp Tab Kho câu sai & JSON (Chặng 3C).
@@ -29,7 +29,7 @@
   const cloneMC = q => SH().cloneAndShuffleMC ? SH().cloneAndShuffleMC(q) : { ...q };
 
   // =========================================================================
-  // 1. DANH MỤC 21 ĐỀ THI CHUẨN CV 7991 (14 ĐỀ CHƯƠNG + 7 ĐỀ HK & VÀO 10)
+  // 1. DANH MỤC 21 ĐỀ THI CHUẨN CV 7991 (14 ĐỀ CHƯƠNG + 7 ĐỀ GK, CK & TỔNG ÔN)
   // =========================================================================
   function getChapterLessonIds(chIds) {
     const all = (window.XSCI9 && window.XSCI9.ALL_CHAPTERS) || [];
@@ -85,23 +85,23 @@
         matrix: { mc: 16, tf: 2, sa: 4, essay: 3, mcPts: 0.25, tfPts: 1.0, saPts: 0.25, esPts: 1.0 }
       },
       {
-        id: 'ex_v10_phy', group: 'special', sub: 'physics', badge: '⚡ Ôn vào 10',
-        title: 'Đề Ôn thi vào 10 – Chuyên đề Vật lí 9',
-        desc: 'Cơ năng, Quang học (Thấu kính, PXTP), Điện học (Ohm) & Điện từ',
+        id: 'ex_th_phy', group: 'special', sub: 'physics', badge: '⚡ Tổng ôn Lý',
+        title: 'Đề Tổng ôn Cuối năm – Phân môn Vật lí 9',
+        desc: 'Chương I–V: Cơ năng, Ánh sáng, Điện học, Điện từ & Năng lượng (chuẩn CV 7991)',
         minutes: 60, chIds: ['ch1', 'ch2', 'ch3', 'ch4', 'ch5'],
         matrix: { mc: 16, tf: 2, sa: 4, essay: 3, mcPts: 0.25, tfPts: 1.0, saPts: 0.25, esPts: 1.0 }
       },
       {
-        id: 'ex_v10_chem', group: 'special', sub: 'chemistry', badge: '⚗️ Ôn vào 10',
-        title: 'Đề Ôn thi vào 10 – Chuyên đề Hóa học 9',
-        desc: 'Kim loại – Phi kim, Hydrocarbon, Rượu – Acid, Lipid – Carbohydrate – Polymer',
+        id: 'ex_th_chem', group: 'special', sub: 'chemistry', badge: '⚗️ Tổng ôn Hóa',
+        title: 'Đề Tổng ôn Cuối năm – Phân môn Hóa học 9',
+        desc: 'Chương VI–X: Kim loại – Phi kim, Hữu cơ, Carbohydrate, Polymer & Vỏ Trái Đất',
         minutes: 60, chIds: ['ch6', 'ch7', 'ch8', 'ch9', 'ch10'],
         matrix: { mc: 16, tf: 2, sa: 4, essay: 3, mcPts: 0.25, tfPts: 1.0, saPts: 0.25, esPts: 1.0 }
       },
       {
-        id: 'ex_v10_full', group: 'special', sub: 'mixed', badge: '🏆 Đề Tổng hợp',
-        title: 'Đề Thi thử Vào lớp 10 Tổng hợp KHTN 9 (90 phút)',
-        desc: 'Phủ đủ 3 phân môn (14 Chương • 51 Bài) kèm câu vận dụng & biến thể số liệu',
+        id: 'ex_th_full', group: 'special', sub: 'mixed', badge: '🏆 Tổng ôn KHTN 9',
+        title: 'Đề Tổng ôn Cuối năm KHTN 9 – Đủ 3 phân môn (90 phút)',
+        desc: 'Phủ cân bằng Lý – Hóa – Sinh (14 Chương • 51 Bài) chuẩn kiểm tra định kì CV 7991',
         minutes: 90, chIds: ['ch1','ch2','ch3','ch4','ch5','ch6','ch7','ch8','ch9','ch10','ch11','ch12','ch13','ch14'],
         matrix: { mc: 12, tf: 3, sa: 4, essay: 3, mcPts: 0.25, tfPts: 1.0, saPts: 0.25, esPts: 1.0 }
       }
@@ -212,7 +212,7 @@
     return false;
   }
 
-  function gradeSession() {
+  function gradeSession(isRegrade) {
     let earned = 0, maxPts = 0, wrongCnt = 0;
     const detail = {};
     session.items.forEach(q => {
@@ -244,7 +244,7 @@
     const score10 = maxPts > 0 ? +(earned / maxPts * 10).toFixed(2) : 0;
     const hist = loadJ(LS_HIST, {});
     const prev = hist[session.exam.id] || { best: 0, tries: 0 };
-    hist[session.exam.id] = { best: Math.max(prev.best, score10), last: score10, tries: prev.tries + 1, at: Date.now() };
+    hist[session.exam.id] = { best: Math.max(prev.best, score10), last: score10, tries: isRegrade ? Math.max(1, prev.tries) : (prev.tries + 1), at: Date.now() };
     saveJ(LS_HIST, hist);
     return { earned: +earned.toFixed(2), maxPts: +maxPts.toFixed(2), score10, wrongCnt, detail };
   }
@@ -482,7 +482,7 @@
       session.answers[id].selfPts = parseFloat(e.target.value) || 0;
     }));
     hostEl.querySelectorAll('.er-regrade').forEach(b => b.addEventListener('click', () => {
-      session.result = gradeSession(); toast(`✅ Đã cập nhật tổng điểm: ${session.result.score10}/10`); renderActiveExam();
+      session.result = gradeSession(true); toast(`✅ Đã cập nhật tổng điểm: ${session.result.score10}/10`); renderActiveExam();
     }));
   }
 
@@ -496,7 +496,7 @@
 
     const tabs = [
       ['chapter', '📚 14 Đề Chương (45\')'],
-      ['special', '🏆 7 Đề HK & Ôn vào 10'],
+      ['special', '🏆 7 Đề GK, CK & Tổng ôn'],
       ['wrong',   `📌 Kho câu làm sai (${wrongCnt})`],
       ['json',    '📥 Nạp / Xuất JSON']
     ];
@@ -561,7 +561,7 @@
       document.getElementById('exam-room-modal').classList.remove('hidden');
       renderRoom(document.getElementById('exam-room-body'), opts || {});
     } else if (window.XSCI9 && typeof window.XSCI9.openModal === 'function') {
-      window.XSCI9.openModal('🏆 Phòng thi Chuẩn CV 7991', '14 Đề Chương • 7 Đề Học kì & Vào 10 • Đồng hồ đếm ngược', '<div id="er-modal-host"></div>', 'bg-rose-900 text-white');
+      window.XSCI9.openModal('🏆 Phòng thi Chuẩn CV 7991', '14 Đề Chương • 7 Đề GK, CK & Tổng ôn • Đồng hồ đếm ngược', '<div id="er-modal-host"></div>', 'bg-rose-900 text-white');
       renderRoom(document.getElementById('er-modal-host'), opts || {});
     }
   }

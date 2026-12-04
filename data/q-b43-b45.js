@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 7 (Gói 5.15): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 43, Bài 44, Bài 45)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 7 (Gói 5.15): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 43, Bài 44, Bài 45)
  * Đường dẫn: data/q-b43-b45.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -31,7 +31,7 @@
         "4 tế bào con có bộ NST đơn bội $n$",
         "4 tế bào con có bộ NST $4n$",
         "2 tế bào con có bộ NST đơn bội $n$",
-        "2 tế bào con đều có bộ NST $2n$ giống hệt nhau và giống tế bào mẹ"
+        "2 tế bào con có bộ NST $2n$ giống hệt mẹ"
       ],
       "ans": 3,
       "exp": "Nguyên phân gồm 1 lần nhân đôi NST và 1 lần phân bào tạo 2 tế bào con ($2n$) giống hệt mẹ.",
@@ -61,7 +61,7 @@
       "q": "Kết quả của quá trình <strong>giảm phân</strong> từ 1 tế bào sinh dục chín ($2n$) là tạo ra:",
       "opts": [
         "2 tế bào con có bộ NST lưỡng bội ($2n$)",
-        "4 tế bào con có bộ NST đơn bội ($n$) khác nhau về tổ hợp NST",
+        "4 tế bào con ($n$) khác nhau về tổ hợp NST",
         "4 tế bào con có bộ NST lưỡng bội ($2n$)",
         "2 tế bào con có bộ NST đơn bội ($n$)"
       ],
@@ -91,7 +91,7 @@
       "q": "Ở động vật, từ <strong>1 tế bào sinh trứng ($2n$)</strong> giảm phân bình thường tạo ra bao nhiêu tế bào trứng có khả năng thụ tinh?",
       "opts": [
         "4 thể cực không có trứng",
-        "1 tế bào trứng ($n$) và 3 thể cực (tiêu biến)",
+        "1 tế bào trứng ($n$) và 3 thể cực",
         "2 tế bào trứng ($n$) và 2 thể cực",
         "4 tế bào trứng ($n$) giống nhau"
       ],
@@ -123,7 +123,7 @@
         "Gây đột biến đa bội $3n$ bằng colchicine",
         "Ủ phân chuồng tạo khí biogas",
         "Lai tạo hai giống cây khác nhau để tạo biến dị tổ hợp",
-        "Nuôi cấy mô thực vật, giâm cành, chiết cành nhân nhanh giống cây sạch bệnh giữ nguyên đặc tính quý"
+        "Nuôi cấy mô, giâm cành nhân nhanh giống sạch bệnh"
       ],
       "ans": 3,
       "exp": "Nguyên phân tạo các tế bào con có kiểu gene giống hệt mẹ nên là cơ sở của sinh sản vô tính và nuôi cấy mô."
@@ -138,7 +138,7 @@
         "Cả hai đều xếp ngẫu nhiên không thành hàng",
         "Kì giữa nguyên phân xếp thành 2 hàng; Kì giữa giảm phân I xếp thành 1 hàng",
         "Cả hai đều xếp thành 1 hàng duy nhất",
-        "Kì giữa nguyên phân xếp thành 1 hàng; Kì giữa giảm phân I xếp thành 2 hàng (từng cặp tương đồng)"
+        "Kì giữa nguyên phân xếp thành 1 hàng; Kì giữa giảm phân I xếp thành 2 hàng"
       ],
       "ans": 3,
       "exp": "Xếp thành 2 hàng tương đồng ở Kì giữa GP I là tiền đề để các cặp NST tương đồng phân li độc lập giảm bộ NST từ $2n \\to n$."
@@ -150,7 +150,7 @@
       "lvl": "TH",
       "q": "Sự phối hợp giữa 3 quá trình <strong>Nguyên phân, Giảm phân và Thụ tinh</strong> ở các loài sinh sản hữu tính có ý nghĩa sinh học to lớn nào?",
       "opts": [
-        "Vừa duy trì ổn định bộ NST $2n$ đặc trưng của loài qua các thế hệ vừa tạo nguồn biến dị tổ hợp phong phú",
+        "Ổn định bộ NST $2n$ loài và tạo biến dị tổ hợp",
         "Làm bộ NST của loài tăng gấp đôi sau mỗi thế hệ",
         "Chỉ giúp cơ thể sinh vật sinh sản vô tính",
         "Loại bỏ hoàn toàn mọi biến dị tổ hợp"
@@ -197,7 +197,7 @@
       "opts": [
         "Không ảnh hưởng gì đến sự phát triển của hợp tử",
         "Bộ NST vẫn giữ nguyên $2n$ mãi mãi",
-        "Bộ NST sẽ tăng gấp đôi sau mỗi thế hệ ($2n \\to 4n \\to 8n...$) làm phá vỡ tính đặc trưng của loài",
+        "Bộ NST tăng gấp đôi mỗi thế hệ, phá vỡ loài",
         "Bộ NST giảm dần còn $n/2$"
       ],
       "ans": 2,
@@ -247,6 +247,81 @@
       ],
       "ans": 2,
       "exp": "Công thức tính NST môi trường cung cấp: $2n \\cdot (2^k - 1) = 14 \\cdot (2^3 - 1) = 14 \\cdot 7 = 98$ NST."
+    },
+    {
+      "id": "b43_mc17",
+      "lessonId": "b43",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Quá trình <strong>giảm phân</strong> xảy ra ở loại tế bào nào trong cơ thể sinh vật sinh sản hữu tính?",
+      "opts": [
+        "Tế bào sinh dục chín",
+        "Hồng cầu không nhân",
+        "Tế bào rễ cây đang mọc dài",
+        "Tế bào da và tế bào cơ"
+      ],
+      "ans": 0,
+      "exp": "Giảm phân chỉ diễn ra ở tế bào sinh dục chín để tạo giao tử có bộ NST đơn bội $n$."
+    },
+    {
+      "id": "b43_mc18",
+      "lessonId": "b43",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong nguyên phân, ở kì nào các nhiễm sắc thể kép xếp thành <strong>1 hàng</strong> trên mặt phẳng xích đạo của thoi phân bào?",
+      "opts": [
+        "Kì cuối",
+        "Kì đầu",
+        "Kì sau",
+        "Kì giữa"
+      ],
+      "ans": 3,
+      "exp": "Kì giữa nguyên phân: NST kép đóng xoắn cực đại và xếp thành 1 hàng trên mặt phẳng xích đạo."
+    },
+    {
+      "id": "b43_mc19",
+      "lessonId": "b43",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Một tế bào sinh dưỡng ($2n = 14$) thực hiện nguyên phân liên tiếp $5$ lần sẽ tạo ra bao nhiêu tế bào con?",
+      "opts": [
+        "$10$ tế bào con",
+        "$64$ tế bào con",
+        "$32$ tế bào con",
+        "$16$ tế bào con"
+      ],
+      "ans": 2,
+      "exp": "Số tế bào con $= 2^5 = 32$ tế bào."
+    },
+    {
+      "id": "b43_mc20",
+      "lessonId": "b43",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong thực tiễn nhân giống lan đột biến hoặc chuối cấy mô, các nhà khoa học lấy mô phân sinh đỉnh sinh trưởng nuôi trong môi trường dinh dưỡng vô trùng để tạo hàng nghìn cây giống đồng nhất. Quy trình này ứng dụng trực tiếp quá trình nào?",
+      "opts": [
+        "Nguyên phân giữ nguyên bộ NST $2n$ qua nhiều thế hệ",
+        "Gây đột biến lệch bội liên tiếp trên tế bào mô",
+        "Giảm phân tạo giao tử đơn bội đa dạng kiểu gene",
+        "Thụ tinh chéo giữa hai loài thực vật khác nhau"
+      ],
+      "ans": 0,
+      "exp": "Nguyên phân tạo ra các tế bào con có bộ NST $2n$ và kiểu gene giống hệt cây mẹ ban đầu."
+    },
+    {
+      "id": "b43_mc21",
+      "lessonId": "b43",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Ở loài cà chua ($2n = 24$), vì sao cây con mọc từ hạt sau thụ phấn chéo lại có thể xuất hiện những biến dị khác bố mẹ, còn cây con trồng bằng phương pháp giâm cành lại giữ nguyên đặc tính cây mẹ?",
+      "opts": [
+        "Quá trình giảm phân không bao giờ xảy ra ở loài cà chua",
+        "Giâm cành luôn làm xảy ra đột biến mất đoạn nhiễm sắc thể",
+        "Hạt qua giảm phân – thụ tinh, còn giâm cành chỉ qua nguyên phân",
+        "Hạt cà chua có bộ NST $4n$, còn cành giâm chỉ có bộ đơn bội $n$"
+      ],
+      "ans": 2,
+      "exp": "Giảm phân phân li độc lập và thụ tinh ngẫu nhiên tạo biến dị tổ hợp, trong khi giâm cành dựa trên nguyên phân giữ nguyên kiểu gene."
     },
     {
       "id": "b43_tf01",
@@ -515,7 +590,7 @@
       "q": "<strong>Nhiễm sắc thể giới tính</strong> là loại NST có vai trò chính nào sau đây?",
       "opts": [
         "Không chứa phân tử DNA",
-        "Mang gene quy định giới tính (và một số tính trạng liên quan hoặc không liên quan đến giới tính)",
+        "Mang gene quy định giới tính",
         "Giống hệt nhau hoàn toàn ở giới đực và giới cái của mọi loài",
         "Chỉ tồn tại ở thực vật không có hoa"
       ],
@@ -548,7 +623,7 @@
         "4 loại tinh trùng hoàn toàn khác nhau về NST giới tính",
         "Chỉ 1 loại tinh trùng duy nhất $(22A + Y)$",
         "Chỉ 1 loại tinh trùng duy nhất $(22A + X)$",
-        "2 loại tinh trùng với tỉ lệ ngang nhau: $50\\%\\; (22A + X)$ và $50\\%\\; (22A + Y)$"
+        "2 loại tinh trùng: $50\\%\\;(22A+X)$ và $50\\%\\;(22A+Y)$"
       ],
       "ans": 3,
       "exp": "Người bố ($XY$) là giới dị giao tử, tạo 2 loại tinh trùng mang $X$ và mang $Y$ tỉ lệ $1 : 1$."
@@ -607,7 +682,7 @@
       "q": "Ở loài <strong>châu chấu</strong>, cặp NST giới tính ở con cái và con đực lần lượt là:",
       "opts": [
         "Cái $XX$ – Đực $XY$",
-        "Cái $XX$ – Đực $XO$ (con đực chỉ có 1 chiếc $X$)",
+        "Cái $XX$ – Đực $XO$",
         "Cái $XO$ – Đực $XX$",
         "Cái $XY$ – Đực $XX$"
       ],
@@ -623,7 +698,7 @@
       "opts": [
         "$2 : 1$",
         "$9 : 3$",
-        "$1 : 1$ ($50\\%$ nam : $50\\%$ nữ)",
+        "$1: 1$",
         "$3 : 1$"
       ],
       "ans": 2,
@@ -639,7 +714,7 @@
         "Trứng của người mẹ quyết định hoàn toàn việc sinh con trai hay con gái",
         "Sinh con trai hay con gái hoàn toàn không tuân theo quy luật xác suất",
         "Thức ăn hằng ngày quyết định trực tiếp cặp NST giới tính của thai nhi",
-        "Tinh trùng của người bố (mang $X$ hay mang $Y$) quyết định giới tính của người con"
+        "Tinh trùng của người bố quyết định giới tính của người con"
       ],
       "ans": 3,
       "exp": "Người mẹ chỉ cho duy nhất trứng mang $X$; người bố cho tinh trùng mang $X$ (sinh gái) hoặc $Y$ (sinh trai) với xác suất $50\\%$ mỗi lần sinh."
@@ -668,7 +743,7 @@
       "opts": [
         "Ánh sáng Mặt Trăng vào ban đêm",
         "Tốc độ gió ngoài khơi",
-        "Nhiệt độ ấp trứng trong ổ cát ($> 30,3^\\circ\\text{C}$ nở toàn con cái; $< 27,7^\\circ\\text{C}$ nở toàn con đực)",
+        "Nhiệt độ ấp trứng trong ổ cát",
         "Độ mặn của nước biển"
       ],
       "ans": 2,
@@ -684,7 +759,7 @@
         "Chuyển hóa toàn bộ cá đực thành cá cái",
         "Diệt sạch vi sinh vật trong ao",
         "Làm cá ngừng sinh trưởng để làm cá cảnh",
-        "Chuyển hóa cá cái thành cá đực (tạo đàn cá rô phi đơn tính đực lớn nhanh, đồng đều, năng suất cao hơn)"
+        "Chuyển hóa cá cái thành cá đực"
       ],
       "ans": 3,
       "exp": "Hormone sinh dục đực tác động ở giai đoạn sớm làm cá rô phi phân hóa thành kiểu hình đực giúp nuôi thương phẩm đạt năng suất cao."
@@ -697,7 +772,7 @@
       "q": "Vì sao pháp luật Việt Nam <strong>nghiêm cấm</strong> hành vi siêu âm chọn lọc giới tính thai nhi?",
       "opts": [
         "Vì không thể xác định được giới tính bằng di truyền",
-        "Để tránh tình trạng mất cân bằng giới tính khi sinh (thừa nam, thiếu nữ) gây ra nhiều hệ lụy xã hội lâu dài",
+        "Tránh mất cân bằng giới tính khi sinh",
         "Vì siêu âm làm hỏng NST của thai nhi",
         "Vì tỉ lệ tự nhiên vốn là 90% nam và 10% nữ"
       ],
@@ -742,12 +817,87 @@
       "q": "Ở loài châu chấu có kiểu giới tính Cái $XX$ ($2n = 24$) – Đực $XO$. Số lượng NST có trong tế bào sinh dưỡng của châu chấu đực và trong mỗi tinh trùng của châu chấu đực lần lượt là:",
       "opts": [
         "$24$ NST; tinh trùng đều có $12$ NST",
-        "$23$ NST; tinh trùng có 2 loại là $12$ NST ($11A + X$) và $11$ NST ($11A + O$)",
+        "$23$ NST; tinh trùng có 2 loại là $12$ NST và $11$ NST",
         "$22$ NST; tinh trùng đều có $11$ NST",
         "$25$ NST; tinh trùng có $13$ NST"
       ],
       "ans": 1,
       "exp": "Châu chấu cái là $22A + XX = 24$; châu chấu đực là $22A + XO = 23$ $\\Rightarrow$ giảm phân tạo 2 loại tinh trùng $(11A + X = 12)$ và $(11A + O = 11)$."
+    },
+    {
+      "id": "b44_mc17",
+      "lessonId": "b44",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Ở loài chim, ếch nhái và bướm, giới nào mang cặp NST giới tính dị giao tử ($XY$ hoặc $ZW$)?",
+      "opts": [
+        "Giới đực",
+        "Giới cái",
+        "Cả hai giới đều là $XX$",
+        "Không có NST giới tính"
+      ],
+      "ans": 1,
+      "exp": "Ở chim, bò sát, ếch nhái, bướm: đực là $XX$ ($ZZ$), cái là $XY$ ($ZW$)."
+    },
+    {
+      "id": "b44_mc18",
+      "lessonId": "b44",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Kí hiệu bộ nhiễm sắc thể trong một <strong>tế bào trứng</strong> bình thường của người mẹ là gì?",
+      "opts": [
+        "$22A + X$",
+        "$44A + XX$",
+        "$22A + Y$",
+        "$44A + XY$"
+      ],
+      "ans": 0,
+      "exp": "Mẹ ($44A + XX$) giảm phân chỉ tạo 1 loại trứng đơn bội là $22A + X$ ($23$ NST)."
+    },
+    {
+      "id": "b44_mc19",
+      "lessonId": "b44",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Ở người, khi một tinh trùng mang $(22A + X)$ thụ tinh với một trứng bình thường $(22A + X)$ sẽ tạo ra hợp tử có bộ NST và giới tính nào?",
+      "opts": [
+        "$44A + XO$ — Con gái",
+        "$44A + XX$ — Con gái",
+        "$22A + XX$ — Con gái",
+        "$44A + XY$ — Con trai"
+      ],
+      "ans": 1,
+      "exp": "$(22A + X) + (22A + X) \\to 44A + XX$ phát triển thành con gái."
+    },
+    {
+      "id": "b44_mc20",
+      "lessonId": "b44",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong thực tế nuôi trồng thủy sản, việc điều khiển giới tính tạo đàn <strong>cá rô phi đơn tính đực</strong> mang lại lợi ích kinh tế nào?",
+      "opts": [
+        "Cá rô phi đực không cần oxygen hòa tan",
+        "Cá rô phi đực không cần ăn thức ăn",
+        "Cá rô phi đực sống được trên cạn",
+        "Cá rô phi đực lớn nhanh, đồng đều, năng suất cao"
+      ],
+      "ans": 3,
+      "exp": "Cá rô phi cái sinh sản quá sớm và dày làm chậm lớn; nuôi đàn cá đơn tính đực giúp tăng năng suất thương phẩm rõ rệt."
+    },
+    {
+      "id": "b44_mc21",
+      "lessonId": "b44",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Có $50$ tế bào sinh tinh của người bố ($44A + XY$) giảm phân bình thường. Theo lí thuyết, tạo thành bao nhiêu tinh trùng mang nhiễm sắc thể giới tính <strong>$X$</strong>?",
+      "opts": [
+        "$200$ tinh trùng mang $X$",
+        "$50$ tinh trùng mang $X$",
+        "$100$ tinh trùng mang $X$",
+        "$25$ tinh trùng mang $X$"
+      ],
+      "ans": 2,
+      "exp": "Tổng số tinh trùng $= 50 \\cdot 4 = 200$, trong đó $50\\%$ mang $X$ và $50\\%$ mang $Y \\Rightarrow 100$ tinh trùng mang $X$."
     },
     {
       "id": "b44_tf01",
@@ -1009,7 +1159,7 @@
       "opts": [
         "Các gene đột biến tự tách rời khỏi NST",
         "Các cặp tính trạng phân li độc lập hoàn toàn ở $F_2$",
-        "Một nhóm tính trạng được di truyền cùng nhau do các gene quy định chúng cùng nằm trên một nhiễm sắc thể",
+        "Nhóm tính trạng di truyền cùng nhau trên cùng 1 NST",
         "Chỉ có tính trạng của mẹ truyền cho con"
       ],
       "ans": 2,
@@ -1086,7 +1236,7 @@
       "opts": [
         "Mỗi NST chỉ mang duy nhất 1 gene",
         "Các gene nằm ở ngoài tế bào chất",
-        "Số lượng gene trong tế bào lớn hơn rất nhiều so với số lượng NST nên trên mỗi NST phải mang rất nhiều gene cùng phân li trong giảm phân",
+        "Số gene rất lớn nên nhiều gene cùng nằm trên 1 NST",
         "Các NST không phân li trong giảm phân"
       ],
       "ans": 2,
@@ -1117,7 +1267,7 @@
         "Thay thế hoàn toàn quá trình quang hợp",
         "Làm giảm số lượng NST của giống cây trồng",
         "Tạo ra thật nhiều biến dị tổ hợp mới lạ",
-        "Đảm bảo sự di truyền bền vững của từng nhóm tính trạng quý luôn đi kèm với nhau"
+        "Duy trì ổn định nhóm tính trạng quý đi kèm nhau"
       ],
       "ans": 3,
       "exp": "Di truyền liên kết hạn chế xuất hiện biến dị tổ hợp, giúp các nhà chọn giống giữ ổn định tổ hợp các tính trạng tốt đi liền nhau."
@@ -1130,7 +1280,7 @@
       "q": "Vì sao trong phép lai phân tích ruồi đực $F_1$ ($\\text{♂}$ Xám, dài $\\times \\text{♀}$ Đen, cụt), Morgan lại bác bỏ giả thuyết 2 cặp gene phân li độc lập?",
       "opts": [
         "Vì đời con $F_a$ thu được $100\\%$ thân đen, cánh cụt",
-        "Vì nếu phân li độc lập thì kết quả lai phân tích phải ra $4$ kiểu hình tỉ lệ $1:1:1:1$, nhưng thực tế chỉ thu được $2$ kiểu hình giống $P$ tỉ lệ $1:1$",
+        "Thực tế chỉ ra 2 kiểu hình tỉ lệ $1:1$, khác $1:1:1:1$",
         "Vì kết quả thu được tỉ lệ $9:3:3:1$",
         "Vì ruồi giấm không có quá trình giảm phân"
       ],
@@ -1145,7 +1295,7 @@
       "q": "Ở loài Ruồi giấm có bộ NST lưỡng bội $2n = 8$. Số <strong>nhóm gene liên kết</strong> của loài ruồi giấm bằng bao nhiêu?",
       "opts": [
         "$2$ nhóm gene liên kết",
-        "$4$ nhóm gene liên kết ($n = 4$)",
+        "$4$ nhóm gene liên kết",
         "$16$ nhóm gene liên kết",
         "$8$ nhóm gene liên kết"
       ],
@@ -1159,7 +1309,7 @@
       "lvl": "TH",
       "q": "Xét phép lai giữa hai cá thể có kiểu gene liên kết hoàn toàn $\\frac{AB}{ab} \\times \\frac{AB}{ab}$ (trội hoàn toàn). Tỉ lệ kiểu gene và tỉ lệ kiểu hình ở đời con lần lượt là:",
       "opts": [
-        "KG: $1\\frac{AB}{AB} : 2\\frac{AB}{ab} : 1\\frac{ab}{ab}$; KH: $3\\text{ trội, trội} : 1\\text{ lặn, lặn}$",
+        "KG $1:2:1$; KH $3\\text{ trội–trội} : 1\\text{ lặn–lặn}$",
         "KG: $1\\frac{AB}{ab} : 1\\frac{ab}{ab}$; KH: $1 : 1$",
         "KG: $9$ kiểu gene; KH: $9 : 3 : 3 : 1$",
         "KG: $100\\%\\; \\frac{AB}{ab}$; KH: $100\\%$ trội"
@@ -1175,7 +1325,7 @@
       "q": "So sánh hiện tượng <strong>Phân li độc lập</strong> (Mendel) và <strong>Di truyền liên kết hoàn toàn</strong> (Morgan) khi lai hai cơ thể dị hợp 2 cặp gene ($F_1 \\times F_1$):",
       "opts": [
         "Di truyền liên kết tạo nhiều biến dị tổ hợp hơn phân li độc lập",
-        "Phân li độc lập làm xuất hiện nhiều biến dị tổ hợp ($9:3:3:1$), còn di truyền liên kết hoàn toàn hạn chế biến dị tổ hợp ($3:1$ hoặc $1:2:1$)",
+        "Phân li độc lập nhiều biến dị, liên kết hạn chế biến dị",
         "Cả hai đều có 2 cặp gene nằm trên 2 cặp NST khác nhau",
         "Cả hai đều luôn cho 16 tổ hợp giao tử"
       ],
@@ -1241,6 +1391,81 @@
       ],
       "ans": 0,
       "exp": "Số nhóm gene liên kết $= n$: Đậu Hà Lan có $n = 7$ nhóm; Người có $n = 23$ nhóm."
+    },
+    {
+      "id": "b45_mc17",
+      "lessonId": "b45",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Cơ sở để xác định số <strong>nhóm gene liên kết</strong> của một loài sinh vật lưỡng bội là dựa vào đại lượng nào?",
+      "opts": [
+        "Số lượng nhiễm sắc thể trong bộ đơn bội",
+        "Tổng số nucleotide của 1 gene",
+        "Số lượng ribosome trong tế bào",
+        "Số lượng NST trong bộ lưỡng bội ($2n$)"
+      ],
+      "ans": 0,
+      "exp": "Mỗi NST mang 1 nhóm gene liên kết nên số nhóm gene liên kết của loài bằng $n$."
+    },
+    {
+      "id": "b45_mc18",
+      "lessonId": "b45",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong thí nghiệm của Thomas Morgan trên ruồi giấm, kiểu gene viết theo kí hiệu di truyền liên kết của ruồi cái thân đen, cánh cụt là gì?",
+      "opts": [
+        "$\\frac{BV}{bv}$",
+        "$\\frac{BV}{BV}$",
+        "$bbvv$ (chỉ dùng cho phân li độc lập)",
+        "$\\frac{bv}{bv}$"
+      ],
+      "ans": 3,
+      "exp": "Trong di truyền liên kết, các gene cùng nằm trên 1 NST được viết chung trên gạch phân số: $\\frac{bv}{bv}$."
+    },
+    {
+      "id": "b45_mc19",
+      "lessonId": "b45",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong chọn giống cây trồng, việc phát hiện nhiều tính trạng quý (như thân cứng, chống đổ ngã và kháng bệnh đạo ôn ở lúa) cùng nằm trên một nhiễm sắc thể giúp ích gì cho nhà chọn giống?",
+      "opts": [
+        "Giữ ổn định nhóm tính trạng quý luôn di truyền cùng nhau",
+        "Giúp cây lúa sinh sản mà không cần quá trình giảm phân",
+        "Biến toàn bộ các tính trạng lặn thành tính trạng trội",
+        "Làm tăng gấp đôi số lượng nhiễm sắc thể của cây lúa"
+      ],
+      "ans": 0,
+      "exp": "Di truyền liên kết đảm bảo sự di truyền bền vững của các nhóm tính trạng tốt đi liền nhau qua các thế hệ."
+    },
+    {
+      "id": "b45_mc20",
+      "lessonId": "b45",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi tiến hành phép lai giữa hai cơ thể dị hợp hai cặp gene ($F_1 \\times F_1$, trội hoàn toàn), dấu hiệu tỉ lệ kiểu hình ở $F_2$ nào giúp nhận biết ngay hai cặp gene đang <strong>di truyền liên kết hoàn toàn</strong> thay vì phân li độc lập?",
+      "opts": [
+        "$F_2$ cho đủ 4 kiểu hình tỉ lệ $9:3:3:1$ nhiều biến dị",
+        "$F_2$ đồng tính $100\\%$ mang toàn bộ kiểu hình lặn",
+        "$F_2$ chỉ cho tỉ lệ kiểu hình $3:1$ hoặc $1:2:1$",
+        "$F_2$ cho 16 tổ hợp giao tử với 9 loại kiểu gene khác nhau"
+      ],
+      "ans": 2,
+      "exp": "Liên kết hoàn toàn làm cơ thể dị hợp 2 cặp chỉ cho 2 loại giao tử nên $F_2$ thu gọn còn $3:1$ hoặc $1:2:1$ (thay vì $9:3:3:1$)."
+    },
+    {
+      "id": "b45_mc21",
+      "lessonId": "b45",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong phép lai liên kết hoàn toàn $\\frac{BV}{bv} \\times \\frac{BV}{bv}$ (trội hoàn toàn), tỉ lệ cá thể ở đời con có kiểu gene <strong>dị hợp $\\frac{BV}{bv}$</strong> chiếm bao nhiêu phần trăm?",
+      "opts": [
+        "$75\\%$",
+        "$50\\%$",
+        "$100\\%$",
+        "$25\\%$"
+      ],
+      "ans": 1,
+      "exp": "Đời con: $1\\frac{BV}{BV} : 2\\frac{BV}{bv} : 1\\frac{bv}{bv} \\Rightarrow \\frac{BV}{bv}$ chiếm $\\frac{2}{4} = 50\\%$."
     },
     {
       "id": "b45_tf01",

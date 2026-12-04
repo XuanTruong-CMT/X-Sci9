@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 4 (Gói 5.10): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 28, Bài 29, Bài 30)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 4 (Gói 5.10): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 28, Bài 29, Bài 30)
  * Đường dẫn: data/q-b28-b30.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -45,7 +45,7 @@
       "q": "Tính chất vật lí chung nào sau đây là <strong>đúng</strong> đối với chất béo (dầu ăn, mỡ lợn)?",
       "opts": [
         "Nặng hơn nước nên chìm xuống đáy cốc nước",
-        "Không tan trong nước, nhẹ hơn nước, tan tốt trong dung môi hữu cơ (xăng, dầu hỏa, benzene)",
+        "Không tan trong nước, nhẹ hơn nước, tan xăng dầu",
         "Tan vô hạn trong nước lạnh",
         "Đều là chất khí không màu ở điều kiện thường"
       ],
@@ -92,7 +92,7 @@
       "opts": [
         "Khí $\\ce{CO2}$ và nước",
         "Acetic acid và ethylic alcohol",
-        "Muối sodium của acid béo (xà phòng) và glycerol",
+        "Muối sodium của acid béo và glycerol",
         "Glucose và fructose"
       ],
       "ans": 2,
@@ -108,7 +108,7 @@
         "Trực tiếp vận chuyển khí oxygen thay hồng cầu",
         "Thay thế hoàn toàn nước trong cơ thể",
         "Tạo ra enzyme amylase tiêu hóa tinh bột",
-        "Cấu tạo màng tế bào và giúp hòa tan, hấp thụ các vitamin tan trong dầu (A, D, E, K)"
+        "Cấu tạo màng tế bào, hòa tan vitamin A, D, E, K"
       ],
       "ans": 3,
       "exp": "Lipid cấu tạo màng tế bào, dự trữ năng lượng và là dung môi hòa tan vitamin A, D, E, K."
@@ -123,7 +123,7 @@
         "Ăn thật nhiều mỡ động vật và thức ăn nhanh chiên ngập dầu mỗi ngày",
         "Cắt bỏ hoàn toàn 100% mọi loại lipid khỏi khẩu phần ăn",
         "Dùng dầu ăn đã chiên đi chiên lại nhiều lần cho tiết kiệm",
-        "Ưu tiên dầu thực vật, cá béo giàu omega-3, các loại hạt; hạn chế mỡ động vật và đồ chiên rán nhiều lần"
+        "Ưu tiên dầu thực vật, cá béo; hạn chế mỡ động vật"
       ],
       "ans": 3,
       "exp": "Cần cân đối lipid lành mạnh (chất béo không bão hòa) và hạn chế chất béo bão hòa, đồ chiên rán tái sử dụng dầu."
@@ -136,7 +136,7 @@
       "q": "Để tẩy sạch một vết <strong>dầu ăn hoặc mỡ bò</strong> dính trên quần áo, cách làm nào sau đây hiệu quả nhất?",
       "opts": [
         "Phơi trực tiếp ngoài nắng gắt",
-        "Giặt bằng nước có pha xà phòng / nước rửa chén hoặc chấm dung môi hữu cơ (xăng thơm, cồn)",
+        "Giặt bằng xà phòng hoặc chấm dung môi hữu cơ",
         "Ngâm trong dung dịch nước muối ăn loãng",
         "Chỉ ngâm trong nước lạnh sạch vài phút"
       ],
@@ -153,7 +153,7 @@
         "Vì xà phòng đốt cháy vết dầu mỡ thành khí $\\ce{CO2}$",
         "Vì xà phòng làm đông cứng dầu mỡ thành đá",
         "Vì xà phòng làm vải không thấm nước",
-        "Vì phân tử có đuôi gốc hydrocarbon kị nước bám vào vết dầu mỡ và đầu $\\ce{-COO^-}$ ưa nước kéo vết bẩn phân tán vào nước"
+        "Đuôi $R-$ kị nước bám dầu, đầu $\\ce{-COO^-}$ ưa nước"
       ],
       "ans": 3,
       "exp": "Cấu tạo lưỡng cực (đầu ưa nước – đuôi kị nước) giúp xà phòng chia nhỏ vết dầu mỡ thành các hạt mịn (nhũ tương) trôi theo nước.",
@@ -169,7 +169,7 @@
         "Do dầu ăn tự biến thành đường glucose",
         "Do dầu ăn hút khí nitrogen biến thành muối",
         "Do dầu ăn chuyển hóa thành nước tinh khiết",
-        "Do các gốc acid béo không no bị oxi hóa bởi oxygen không khí và phân hủy nhiệt tạo ra các chất độc hại"
+        "Acid béo không no bị oxi hóa và phân hủy tạo chất độc"
       ],
       "ans": 3,
       "exp": "Quá trình oxi hóa và phân hủy nhiệt ở nhiệt độ cao tạo ra peroxide, aldehyde và chất béo chuyển hóa (trans fat) có hại cho gan và tim mạch."
@@ -181,7 +181,7 @@
       "lvl": "TH",
       "q": "So sánh chất béo (dầu ăn) và dầu hỏa (dầu mỏ) về bản chất hóa học:",
       "opts": [
-        "Dầu ăn là chất béo (triester của glycerol và acid béo, chứa C, H, O); dầu hỏa là hỗn hợp hydrocarbon (chỉ chứa C, H)",
+        "Dầu ăn là chất béo; dầu hỏa là hỗn hợp hydrocarbon",
         "Cả hai đều là hydrocarbon mạch thẳng",
         "Cả hai đều là chất béo và đều ăn được",
         "Dầu hỏa tham gia phản ứng xà phòng hóa với NaOH tạo xà phòng"
@@ -248,6 +248,81 @@
       ],
       "ans": 1,
       "exp": "$n_{\\text{gly}} = \\frac{1}{3}n_{\\ce{NaOH}} = 0,02\\text{ mol}$ ($m_{\\text{gly}} = 0,02 \\cdot 92 = 1,84\\text{ g}$). $m_{\\ce{NaOH}} = 0,06 \\cdot 40 = 2,4\\text{ g}$. BTKL: $m_{\\text{muối}} = 17,24 + 2,4 - 1,84 = 17,80\\text{ g}$."
+    },
+    {
+      "id": "b28_mc17",
+      "lessonId": "b28",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong các loại thực phẩm sau đây, loại nào chứa hàm lượng <strong>chất béo thực vật</strong> cao nhất?",
+      "opts": [
+        "Hạt lạc, hạt vừng (mè), hạt đậu nành, quả bơ",
+        "Gạo trắng và củ khoai lang",
+        "Lòng trắng trứng gà",
+        "Thân cây mía"
+      ],
+      "ans": 0,
+      "exp": "Lạc, vừng, đậu nành, ô liu, bơ là nguồn giàu dầu thực vật (chất béo không bão hòa)."
+    },
+    {
+      "id": "b28_mc18",
+      "lessonId": "b28",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Sản phẩm rượu đa chức (alcohol) luôn thu được khi xà phòng hóa bất kì loại chất béo nào bằng dung dịch NaOH là:",
+      "opts": [
+        "Glycerol ($\\ce{C3H5(OH)3}$)",
+        "Glucose ($\\ce{C6H12O6}$)",
+        "Acetic acid ($\\ce{CH3COOH}$)",
+        "Ethylic alcohol ($\\ce{C2H5OH}$)"
+      ],
+      "ans": 0,
+      "exp": "Mọi chất béo đều là triester của glycerol nên xà phòng hóa luôn sinh ra glycerol $\\ce{C3H5(OH)3}$."
+    },
+    {
+      "id": "b28_mc19",
+      "lessonId": "b28",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Vì sao khi ăn cà rốt hoặc gấc (giàu tiền vitamin A — tan trong dầu), chế biến bằng cách xào/nấu kèm một ít dầu thực vật giúp cơ thể hấp thụ dinh dưỡng tốt hơn ăn luộc không dầu?",
+      "opts": [
+        "Chất béo hòa tan giúp hấp thụ vitamin tan trong dầu",
+        "Vì dầu thực vật biến cà rốt thành tinh bột",
+        "Vì nước lạnh phá hủy hoàn toàn chất béo",
+        "Vì vitamin A chỉ tồn tại ở nhiệt độ $300^\\circ\\text{C}$"
+      ],
+      "ans": 0,
+      "exp": "Lipid giúp hòa tan và vận chuyển nhóm vitamin tan trong dầu (A, D, E, K) qua thành ruột."
+    },
+    {
+      "id": "b28_mc20",
+      "lessonId": "b28",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi nhỏ một giọt dầu ăn vào cốc nước lạnh rồi khuấy mạnh và để yên vài phút, hiện tượng quan sát được là:",
+      "opts": [
+        "Dầu ăn phản ứng với nước tạo bọt khí $\\ce{H2}$",
+        "Dầu ăn chìm xuống đáy cốc thành lớp rắn",
+        "Dầu ăn không tan, tách lớp nổi thành váng lên trên mặt nước",
+        "Dầu ăn tan hoàn toàn tạo dung dịch trong suốt"
+      ],
+      "ans": 2,
+      "exp": "Chất béo không tan trong nước và có khối lượng riêng nhỏ hơn nước nên nổi trên mặt nước."
+    },
+    {
+      "id": "b28_mc21",
+      "lessonId": "b28",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Khi mở nắp chai dầu ăn thực vật để lâu ngày ở nơi nắng nóng, dầu xuất hiện mùi ôi khét khó chịu. Cách bảo quản nào sau đây giúp hạn chế tốt nhất hiện tượng này?",
+      "opts": [
+        "Trộn thêm dung dịch NaOH loãng vào chai dầu giữ mùi",
+        "Đổ thêm nước lạnh vào chai dầu rồi mở nắp cho thoáng",
+        "Đun sôi chai dầu mỗi ngày rồi đổ vào lọ không nắp",
+        "Đậy kín nắp, tránh ánh nắng và tránh gần bếp lửa"
+      ],
+      "ans": 3,
+      "exp": "Tránh nhiệt độ cao, ánh sáng và tiếp xúc không khí giúp hạn chế phản ứng oxi hóa các gốc acid béo không no trong dầu ăn."
     },
     {
       "id": "b28_tf01",
@@ -521,7 +596,7 @@
         "Sợi bông vải",
         "Thân cây mía",
         "Củ cải đường",
-        "Quả nho chín (và mật ong, máu người)"
+        "Quả nho chín"
       ],
       "ans": 3,
       "exp": "Glucose có hàm lượng cao trong quả nho chín, mật ong và trong máu người (~0,1%)."
@@ -549,7 +624,7 @@
       "q": "Khi đun nóng nhẹ dung dịch <strong>glucose</strong> với dung dịch <strong>$\\ce{AgNO3}$ trong $\\ce{NH3}$</strong>, hiện tượng đặc trưng quan sát được là gì?",
       "opts": [
         "Sủi bọt khí màu vàng lục",
-        "Xuất hiện lớp kim loại bạc sáng bóng bám lên thành ống nghiệm (phản ứng tráng bạc)",
+        "Xuất hiện lớp kim loại bạc sáng bóng bám ống nghiệm",
         "Xuất hiện màu xanh tím đặc trưng",
         "Không có hiện tượng gì xảy ra"
       ],
@@ -566,7 +641,7 @@
       "opts": [
         "Tinh bột và khí oxygen",
         "Saccharose và nước",
-        "Ethylic alcohol ($\\ce{C2H5OH}$) và khí carbon dioxide ($\\ce{CO2}$)",
+        "Ethylic alcohol và khí $\\ce{CO2}$",
         "Acetic acid và khí hydrogen"
       ],
       "ans": 2,
@@ -580,7 +655,7 @@
       "q": "Khi <strong>thủy phân saccharose</strong> trong môi trường acid đun nóng (hoặc nhờ enzyme), sản phẩm thu được là gì?",
       "opts": [
         "Chỉ thu được ethylic alcohol",
-        "Hỗn hợp gồm glucose và fructose (đều có CTPT $\\ce{C6H12O6}$)",
+        "Hỗn hợp gồm glucose và fructose",
         "Không xảy ra phản ứng thủy phân",
         "Thu được tinh bột và cellulose"
       ],
@@ -597,7 +672,7 @@
         "Dung dịch NaCl",
         "Giấy quỳ tím",
         "Dung dịch iodine ($\\ce{I2}$)",
-        "Dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$ (đun nóng nhẹ)"
+        "Dung dịch $\\ce{AgNO3}$ trong $\\ce{NH3}$"
       ],
       "ans": 3,
       "exp": "Glucose có phản ứng tráng bạc tạo lớp Ag sáng bóng; saccharose KHÔNG tráng bạc trực tiếp.",
@@ -625,7 +700,7 @@
       "lvl": "TH",
       "q": "Vì sao trong công nghiệp sản xuất gương soi và ruột phích giữ nhiệt, người ta thường dùng <strong>glucose</strong> chứ không dùng saccharose trực tiếp?",
       "opts": [
-        "Vì glucose có khả năng tham gia phản ứng tráng bạc khử $\\ce{Ag+}$ thành lớp Ag sáng bóng, còn saccharose không tráng bạc trực tiếp",
+        "Glucose tráng bạc tạo lớp Ag, còn saccharose thì không",
         "Vì saccharose không tan trong nước",
         "Vì glucose rẻ hơn nước cất",
         "Vì glucose không có vị ngọt"
@@ -641,7 +716,7 @@
       "q": "Một học sinh đun nóng dung dịch <strong>saccharose</strong> với vài giọt dung dịch $\\ce{H2SO4}$ loãng, sau đó trung hòa acid dư rồi cho tác dụng với $\\ce{AgNO3/NH3}$ đun nóng. Hiện tượng xảy ra là gì?",
       "opts": [
         "Có bọt khí $\\ce{H2}$ thoát ra mạnh",
-        "Có xuất hiện lớp bạc sáng bóng bám thành ống nghiệm (vì saccharose đã bị thủy phân tạo glucose và fructose)",
+        "Có xuất hiện lớp bạc sáng bóng bám thành ống nghiệm",
         "Xuất hiện kết tủa màu xanh tím",
         "Không có hiện tượng gì vì saccharose không bao giờ tráng bạc"
       ],
@@ -670,7 +745,7 @@
       "lvl": "TH",
       "q": "Nhận xét nào sau đây là <strong>đúng</strong> khi so sánh tính chất vật lí của glucose và saccharose?",
       "opts": [
-        "Cả hai đều là chất rắn kết tinh không màu, không mùi, vị ngọt và tan tốt trong nước; saccharose ngọt hơn glucose",
+        "Đều rắn kết tinh không màu, vị ngọt, tan trong nước",
         "Saccharose không tan trong nước lạnh",
         "Glucose là chất lỏng, saccharose là chất rắn",
         "Glucose ngọt hơn saccharose gấp 10 lần"
@@ -688,7 +763,7 @@
         "Vì đường saccharose là chất độc cấm sử dụng trong thực phẩm",
         "Vì đường saccharose làm giảm nhiệt độ cơ thể",
         "Vì đường saccharose không tan được trong dạ dày",
-        "Vì tiêu thụ dư thừa đường làm tăng nguy cơ sâu răng, thừa cân béo phì và bệnh tiểu đường type 2"
+        "Tăng nguy cơ sâu răng, béo phì và tiểu đường"
       ],
       "ans": 3,
       "exp": "Dư thừa đường tinh luyện chuyển hóa thành mỡ dự trữ, gây rối loạn chuyển hóa insulin và sâu răng."
@@ -737,6 +812,81 @@
       ],
       "ans": 2,
       "exp": "$n_{\\text{sac}} = 34,2/342 = 0,1\\text{ mol}$. $\\ce{C12H22O11 + H2O -> C6H12O6 (glu) + C6H12O6 (fru)} \\Rightarrow n_{\\text{glu}} = 0,1\\text{ mol} \\Rightarrow m_{\\text{glu}} = 18\\text{ g}$."
+    },
+    {
+      "id": "b29_mc17",
+      "lessonId": "b29",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Nhóm hợp chất nào sau đây thuộc nhóm <strong>Carbohydrate</strong>?",
+      "opts": [
+        "Chất béo và xà phòng",
+        "Ethylic alcohol và acetic acid",
+        "Glucose, saccharose, tinh bột và cellulose",
+        "Methane, ethylene và nhựa PE"
+      ],
+      "ans": 2,
+      "exp": "Carbohydrate (chất đường bột) gồm glucose, saccharose, tinh bột và cellulose."
+    },
+    {
+      "id": "b29_mc18",
+      "lessonId": "b29",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong quá trình sản xuất rượu nho truyền thống từ nước ép quả nho chín (chứa nhiều glucose), phản ứng hóa học chính xảy ra là:",
+      "opts": [
+        "Phản ứng lên men rượu",
+        "Phản ứng ester hóa",
+        "Phản ứng xà phòng hóa",
+        "Phản ứng trùng hợp"
+      ],
+      "ans": 0,
+      "exp": "Enzyme của nấm men chuyển hóa glucose trong nước nho thành ethylic alcohol và khí $\\ce{CO2}$."
+    },
+    {
+      "id": "b29_mc19",
+      "lessonId": "b29",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi pha nước chanh đường bằng nước nóng so với nước đá lạnh, đường saccharose tan nhanh hơn hẳn trong nước nóng vì:",
+      "opts": [
+        "Đường saccharose chỉ tan khi có phản ứng với nước nóng",
+        "Độ tan saccharose tăng nhanh theo nhiệt độ nước",
+        "Nước nóng làm đường biến thành khí",
+        "Đường saccharose hoàn toàn không tan trong nước lạnh"
+      ],
+      "ans": 1,
+      "exp": "Saccharose tan tốt trong nước lạnh và tan cực nhanh, độ tan rất lớn trong nước nóng."
+    },
+    {
+      "id": "b29_mc20",
+      "lessonId": "b29",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Chất nào sau đây <strong>không bị thủy phân</strong> trong môi trường acid đun nóng?",
+      "opts": [
+        "Cellulose ($\\ce{(C6H10O5)_n}$)",
+        "Glucose ($\\ce{C6H12O6}$)",
+        "Tinh bột ($\\ce{(C6H10O5)_n}$)",
+        "Saccharose ($\\ce{C12H22O11}$)"
+      ],
+      "ans": 1,
+      "exp": "Glucose là đường đơn nên không tham gia phản ứng thủy phân."
+    },
+    {
+      "id": "b29_mc21",
+      "lessonId": "b29",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Trong thực tế sản xuất kẹo kéo hoặc mứt dừa từ đường saccharose, người làm thường vắt thêm một ít nước cốt chanh khi đun nước đường để kẹo dẻo, không bị lại đường cứng là nhờ:",
+      "opts": [
+        "Acid chuyển toàn bộ đường mía thành hồ tinh bột dẻo",
+        "Acid tạo phản ứng tráng bạc giúp viên kẹo sáng bóng",
+        "Acid thủy phân một phần saccharose thành glucose, fructose",
+        "Nước chanh làm bay hơi toàn bộ nguyên tố carbon trong đường"
+      ],
+      "ans": 2,
+      "exp": "Acid hữu cơ trong nước chanh xúc tác thủy phân một phần saccharose thành hỗn hợp glucose + fructose (đường nghịch đảo) khó kết tinh lại."
     },
     {
       "id": "b29_tf01",
@@ -1030,7 +1180,7 @@
       "lvl": "NB",
       "q": "<strong>Cellulose</strong> là thành phần chính tạo nên bộ phận nào của thực vật (và có gần $98\\%$ trong sợi bông khô)?",
       "opts": [
-        "Thành tế bào thực vật (tạo khung nâng đỡ cho cây)",
+        "Thành tế bào thực vật",
         "Hạt dự trữ tinh bột trong củ khoai",
         "Nhựa cây cao su",
         "Sắc tố diệp lục màu xanh"
@@ -1077,7 +1227,7 @@
       "q": "Tính tan của tinh bột và cellulose trong nước có đặc điểm nào sau đây?",
       "opts": [
         "Cellulose tan tốt trong nước nóng, tinh bột không tan",
-        "Tinh bột không tan trong nước lạnh, tan một phần trong nước nóng tạo hồ tinh bột; cellulose không tan trong cả nước lạnh và nước nóng",
+        "Tinh bột tạo hồ trong nước nóng; cellulose không tan",
         "Cả hai đều là chất lỏng trộn lẫn với nước",
         "Cả hai đều tan vô hạn trong nước lạnh"
       ],
@@ -1091,7 +1241,7 @@
       "lvl": "NB",
       "q": "Trong cây xanh, tinh bột và cellulose được tổng hợp từ khí $\\ce{CO2}$ và nước nhờ quá trình nào?",
       "opts": [
-        "Quá trình quang hợp (nhờ ánh sáng Mặt Trời và chất diệp lục)",
+        "Quá trình quang hợp",
         "Quá trình lên men giấm",
         "Quá trình hô hấp kị khí",
         "Quá trình xà phòng hóa"
@@ -1122,7 +1272,7 @@
       "q": "Khẳng định nào sau đây là <strong>đúng</strong> khi so sánh Tinh bột $\\ce{(C6H10O5)_n}$ và Cellulose $\\ce{(C6H10O5)_m}$?",
       "opts": [
         "Chúng là đồng phân của nhau vì viết cùng công thức $\\ce{(C6H10O5)_n}$",
-        "Chúng KHÔNG phải là đồng phân của nhau vì số mắt xích của cellulose lớn hơn rất nhiều ($m \\gg n$)",
+        "Chúng KHÔNG phải là đồng phân của nhau vì số mắt xích của cellulose lớn hơn rất nhiều",
         "Cả hai đều làm dung dịch iodine chuyển sang màu xanh tím",
         "Cơ thể người có enzyme tiêu hóa được cả hai thành glucose"
       ],
@@ -1137,7 +1287,7 @@
       "lvl": "TH",
       "q": "Khi nhai kĩ một miếng cơm trắng (không có đường) trong miệng một lúc lâu, ta cảm thấy có <strong>vị ngọt nhẹ</strong> là do đâu?",
       "opts": [
-        "Do enzyme amylase trong nước bọt đã thủy phân một phần tinh bột thành đường có vị ngọt (maltose/glucose)",
+        "Enzyme amylase thủy phân một phần tinh bột thành đường",
         "Do răng nghiền nát cellulose thành đường saccharose",
         "Do cơm phản ứng với khí oxygen trong miệng tạo muối ngọt",
         "Do nước bọt có sẵn đường mía"
@@ -1154,7 +1304,7 @@
       "opts": [
         "Vì chất xơ cung cấp năng lượng gấp 5 lần chất béo",
         "Vì chất xơ có vị ngọt giúp ăn ngon miệng hơn",
-        "Vì chất xơ kích thích nhu động ruột, hỗ trợ tiêu hóa, ngăn ngừa táo bón và giảm hấp thụ mỡ thừa",
+        "Kích thích nhu động ruột, hỗ trợ tiêu hóa tốt",
         "Vì chất xơ hòa tan trực tiếp vào máu làm tăng đường huyết"
       ],
       "ans": 2,
@@ -1167,7 +1317,7 @@
       "lvl": "TH",
       "q": "Nếu đun nóng ống nghiệm đang chứa dung dịch hỗn hợp <strong>hồ tinh bột + iodine (màu xanh tím)</strong> đến gần sôi rồi để nguội trở lại thì hiện tượng xảy ra là:",
       "opts": [
-        "Khi đun nóng màu xanh tím biến mất; khi để nguội màu xanh tím lại xuất hiện trở lại",
+        "Đun nóng mất màu xanh tím; để nguội hiện màu lại",
         "Không có sự thay đổi màu sắc nào",
         "Màu xanh tím đậm dần lên thành màu đen đặc",
         "Xuất hiện kết tủa bạc sáng bóng"
@@ -1185,7 +1335,7 @@
         "Chỉ cần dùng nước lạnh",
         "Dùng dung dịch NaOH $\\to$ Dùng dung dịch HCl",
         "Dùng giấy quỳ tím $\\to$ Dùng đá vôi $\\ce{CaCO3}$",
-        "Dùng dung dịch $\\ce{I2}$ (nhận Hồ tinh bột) $\\to$ Dùng dung dịch $\\ce{AgNO3/NH3}$ đun nóng (nhận Glucose) $\\to$ Còn lại là Saccharose"
+        "Dùng dd $\\ce{I2}$ rồi dùng $\\ce{AgNO3/NH3}$ đun nóng"
       ],
       "ans": 3,
       "exp": "Hồ tinh bột + $\\ce{I2} \\to$ xanh tím; Glucose + $\\ce{AgNO3/NH3} \\to$ tráng bạc; Saccharose không hiện tượng với cả hai."
@@ -1234,6 +1384,81 @@
       ],
       "ans": 2,
       "exp": "Theo $\\ce{6nCO2 + 5nH2O -> (C6H10O5)_n + 6nO2}$: $1\\text{ mol}$ mắt xích cần $6\\text{ mol }\\ce{CO2} \\Rightarrow V = 6 \\cdot 24,79 = 148,74\\text{ L}$."
+    },
+    {
+      "id": "b30_mc17",
+      "lessonId": "b30",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Ở điều kiện thường, trạng thái và màu sắc của <strong>tinh bột</strong> là gì?",
+      "opts": [
+        "Chất lỏng trong suốt có vị ngọt",
+        "Chất rắn dạng bột màu trắng, không mùi, không vị",
+        "Chất rắn dạng sợi dai màu xanh",
+        "Chất khí không màu"
+      ],
+      "ans": 1,
+      "exp": "Tinh bột là chất rắn vô định hình, dạng bột màu trắng, không tan trong nước lạnh."
+    },
+    {
+      "id": "b30_mc18",
+      "lessonId": "b30",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong các vật liệu/nguyên liệu sau, vật liệu nào có hàm lượng <strong>cellulose</strong> cao nhất (gần $98\\%$)?",
+      "opts": [
+        "Sợi bông khô",
+        "Củ khoai tây",
+        "Quả nho chín",
+        "Hạt gạo trắng"
+      ],
+      "ans": 0,
+      "exp": "Sợi bông gần như là cellulose tinh khiết (~98%); gỗ khô chứa 40–50% cellulose."
+    },
+    {
+      "id": "b30_mc19",
+      "lessonId": "b30",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi nhỏ một giọt dung dịch iodine ($\\ce{I2}$) lên mặt cắt củ khoai lang sống (hoặc cơm trắng), hiện tượng quan sát được là:",
+      "opts": [
+        "Bề mặt lập tức chuyển sang màu xanh tím đậm",
+        "Xuất hiện bọt khí không màu",
+        "Bề mặt chuyển sang màu đỏ tươi",
+        "Không có sự đổi màu nào"
+      ],
+      "ans": 0,
+      "exp": "Khoai lang và cơm chứa rất nhiều tinh bột nên tạo phức màu xanh tím đặc trưng với iodine."
+    },
+    {
+      "id": "b30_mc20",
+      "lessonId": "b30",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong hệ tiêu hóa của người, tinh bột từ cơm, bánh mì cuối cùng bị enzyme thủy phân hoàn toàn thành chất nào để hấp thụ vào máu?",
+      "opts": [
+        "Glycerol",
+        "Ethylic alcohol",
+        "Saccharose ($\\ce{C12H22O11}$)",
+        "Glucose ($\\ce{C6H12O6}$)"
+      ],
+      "ans": 3,
+      "exp": "Thủy phân hoàn toàn tinh bột tạo sản phẩm duy nhất là glucose cung cấp năng lượng cho tế bào."
+    },
+    {
+      "id": "b30_mc21",
+      "lessonId": "b30",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Thủy phân hoàn toàn $48,6\\text{ g}$ tinh bột (mắt xích $\\ce{C6H10O5}$ có $M = 162$, hiệu suất $100\\%$) thu được bao nhiêu gam glucose ($M = 180$)?",
+      "opts": [
+        "$27\\text{ g}$",
+        "$36\\text{ g}$",
+        "$48,6\\text{ g}$",
+        "$54\\text{ g}$"
+      ],
+      "ans": 3,
+      "exp": "$n_{\\text{mắt xích}} = 48,6/162 = 0,3\\text{ mol} = n_{\\text{glu}} \\Rightarrow m_{\\text{glu}} = 0,3 \\cdot 180 = 54\\text{ g}$."
     },
     {
       "id": "b30_tf01",

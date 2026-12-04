@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 5 (Gói 5.12): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 34, Bài 35, Bài 36)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 5 (Gói 5.12): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 34, Bài 35, Bài 36)
  * Đường dẫn: data/q-b34-b36.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -60,7 +60,7 @@
       "opts": [
         "Làm phân bón hóa học trực tiếp",
         "Làm nhiên liệu đốt cho động cơ phản lực",
-        "Làm vật liệu bán dẫn chế tạo vi mạch (chip máy tính, điện thoại) và tấm pin Mặt Trời",
+        "Làm vật liệu bán dẫn chế tạo vi mạch và tấm pin Mặt Trời",
         "Làm thuốc tẩy trắng vải sợi"
       ],
       "ans": 2,
@@ -91,7 +91,7 @@
       "opts": [
         "Dầu mỏ và khí thiên nhiên",
         "Chỉ gồm đá vôi và than đá",
-        "Đất sét (giàu khoáng vật aluminium silicate) cùng cát, thạch anh",
+        "Đất sét cùng cát, thạch anh",
         "Quặng hematite và đá vôi"
       ],
       "ans": 2,
@@ -107,7 +107,7 @@
         "Đất sét, than cốc và quặng sắt",
         "Cát trắng, dầu ăn và xà phòng",
         "Đá vôi, muối ăn và nước ngọt",
-        "Cát trắng ($\\ce{SiO2}$), đá vôi ($\\ce{CaCO3}$) và soda ($\\ce{Na2CO3}$)"
+        "Cát trắng, đá vôi và soda ($\\ce{Na2CO3}$)"
       ],
       "ans": 3,
       "exp": "Nấu chảy cát trắng + đá vôi + soda ở ~$1400^\\circ\\text{C}$ tạo hỗn hợp muối $\\ce{Na2SiO3}$, $\\ce{CaSiO3}$ và $\\ce{SiO2}$."
@@ -122,7 +122,7 @@
         "Quặng bauxite và cryolite",
         "Than đá và nhựa đường",
         "Cát trắng và soda",
-        "Đất sét và đá vôi (có thể thêm ít quặng sắt)"
+        "Đất sét và đá vôi"
       ],
       "ans": 3,
       "exp": "Nung hỗn hợp đất sét + đá vôi ở $1400\\text{–}1500^\\circ\\text{C}$ tạo clanhke, nghiền mịn với ~5% thạch cao tạo xi măng."
@@ -134,7 +134,7 @@
       "lvl": "TH",
       "q": "Trong công nghiệp sản xuất xi măng, việc trộn thêm khoảng <strong>$5\\%$ thạch cao ($\\ce{CaSO4\\cdot 2H2O}$)</strong> khi nghiền clanhke nhằm mục đích chính gì?",
       "opts": [
-        "Điều chỉnh (làm chậm hợp lí) thời gian đông kết của xi măng khi trộn với nước để dễ thi công",
+        "Điều chỉnh thời gian đông kết để dễ thi công",
         "Giúp xi măng hòa tan hoàn toàn trong nước mưa",
         "Làm xi măng đổi sang màu xanh lam",
         "Thay thế hoàn toàn đá vôi"
@@ -151,7 +151,7 @@
       "opts": [
         "Do đá vôi tự bay hơi ở $35^\\circ\\text{C}$",
         "Do nước mưa tinh khiết làm nóng chảy đá vôi",
-        "Do mưa acid (chứa $\\ce{H2SO4, HNO3}$) phản ứng hòa tan $\\ce{CaCO3}$ tạo muối tan và khí $\\ce{CO2}$",
+        "Mưa acid hòa tan $\\ce{CaCO3}$ tạo muối tan và $\\ce{CO2}$",
         "Do khí $\\ce{N2}$ ăn mòn đá vôi"
       ],
       "ans": 2,
@@ -167,7 +167,7 @@
         "Tạo lớp thủy tinh phủ kín mặt ruộng",
         "Làm đất chua hơn nữa để diệt cỏ",
         "Cung cấp nguyên tố Nitrogen trực tiếp cho lá cây",
-        "Trung hòa lượng acid dư trong đất, nâng độ pH của đất lên mức thích hợp cho cây trồng phát triển"
+        "Trung hòa acid dư, nâng pH đất cho cây phát triển"
       ],
       "ans": 3,
       "exp": "Vôi có tính base giúp trung hòa acid ($\\ce{H+}$) trong đất phèn chua và diệt một số mầm bệnh hại rễ."
@@ -179,7 +179,7 @@
       "lvl": "TH",
       "q": "Hành động nào sau đây cần tuân thủ nghiêm ngặt về <strong>an toàn lao động</strong> khi tiến hành tôi vôi sống ($\\ce{CaO}$) bằng nước tại công trường?",
       "opts": [
-        "Đứng xa hố vôi, đeo kính bảo hộ và tuyệt đối không lại gần khi vôi đang sôi vì phản ứng tỏa nhiệt rất mạnh gây bỏng nhiệt và bỏng kiềm",
+        "Đứng xa, đeo kính bảo hộ vì tỏa nhiệt mạnh gây bỏng",
         "Đậy kín nắp thùng sắt khi đang tôi vôi",
         "Đổ thêm acid đặc vào hố vôi đang sôi",
         "Dùng tay trần khuấy trực tiếp vôi sống trong nước"
@@ -195,7 +195,7 @@
       "q": "Vì sao công đoạn <strong>tráng men</strong> (lớp thủy tinh mỏng) lên bề mặt bát đĩa gốm sứ trước khi nung lại giúp sản phẩm vừa đẹp vừa bền hơn?",
       "opts": [
         "Lớp men làm bát đĩa mềm dẻo có thể uốn cong",
-        "Lớp men bịt kín các lỗ xốp li ti của xương gốm, giúp bát đĩa không thấm nước, bề mặt láng bóng dễ rửa sạch và tăng độ bền cơ học",
+        "Bịt kín lỗ xốp, giúp chống thấm nước và dễ rửa sạch",
         "Lớp men giúp bát đĩa nhẹ hơn không khí",
         "Lớp men giúp bát đĩa dẫn điện tốt như đồng"
       ],
@@ -246,6 +246,81 @@
       ],
       "ans": 0,
       "exp": "$n_{\\ce{SiO2}} = 2\\text{ kmol} \\Rightarrow m_{\\ce{Si}} = 2 \\cdot 28 \\cdot 75\\% = 42\\text{ kg}$."
+    },
+    {
+      "id": "b34_mc17",
+      "lessonId": "b34",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Sản phẩm rắn tạo thành ngay khi nung đá vôi ($\\ce{CaCO3}$) ở nhiệt độ cao được gọi là gì?",
+      "opts": [
+        "Thạch cao ($\\ce{CaSO4}$)",
+        "Soda ($\\ce{Na2CO3}$)",
+        "Vôi sống ($\\ce{CaO}$)",
+        "Vôi tôi ($\\ce{Ca(OH)2}$)"
+      ],
+      "ans": 2,
+      "exp": "$\\ce{CaCO3 ->[t^\\circ] CaO + CO2 ^}$ tạo chất rắn vôi sống CaO."
+    },
+    {
+      "id": "b34_mc18",
+      "lessonId": "b34",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Nguyên tố nào sau đây được mệnh danh là <em>'trái tim của ngành công nghiệp bán dẫn'</em> dùng chế tạo chip máy tính và tấm pin Mặt Trời?",
+      "opts": [
+        "Calcium (Ca)",
+        "Silicon (Si) siêu tinh khiết",
+        "Lưu huỳnh (S)",
+        "Chlorine (Cl)"
+      ],
+      "ans": 1,
+      "exp": "Silicon siêu tinh khiết là vật liệu bán dẫn nền tảng của vi mạch điện tử và pin quang điện."
+    },
+    {
+      "id": "b34_mc19",
+      "lessonId": "b34",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi quét nước vôi tôi ($\\ce{Ca(OH)2}$) lên tường nhà, sau vài ngày lớp vôi khô lại trở thành lớp vỏ trắng bám chắc là do xảy ra phản ứng với khí nào trong không khí?",
+      "opts": [
+        "Khí carbon dioxide ($\\ce{CO2}$)",
+        "Khí nitrogen ($\\ce{N2}$)",
+        "Khí helium ($\\ce{He}$)",
+        "Khí oxygen ($\\ce{O2}$)"
+      ],
+      "ans": 0,
+      "exp": "PTHH: $\\ce{Ca(OH)2 + CO2 -> CaCO3 v + H2O}$ làm vữa vôi đông cứng bền chắc."
+    },
+    {
+      "id": "b34_mc20",
+      "lessonId": "b34",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Sự khác biệt chính về thành phần nguyên liệu khi nấu <strong>thủy tinh thông thường</strong> so với sản xuất <strong>xi măng</strong> là thủy tinh sử dụng thêm nguyên liệu nào?",
+      "opts": [
+        "Đất sét và thạch cao",
+        "Cát trắng ($\\ce{SiO2}$) và soda",
+        "Quặng sắt hematite",
+        "Than đá và dầu mazut"
+      ],
+      "ans": 1,
+      "exp": "Thủy tinh thường nấu từ cát trắng + đá vôi + soda; còn xi măng nung từ đất sét + đá vôi rồi nghiền trộn ~5% thạch cao."
+    },
+    {
+      "id": "b34_mc21",
+      "lessonId": "b34",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Tại sao khi xây tường nhà, thợ xây phải trộn xi măng với cát và nước vừa đủ dùng trong khoảng $1\\text{–}2\\text{ giờ}$, không trộn quá nhiều để qua ngày hôm sau?",
+      "opts": [
+        "Cát trắng sẽ tan hết hoàn toàn trong nước lạnh sau vài giờ",
+        "Xi măng gặp nước sẽ đông cứng không thể trát lại",
+        "Nước làm xi măng biến đổi trở lại thành đất sét mềm",
+        "Xi măng sẽ bay hơi hoàn toàn thành khí $\\ce{CO2}$ trong đêm"
+      ],
+      "ans": 1,
+      "exp": "Xi măng chứa các hợp chất silicate và aluminate phản ứng với nước tạo cấu trúc kết tinh rắn chắc (đông kết) không thể làm mềm lại."
     },
     {
       "id": "b34_tf01",
@@ -553,7 +628,7 @@
         "Trồng mới rừng phòng hộ ven biển",
         "Đi xe đạp và đi bộ hằng ngày",
         "Sử dụng điện gió và điện Mặt Trời",
-        "Đốt cháy quy mô lớn nhiên liệu hóa thạch (than đá, dầu mỏ, khí đốt) và chặt phá rừng"
+        "Đốt nhiên liệu hóa thạch và chặt phá rừng"
       ],
       "ans": 3,
       "exp": "Đốt nhiên liệu hóa thạch giải phóng lượng carbon tích trữ hàng trăm triệu năm trong lòng đất ra khí quyển chỉ trong thời gian ngắn."
@@ -567,7 +642,7 @@
       "opts": [
         "Các khí nhà kính tự bốc cháy tỏa nhiệt trên tầng bình lưu",
         "Các khí nhà kính làm Trái Đất quay nhanh hơn quanh Mặt Trời",
-        "Các khí nhà kính cho bức xạ Mặt Trời đi xuống mặt đất nhưng hấp thụ và giữ lại bức xạ nhiệt tỏa ngược từ mặt đất",
+        "Cho bức xạ Mặt Trời vào nhưng giữ lại bức xạ nhiệt",
         "Các khí nhà kính chặn hoàn toàn ánh sáng Mặt Trời không cho chiếu tới Trái Đất"
       ],
       "ans": 2,
@@ -582,7 +657,7 @@
       "opts": [
         "Nhiệt độ trung bình Trái Đất giảm xuống $-50^\\circ\\text{C}$",
         "Khí oxygen tăng lên chiếm 90% bầu khí quyển",
-        "Băng ở hai cực tan nhanh làm nước biển dâng, gia tăng nắng nóng cực đoan, hạn hán, bão lũ và suy giảm đa dạng sinh học",
+        "Tan băng cực, nước biển dâng và thời tiết cực đoan",
         "Mực nước biển hạ thấp đi 100 mét"
       ],
       "ans": 2,
@@ -597,7 +672,7 @@
       "opts": [
         "Đốt rơm rạ sau mỗi vụ thu hoạch ngoài đồng ruộng",
         "Xây thêm nhiều nhà máy nhiệt điện than",
-        "Bảo vệ rừng nguyên sinh, trồng mới rừng đầu nguồn và rừng ngập mặn ven biển",
+        "Bảo vệ rừng, trồng rừng đầu nguồn và ngập mặn",
         "Tăng cường khai thác dầu mỏ ngoài khơi"
       ],
       "ans": 2,
@@ -612,7 +687,7 @@
       "opts": [
         "Gặt lúa bằng máy",
         "Phơi thóc ngoài nắng",
-        "Chăn nuôi gia súc nhai lại (trâu, bò) và canh tác lúa nước ngập úng kéo dài",
+        "Chăn nuôi gia súc và ruộng lúa ngập nước",
         "Tưới cây bằng nước sạch"
       ],
       "ans": 2,
@@ -625,7 +700,7 @@
       "lvl": "TH",
       "q": "Nhận định nào sau đây là <strong>chính xác về mặt khoa học</strong> khi nói về bản chất của <strong>hiệu ứng nhà kính</strong>?",
       "opts": [
-        "Hiệu ứng nhà kính tự nhiên ở mức vừa phải là CÓ ÍCH (giữ Trái Đất đủ ấm cho sự sống); chỉ sự gia tăng quá mức do con người mới gây biến đổi khí hậu cực đoan",
+        "Tự nhiên là có ích; chỉ tăng quá mức mới gây hại",
         "Chỉ có duy nhất khí $\\ce{O2}$ gây hiệu ứng nhà kính",
         "Hiệu ứng nhà kính chỉ xảy ra bên trong các nhà kính trồng hoa ở Đà Lạt",
         "Hiệu ứng nhà kính luôn hoàn toàn có hại, nếu không có nó Trái Đất sẽ ấm áp hơn"
@@ -643,7 +718,7 @@
         "Vì đốt rác giúp tái chế toàn bộ carbon thành kim cương",
         "Vì chặt rừng làm giảm nhiệt độ mặt đất",
         "Vì tro rơm rạ tạo ra khí oxygen",
-        "Vừa trực tiếp giải phóng lượng lớn $\\ce{CO2}$ khi đốt cháy vừa làm mất đi cây xanh có chức năng quang hợp hấp thụ $\\ce{CO2}$"
+        "Vừa thải thêm $\\ce{CO2}$ vừa mất cây xanh hấp thụ $\\ce{CO2}$"
       ],
       "ans": 3,
       "exp": "Phá rừng và đốt sinh khối vừa tăng nguồn phát thải vừa phá hủy bể hấp thụ tự nhiên."
@@ -657,7 +732,7 @@
       "opts": [
         "Giúp rạn san hô phát triển nhanh gấp 10 lần",
         "Làm đóng băng toàn bộ biển nhiệt đới",
-        "Acid hóa đại dương, làm tẩy trắng và phá hủy các rạn san hô, sinh vật có vỏ đá vôi ($\\ce{CaCO3}$)",
+        "Acid hóa đại dương, phá hủy san hô và vỏ đá vôi",
         "Làm nước biển trở thành nước ngọt uống được"
       ],
       "ans": 2,
@@ -671,7 +746,7 @@
       "q": "Mục tiêu <strong>'Phát thải ròng bằng 0' (Net Zero vào năm 2050)</strong> mà Việt Nam và nhiều quốc gia cam kết tại COP26 có nghĩa là gì?",
       "opts": [
         "Cấm hoàn toàn con người không được thở ra khí $\\ce{CO2}$",
-        "Cân bằng giữa tổng lượng khí nhà kính phát thải ra với lượng khí nhà kính được hấp thụ/loại bỏ khỏi khí quyển",
+        "Cân bằng giữa lượng khí nhà kính thải ra và hấp thụ",
         "Phá bỏ hết tất cả các nhà máy sản xuất thực phẩm",
         "Tắt toàn bộ mạng lưới điện quốc gia vào năm 2050"
       ],
@@ -688,7 +763,7 @@
         "Bật tất cả đèn và điều hòa trong nhà cả ngày cho mát",
         "Mỗi ngày mua nhiều chai nước nhựa và túi nylon mới rồi vứt đi",
         "Đốt rác thải sinh hoạt ngay trong sân trường",
-        "Đi bộ/xe đạp/xe buýt đến trường, tiết kiệm điện nước, hạn chế rác nhựa và tránh lãng phí thức ăn"
+        "Đi xe đạp, tiết kiệm điện nước và giảm rác nhựa"
       ],
       "ans": 3,
       "exp": "Tiết kiệm điện, giao thông xanh và giảm lãng phí giúp trực tiếp giảm lượng nhiên liệu hóa thạch phải đốt."
@@ -737,6 +812,81 @@
       ],
       "ans": 1,
       "exp": "$m_{\\ce{C}} = 12 \\cdot 90\\% = 10,8\\text{ tấn} \\Rightarrow m_{\\ce{CO2}} = 10,8 \\cdot \\frac{44}{12} = 39,6\\text{ tấn}$."
+    },
+    {
+      "id": "b35_mc17",
+      "lessonId": "b35",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong chu trình Carbon tự nhiên, quá trình nào sau đây ở động vật và con người trực tiếp giải phóng khí $\\ce{CO2}$ trở lại khí quyển?",
+      "opts": [
+        "Quá trình đóng băng nước biển",
+        "Quá trình lắng đọng đá vôi",
+        "Quá trình hô hấp tế bào",
+        "Quá trình quang hợp"
+      ],
+      "ans": 2,
+      "exp": "Hô hấp oxi hóa chất hữu cơ lấy năng lượng và thải khí $\\ce{CO2}$ ra khí quyển."
+    },
+    {
+      "id": "b35_mc18",
+      "lessonId": "b35",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Biện pháp nào sau đây giúp hạn chế phát thải khí $\\ce{CO2}$ trong lĩnh vực <strong>giao thông vận tải</strong>?",
+      "opts": [
+        "Để động cơ xe máy nổ máy liên tục khi dừng chờ đèn đỏ dài",
+        "Tăng số lượng xe tải cũ chạy dầu diesel",
+        "Dùng xe buýt điện, tàu điện và đi bộ, xe đạp",
+        "Cấm toàn bộ xe đạp trên đường phố"
+      ],
+      "ans": 2,
+      "exp": "Giao thông công cộng xanh và phương tiện điện giúp cắt giảm trực tiếp lượng xăng dầu đốt cháy."
+    },
+    {
+      "id": "b35_mc19",
+      "lessonId": "b35",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Vì sao việc trồng và bảo vệ <strong>rừng ngập mặn ven biển</strong> có ý nghĩa kép rất lớn trong ứng phó biến đổi khí hậu?",
+      "opts": [
+        "Vừa hấp thụ $\\ce{CO2}$ vừa chắn sóng chống xói lở",
+        "Làm tăng lượng phát thải khí $\\ce{CH4}$",
+        "Chỉ dùng để lấy củi đốt hằng ngày",
+        "Làm tăng độ mặn của nước ngọt trong đồng ruộng"
+      ],
+      "ans": 0,
+      "exp": "Rừng ngập mặn là bể chứa carbon xanh cực mạnh đồng thời là lá chắn tự nhiên bảo vệ đê biển và cộng đồng ven biển."
+    },
+    {
+      "id": "b35_mc20",
+      "lessonId": "b35",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Nhận xét nào sau đây giải thích đúng nguyên nhân khiến nồng độ khí $\\ce{CO2}$ trong khí quyển tăng vọt kể từ cuộc cách mạng công nghiệp đến nay?",
+      "opts": [
+        "Tốc độ phát thải $\\ce{CO2}$ vượt xa khả năng hấp thụ",
+        "Đại dương bốc hơi hết toàn bộ nước",
+        "Cây xanh trên Trái Đất ngừng hoàn toàn quá trình quang hợp",
+        "Con người đốt cháy khí nitrogen trong không khí"
+      ],
+      "ans": 0,
+      "exp": "Mất cân bằng giữa phát thải (tăng mạnh) và hấp thụ (giảm do phá rừng) làm $\\ce{CO2}$ tích tụ nhanh trong khí quyển."
+    },
+    {
+      "id": "b35_mc21",
+      "lessonId": "b35",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Một bóng đèn LED tiết kiệm điện giúp một gia đình giảm tiêu thụ $20\\text{ kWh}$ điện mỗi tháng. Biết sản xuất $1\\text{ kWh}$ điện lưới phát thải trung bình $0,7\\text{ kg }\\ce{CO2}$. Trong $1\\text{ năm}$ ($12\\text{ tháng}$), việc thay bóng đèn này giúp giảm phát thải bao nhiêu kg $\\ce{CO2}$?",
+      "opts": [
+        "$240\\text{ kg}$",
+        "$168\\text{ kg}$",
+        "$84\\text{ kg}$",
+        "$14\\text{ kg}$"
+      ],
+      "ans": 1,
+      "exp": "Điện tiết kiệm 1 năm $= 20 \\cdot 12 = 240\\text{ kWh} \\Rightarrow m_{\\ce{CO2}} = 240 \\cdot 0,7 = 168\\text{ kg}$."
     },
     {
       "id": "b35_tf01",
@@ -996,7 +1146,7 @@
         "Con sinh ra có những đặc điểm khác với bố mẹ",
         "Sự trao đổi khí giữa cơ thể và môi trường",
         "Sinh vật lớn lên về kích thước qua thời gian",
-        "Truyền đạt các tính trạng của bố mẹ, tổ tiên cho các thế hệ con cháu"
+        "Truyền đạt tính trạng bố mẹ cho đời con cháu"
       ],
       "ans": 3,
       "exp": "Di truyền là sự truyền đạt các tính trạng từ thế hệ trước (bố mẹ, tổ tiên) sang thế hệ sau (con cháu)."
@@ -1023,7 +1173,7 @@
       "lvl": "NB",
       "q": "Trong di truyền học hiện đại, yếu tố nào được coi là <strong>trung tâm của di truyền học</strong> (quy định các tính trạng của cơ thể sinh vật)?",
       "opts": [
-        "Gene (nhân tố di truyền)",
+        "Gene",
         "Màng tế bào",
         "Ánh sáng Mặt Trời",
         "Nước trong tế bào chất"
@@ -1053,7 +1203,7 @@
       "lvl": "NB",
       "q": "Đối tượng thí nghiệm chính mà Mendel lựa chọn để nghiên cứu các quy luật di truyền là loài sinh vật nào?",
       "opts": [
-        "Cây đậu Hà Lan (<em>Pisum sativum</em>)",
+        "Cây đậu Hà Lan",
         "Ruồi giấm",
         "Chuột bạch",
         "Cây lúa nước"
@@ -1114,7 +1264,7 @@
       "lvl": "TH",
       "q": "Điểm sáng tạo độc đáo nhất trong <strong>phương pháp nghiên cứu của Mendel</strong> so với các nhà khoa học cùng thời là gì?",
       "opts": [
-        "Tạo dòng thuần chủng trước khi lai, nghiên cứu riêng rẽ từng cặp tính trạng rồi dùng toán xác suất thống kê phân tích kết quả",
+        "Tạo dòng thuần, lai từng cặp và dùng toán thống kê",
         "Lai ngẫu nhiên tất cả các loài cây rừng với nhau mà không đếm số lượng",
         "Sử dụng kính hiển vi điện tử để quan sát trực tiếp phân tử DNA",
         "Chỉ quan sát thế hệ $F_1$ mà không theo dõi thế hệ $F_2, F_3$"
@@ -1130,7 +1280,7 @@
       "q": "Phân biệt <strong>kiểu gene</strong> và <strong>kiểu hình</strong>: nhận xét nào sau đây là đúng?",
       "opts": [
         "Hai cá thể có cùng kiểu hình (VD: đều hoa tím) thì luôn có kiểu gene giống hệt nhau",
-        "Kiểu gene là tổ hợp toàn bộ các gene trong tế bào (VD: $AA, Aa, aa$); kiểu hình là tổ hợp toàn bộ các tính trạng biểu hiện ra bên ngoài (VD: hoa tím, hạt vàng)",
+        "Kiểu gene là tổ hợp gene; kiểu hình là tính trạng ngoài",
         "Kiểu gene nhìn thấy trực tiếp bằng mắt thường, kiểu hình không nhìn thấy",
         "Kiểu gene chỉ có ở động vật, không có ở thực vật"
       ],
@@ -1144,7 +1294,7 @@
       "lvl": "TH",
       "q": "Cơ thể mang kiểu gene nào sau đây được gọi là <strong>dòng thuần chủng (đồng hợp)</strong>?",
       "opts": [
-        "$AA$ hoặc $aa$ (cặp allele giống nhau)",
+        "$AA$ hoặc $aa$",
         "$AaBb$",
         "$AABb$",
         "$Aa$ (cặp allele khác nhau)"
@@ -1162,7 +1312,7 @@
         "Chỉ có di truyền xảy ra ở thực vật, chỉ có biến dị xảy ra ở động vật",
         "Hai hiện tượng hoàn toàn đối lập nhau và không bao giờ cùng xảy ra ở một sinh vật",
         "Di truyền và biến dị không liên quan đến sinh sản",
-        "Là hai hiện tượng song song, gắn liền với quá trình sinh sản: di truyền giúp duy trì đặc điểm loài, biến dị tạo sự đa dạng thích nghi"
+        "Hai hiện tượng song song gắn liền với sinh sản"
       ],
       "ans": 3,
       "exp": "Trong cùng một quá trình sinh sản, con vừa mang đặc điểm giống bố mẹ (di truyền) vừa có nét khác bố mẹ (biến dị)."
@@ -1174,7 +1324,7 @@
       "lvl": "TH",
       "q": "Vì sao Mendel lại chọn <strong>cây đậu Hà Lan</strong> làm đối tượng thí nghiệm mà không chọn cây gỗ lâu năm (như cây mít, cây xoài)?",
       "opts": [
-        "Vì đậu Hà Lan tự thụ phấn nghiêm ngặt dễ tạo dòng thuần, thời gian sinh trưởng ngắn (nhiều thế hệ/năm) và có nhiều cặp tính trạng tương phản rõ rệt",
+        "Tự thụ phấn nghiêm ngặt, vòng đời ngắn, tính trạng rõ",
         "Vì đậu Hà Lan không cần nước để sống",
         "Vì cây gỗ lâu năm không có quá trình di truyền",
         "Vì đậu Hà Lan là loài duy nhất có gene"
@@ -1189,7 +1339,7 @@
       "lvl": "VD",
       "q": "Ở đậu Hà Lan, allele $A$ quy định hoa tím trội hoàn toàn so với allele $a$ quy định hoa trắng. Xét 3 cây đậu có kiểu gene lần lượt là $AA$, $Aa$, $aa$. Nhận xét nào sau đây đúng?",
       "opts": [
-        "Có 3 kiểu gene nhưng chỉ biểu hiện ra 2 loại kiểu hình (hoa tím và hoa trắng)",
+        "Có 3 kiểu gene nhưng chỉ biểu hiện ra 2 loại kiểu hình",
         "Cây có kiểu gene $Aa$ biểu hiện kiểu hình hoa trắng",
         "Có 3 kiểu gene và biểu hiện ra 3 loại kiểu hình khác nhau",
         "Chỉ có duy nhất 1 cơ thể thuần chủng là $AA$"
@@ -1207,7 +1357,7 @@
         "Ngâm hạt đậu trong nước sôi $100^\\circ\\text{C}$",
         "Cho giao phấn ngẫu nhiên cây hoa tím với cây hoa trắng",
         "Chiếu tia X vào hạt đậu để tạo đột biến",
-        "Cho các cây đậu tự thụ phấn liên tiếp qua nhiều thế hệ cho đến khi đời con đồng nhất kiểu hình, không còn phân tính"
+        "Tự thụ phấn nhiều thế hệ đến khi không phân tính"
       ],
       "ans": 3,
       "exp": "Tự thụ phấn qua nhiều thế hệ làm giảm dần tỉ lệ dị hợp $Aa$ (sau $n$ thế hệ còn $1/2^n$) và tăng tỉ lệ đồng hợp tạo dòng thuần."
@@ -1221,11 +1371,86 @@
       "opts": [
         "Nhổ bỏ cây hoa trắng ngay trước khi ra hoa",
         "Cắt bỏ toàn bộ rễ của cây hoa tím",
-        "Cắt bỏ nhị (khử đực) của hoa tím từ lúc nụ hoa chưa chín, rồi bao túi cách li trước khi lấy hạt phấn hoa trắng thụ lên đầu nhụy",
+        "Cắt nhị hoa tím từ lúc nụ rồi bao túi cách li",
         "Tưới nước muối vào hoa trắng"
       ],
       "ans": 2,
       "exp": "Khử đực (cắt nhị từ lúc hoa chưa nở) giúp đảm bảo hạt phấn tự thân không rơi lên nhụy, kiểm soát chính xác bố mẹ phép lai."
+    },
+    {
+      "id": "b36_mc17",
+      "lessonId": "b36",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong các kí hiệu di truyền của Mendel, dấu nhân ($\\times$) đặt giữa hai cá thể bố mẹ biểu thị cho điều gì?",
+      "opts": [
+        "Phép nhân số lượng hạt đậu",
+        "Quá trình nguyên phân",
+        "Sự đột biến nhiễm sắc thể",
+        "Phép lai giữa hai cá thể"
+      ],
+      "ans": 3,
+      "exp": "Dấu $\\times$ biểu thị phép lai giữa cơ thể bố và cơ thể mẹ."
+    },
+    {
+      "id": "b36_mc18",
+      "lessonId": "b36",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Tính trạng nào sau đây ở cây đậu Hà Lan <strong>là một cặp tính trạng tương phản</strong>?",
+      "opts": [
+        "Thân cao và quả lục",
+        "Hoa tím và hạt vàng",
+        "Hạt vàng và vỏ nhăn",
+        "Hạt trơn và hạt nhăn"
+      ],
+      "ans": 3,
+      "exp": "Cặp tính trạng tương phản phải là 2 trạng thái trái ngược nhau của CÙNG một loại tính trạng (hình dạng hạt: trơn vs nhăn)."
+    },
+    {
+      "id": "b36_mc19",
+      "lessonId": "b36",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Kiểu gene nào sau đây là <strong>thể dị hợp</strong> về tính trạng đang xét?",
+      "opts": [
+        "$AABB$",
+        "$AA$",
+        "$aa$",
+        "$Aa$"
+      ],
+      "ans": 3,
+      "exp": "Thể dị hợp mang 2 allele khác nhau của cùng một gene ($Aa$)."
+    },
+    {
+      "id": "b36_mc20",
+      "lessonId": "b36",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Vì sao trong thí nghiệm lai, Mendel lại phải theo dõi kết quả trên số lượng lớn hàng nghìn cây con ở $F_2$ thay vì chỉ xem 2–3 cây?",
+      "opts": [
+        "Vì 2–3 cây không có gene",
+        "Để thống kê xác suất phản ánh đúng quy luật di truyền",
+        "Vì cây đậu Hà Lan không ra hoa nếu trồng ít",
+        "Để làm tăng tốc độ quang hợp"
+      ],
+      "ans": 1,
+      "exp": "Quy luật di truyền mang tính thống kê xác suất nên cỡ mẫu càng lớn thì tỉ lệ thực nghiệm càng sát lí thuyết ($3:1$, $9:3:3:1$)."
+    },
+    {
+      "id": "b36_mc21",
+      "lessonId": "b36",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Ở một loài cây, allele $A$ (quả tròn) trội hoàn toàn so với $a$ (quả dài). Khi cho 2 cây có kiểu gene lần lượt là $AA$ và $Aa$ tự thụ phấn riêng rẽ thì cây nào cho đời con đồng nhất $100\\%$ quả tròn (không phân tính)?",
+      "opts": [
+        "Chỉ có cây có kiểu gene $AA$ (dòng thuần chủng)",
+        "Chỉ có cây có kiểu gene $Aa$",
+        "Cả hai cây đều không phân tính",
+        "Cả hai cây đều phân tính $3:1$"
+      ],
+      "ans": 0,
+      "exp": "Dòng thuần chủng $AA$ tự thụ phấn cho $100\\%\\; AA$ (quả tròn); còn $Aa \\times Aa$ phân tính $3\\text{ tròn} : 1\\text{ dài}$."
     },
     {
       "id": "b36_tf01",

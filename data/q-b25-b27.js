@@ -1,7 +1,7 @@
 /**
- * X-Sci 9 Pro — Nhóm 5, Lượt 4 (Gói 5.9): Ngân hàng 90 câu hỏi chuẩn CV 7991 (Bài 25, Bài 26, Bài 27)
+ * X-Sci 9 Pro — Nhóm 5, Lượt 4 (Gói 5.9): Ngân hàng 105 câu hỏi chuẩn CV 7991 (Bài 25, Bài 26, Bài 27)
  * Đường dẫn: data/q-b25-b27.js
- * Cơ cấu mỗi bài (30 câu): 16 Trắc nghiệm (8 NB, 5 TH, 3 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
+ * Cơ cấu mỗi bài (35 câu): 21 Trắc nghiệm (10 NB, 7 TH, 4 VD) + 4 Đúng/Sai (16 ý) + 6 Trả lời ngắn + 4 Tự luận.
  */
 (function () {
   const PACK = {
@@ -60,7 +60,7 @@
       "opts": [
         "Điện phân nóng chảy dầu thô",
         "Hòa tan dầu thô vào nước lạnh",
-        "Chưng cất phân đoạn dầu mỏ (dựa vào nhiệt độ sôi khác nhau)",
+        "Chưng cất phân đoạn dầu mỏ",
         "Lọc dầu thô qua giấy lọc thường"
       ],
       "ans": 2,
@@ -75,7 +75,7 @@
       "q": "Trong tháp chưng cất phân đoạn dầu mỏ, sản phẩm nào thu được ở <strong>tầng trên cùng</strong> (nhiệt độ sôi thấp nhất)?",
       "opts": [
         "Dầu mazut",
-        "Khí đốt hóa lỏng (LPG)",
+        "Khí đốt hóa lỏng",
         "Dầu diesel",
         "Nhựa đường"
       ],
@@ -93,7 +93,7 @@
         "Xăng sinh học",
         "Khí gas",
         "Dầu hỏa",
-        "Nhựa đường (bitum)"
+        "Nhựa đường"
       ],
       "ans": 3,
       "exp": "Cặn nặng nhất ở đáy tháp chưng cất là nhựa đường."
@@ -106,7 +106,7 @@
       "q": "Để <strong>tăng lượng xăng</strong> thu được từ chế biến dầu mỏ và đồng thời tạo ra các alkene (như ethylene), công nghiệp lọc dầu sử dụng quá trình hóa học nào?",
       "opts": [
         "Quá trình đông đặc dầu thô",
-        "Quá trình cracking (bẻ gãy mạch hydrocarbon nặng thành mạch ngắn)",
+        "Quá trình cracking",
         "Quá trình lọc qua than hoạt tính",
         "Quá trình pha thêm nước vào dầu"
       ],
@@ -138,7 +138,7 @@
         "Cả hai đều là quá trình vật lí",
         "Chưng cất là quá trình hóa học; cracking là quá trình vật lí",
         "Cả hai đều là quá trình hóa học",
-        "Chưng cất là quá trình vật lí (tách theo $t^\\circ$ sôi); cracking là quá trình hóa học (tạo chất mới)"
+        "Chưng cất là quá trình vật lí; cracking là quá trình hóa học"
       ],
       "ans": 3,
       "exp": "Chưng cất không làm biến đổi cấu tạo chất (vật lí); cracking bẻ gãy liên kết tạo phân tử mới (hóa học)."
@@ -150,7 +150,7 @@
       "lvl": "TH",
       "q": "Vì sao khi làm than tổ ong người ta phải tạo nhiều <strong>lỗ nhỏ xuyên suốt viên than</strong>, hoặc khi nhóm bếp củi người ta thường chẻ nhỏ củi và quạt gió?",
       "opts": [
-        "Để tăng diện tích tiếp xúc giữa nhiên liệu với oxygen không khí, giúp nhiên liệu cháy đều và hiệu quả hơn",
+        "Tăng diện tích tiếp xúc không khí giúp cháy hiệu quả",
         "Để ngăn không cho lửa bén vào than",
         "Để giảm khối lượng viên than cho dễ vận chuyển",
         "Để giảm nhiệt độ ngọn lửa"
@@ -183,7 +183,7 @@
         "Vì nước làm tăng lượng oxygen cung cấp cho xăng",
         "Vì nước phản ứng nổ với xăng dầu",
         "Vì xăng dầu nặng hơn nước và hòa tan hết trong nước",
-        "Vì xăng dầu không tan trong nước và nhẹ hơn nước nên nổi lên trên mặt nước, làm đám cháy lan rộng hơn"
+        "Xăng dầu nhẹ hơn và không tan trong nước nên cháy lan"
       ],
       "ans": 3,
       "exp": "Xăng dầu có khối lượng riêng nhỏ hơn nước và không tan trong nước; dội nước làm xăng nổi loang ra kéo theo ngọn lửa lan rộng."
@@ -195,7 +195,7 @@
       "lvl": "TH",
       "q": "Trong các nguồn nhiên liệu sau, nguồn nào là <strong>nhiên liệu sinh học (tái tạo)</strong> thân thiện với môi trường hơn nhiên liệu hóa thạch?",
       "opts": [
-        "Khí biogas (ủ phân chuồng, rác hữu cơ) và xăng sinh học E5",
+        "Khí biogas và xăng sinh học E5",
         "Dầu diesel từ dầu thô",
         "Khí đồng hành mỏ dầu",
         "Than đá khai thác hầm lò"
@@ -225,7 +225,7 @@
       "lvl": "VD",
       "q": "Khi khoan giếng khai thác dầu mỏ ở giai đoạn đầu, dầu lỏng thường tự phun mạnh lên mặt đất mà chưa cần bơm hút. Nguyên nhân là do:",
       "opts": [
-        "Áp suất rất lớn của lớp khí mỏ dầu nén phía trên đẩy dầu lỏng phun lên qua ống khoan",
+        "Áp suất lớp khí mỏ dầu nén phía trên đẩy lên",
         "Từ trường Trái Đất đẩy dầu lên",
         "Lớp nước mặn hút dầu lên trên",
         "Dầu mỏ có nhiệt độ sôi bằng $0^\\circ\\text{C}$"
@@ -247,6 +247,81 @@
       ],
       "ans": 1,
       "exp": "Nhiệt lượng toàn phần cần tỏa ra: $Q = \\frac{600}{0,6} = 1000\\text{ kJ} \\Rightarrow m_{\\text{gas}} = \\frac{1000}{50} = 20\\text{ g}$."
+    },
+    {
+      "id": "b25_mc17",
+      "lessonId": "b25",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong tháp chưng cất phân đoạn dầu mỏ, dầu thô được đun nóng trước khi đưa vào tháp nhằm mục đích gì?",
+      "opts": [
+        "Làm đóng băng nhựa đường ở đỉnh tháp",
+        "Chuyển dầu thô thành nước ngọt",
+        "Làm bay hơi để tách theo nhiệt độ ngưng tụ khác nhau",
+        "Đốt cháy hoàn toàn dầu thô thành $\\ce{CO2}$"
+      ],
+      "ans": 2,
+      "exp": "Đun nóng dầu thô (~$400^\\circ\\text{C}$) để hơi bay lên và ngưng tụ tách riêng theo từng khoảng nhiệt độ sôi."
+    },
+    {
+      "id": "b25_mc18",
+      "lessonId": "b25",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Trong số các phân đoạn thu được từ chưng cất dầu mỏ: <em>xăng, dầu hỏa, dầu diesel, nhựa đường</em> — sản phẩm nào có <strong>nhiệt độ sôi thấp nhất</strong> (thu ở tầng cao nhất)?",
+      "opts": [
+        "Nhựa đường",
+        "Dầu hỏa",
+        "Dầu diesel",
+        "Xăng"
+      ],
+      "ans": 3,
+      "exp": "Thứ tự nhiệt độ sôi tăng dần từ trên xuống: LPG < Xăng < Dầu hỏa < Dầu diesel < Mazut & Nhựa đường."
+    },
+    {
+      "id": "b25_mc19",
+      "lessonId": "b25",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi đun nấu bằng bếp gas gia đình, nếu thấy ngọn lửa có màu <strong>vàng đỏ</strong> và làm đen đáy nồi thì nguyên nhân và cách chỉnh đúng là gì?",
+      "opts": [
+        "Thiếu không khí → mở rộng cửa gió cho lửa xanh",
+        "Do gas không cháy được",
+        "Do dư quá nhiều oxygen → cần bịt kín cửa gió",
+        "Do nồi nấu làm bằng inox"
+      ],
+      "ans": 0,
+      "exp": "Lửa vàng có muội đen là dấu hiệu cháy thiếu $\\ce{O2}$ gây lãng phí gas; chỉnh cửa gió giúp cung cấp đủ không khí cho ngọn lửa xanh tỏa nhiệt tốt nhất."
+    },
+    {
+      "id": "b25_mc20",
+      "lessonId": "b25",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Tại sao trong công nghiệp nhiệt điện, than đá thường được <strong>nghiền nhỏ thành bột mịn</strong> rồi phun cùng luồng không khí nóng vào lò đốt?",
+      "opts": [
+        "Để than tan hết vào nước làm mát",
+        "Để ngăn không cho than tiếp xúc với oxygen",
+        "Tăng diện tích tiếp xúc với oxygen giúp cháy kiệt hơn",
+        "Để giảm khối lượng than đá xuống một nửa"
+      ],
+      "ans": 2,
+      "exp": "Tăng diện tích tiếp xúc là nguyên tắc cốt lõi giúp nhiên liệu rắn cháy hoàn toàn và đạt hiệu suất cao."
+    },
+    {
+      "id": "b25_mc21",
+      "lessonId": "b25",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Đốt cháy hoàn toàn $1\\text{ kg}$ củi khô tỏa ra nhiệt lượng $12\\text{ MJ}$, còn đốt $1\\text{ kg}$ gas LPG tỏa ra $48\\text{ MJ}$. Để thu được cùng một nhiệt lượng toàn phần bằng đốt $2\\text{ kg}$ gas LPG, cần đốt bao nhiêu kg củi khô?",
+      "opts": [
+        "$2\\text{ kg}$ củi khô",
+        "$6\\text{ kg}$ củi khô",
+        "$8\\text{ kg}$ củi khô",
+        "$4\\text{ kg}$ củi khô"
+      ],
+      "ans": 2,
+      "exp": "$Q = 2 \\cdot 48 = 96\\text{ MJ} \\Rightarrow m_{\\text{củi}} = \\frac{96}{12} = 8\\text{ kg}$."
     },
     {
       "id": "b25_tf01",
@@ -507,7 +582,7 @@
       "lvl": "NB",
       "q": "Công thức cấu tạo thu gọn của <strong>ethylic alcohol</strong> (ethanol) là gì?",
       "opts": [
-        "$\\ce{CH3-CH2-OH}$ (hay $\\ce{C2H5OH}$)",
+        "$\\ce{CH3-CH2-OH}$",
         "$\\ce{CH3-O-CH3}$",
         "$\\ce{CH3-COOH}$",
         "$\\ce{CH2=CH2}$"
@@ -538,7 +613,7 @@
       "lvl": "NB",
       "q": "Tính chất vật lí nào sau đây là <strong>đúng</strong> khi nói về ethylic alcohol nguyên chất?",
       "opts": [
-        "Chất lỏng không màu, mùi đặc trưng, sôi ở $78,3^\\circ\\text{C}$, nhẹ hơn nước và tan vô hạn trong nước",
+        "Lỏng không màu, sôi $78,3^\\circ\\text{C}$, tan vô hạn trong nước",
         "Chất rắn màu trắng, có vị ngọt như đường",
         "Chất khí không màu, không tan trong nước",
         "Chất lỏng nặng hơn nước, tách thành 2 lớp khi đổ vào nước"
@@ -556,7 +631,7 @@
         "Số gam ethylic alcohol nguyên chất có trong $100\\text{ g}$ dung dịch",
         "Nhiệt độ sôi của dung dịch rượu",
         "Số gam ethylic alcohol có trong $100\\text{ mL}$ nước",
-        "Số mL ethylic alcohol nguyên chất có trong $100\\text{ mL}$ dung dịch ở $20^\\circ\\text{C}$"
+        "Số mL $\\ce{C2H5OH}$ trong $100\\text{ mL}$ dung dịch"
       ],
       "ans": 3,
       "exp": "Độ cồn tính theo THỂ TÍCH: $\\text{Độ cồn} = \\frac{V_{\\ce{C2H5OH}}}{V_{\\text{dd}}} \\times 100$ ở $20^\\circ\\text{C}$.",
@@ -571,7 +646,7 @@
       "opts": [
         "Dung dịch chuyển sang màu xanh tím",
         "Không có hiện tượng gì xảy ra",
-        "Mẩu Na tan dần và có bọt khí không màu $\\ce{H2}$ thoát ra",
+        "Mẩu Na tan dần và sủi bọt khí $\\ce{H2}$",
         "Xuất hiện kết tủa màu xanh lam"
       ],
       "ans": 2,
@@ -600,7 +675,7 @@
       "q": "Hai phương pháp chính để điều chế ethylic alcohol là gì?",
       "opts": [
         "Đốt cháy methane và nung đá vôi",
-        "Lên men tinh bột/glucose và cộng nước vào ethylene (xúc tác acid, $t^\\circ$)",
+        "Lên men tinh bột/glucose và cộng nước vào ethylene",
         "Điện phân nóng chảy và nhiệt luyện",
         "Xà phòng hóa chất béo và trùng hợp"
       ],
@@ -614,7 +689,7 @@
       "lvl": "NB",
       "q": "Xăng sinh học <strong>E5</strong> đang được sử dụng rộng rãi tại Việt Nam có thành phần thể tích như thế nào?",
       "opts": [
-        "$5\\%$ thể tích ethylic alcohol (ethanol) và $95\\%$ thể tích xăng khoáng",
+        "$5\\%$ thể tích ethanol và $95\\%$ xăng khoáng",
         "$95\\%$ ethanol và $5\\%$ xăng khoáng",
         "$50\\%$ ethanol và $50\\%$ xăng khoáng",
         "$5\\%$ nước và $95\\%$ xăng khoáng"
@@ -631,7 +706,7 @@
       "opts": [
         "Trong $100\\text{ g}$ dung dịch có chứa $70\\text{ g}$ ethylic alcohol",
         "Nhiệt độ sôi của dung dịch cồn là $70^\\circ\\text{C}$",
-        "Trong $100\\text{ mL}$ dung dịch cồn đó có chứa $70\\text{ mL}$ ethylic alcohol nguyên chất (ở $20^\\circ\\text{C}$)",
+        "Trong $100\\text{ mL}$ dung dịch có $70\\text{ mL}$ cồn nguyên chất",
         "Trong $100\\text{ mL}$ nước hòa tan thêm $70\\text{ mL}$ ethylic alcohol"
       ],
       "ans": 2,
@@ -659,7 +734,7 @@
       "lvl": "TH",
       "q": "Để pha chế được $500\\text{ mL}$ dung dịch ethylic alcohol $20^\\circ$ từ ethylic alcohol nguyên chất ($100^\\circ$) và nước cất, cần lấy bao nhiêu mL ethylic alcohol nguyên chất?",
       "opts": [
-        "$100\\text{ mL}$ (rồi thêm nước cất cho đủ $500\\text{ mL}$)",
+        "$100\\text{ mL}$",
         "$200\\text{ mL}$",
         "$250\\text{ mL}$",
         "$20\\text{ mL}$"
@@ -741,6 +816,81 @@
       ],
       "ans": 3,
       "exp": "$n_{\\text{glu}} = 36/180 = 0,2\\text{ mol}$. $\\ce{C6H12O6 -> 2C2H5OH + 2CO2} \\Rightarrow n_{\\ce{C2H5OH}} = 0,4 \\cdot 0,75 = 0,3\\text{ mol} \\Rightarrow m = 0,3 \\cdot 46 = 13,8\\text{ g}$."
+    },
+    {
+      "id": "b26_mc17",
+      "lessonId": "b26",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Công thức phân tử của <strong>ethylic alcohol</strong> là gì?",
+      "opts": [
+        "$\\ce{C2H4O2}$",
+        "$\\ce{CH4O}$",
+        "$\\ce{C2H6O}$",
+        "$\\ce{C2H4}$"
+      ],
+      "ans": 2,
+      "exp": "Ethylic alcohol có CTPT $\\ce{C2H6O}$ và CTCT $\\ce{CH3-CH2-OH}$."
+    },
+    {
+      "id": "b26_mc18",
+      "lessonId": "b26",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi đốt cháy ethylic alcohol trong đĩa sứ nhỏ, ngọn lửa cháy có màu gì?",
+      "opts": [
+        "Ethylic alcohol không cháy được",
+        "Màu xanh mờ, không khói và tỏa nhiều nhiệt",
+        "Màu đen đặc rất nhiều muội",
+        "Màu tím đậm"
+      ],
+      "ans": 1,
+      "exp": "Ethylic alcohol cháy sạch với ngọn lửa xanh mờ tỏa nhiều nhiệt (dùng làm cồn khô, đèn cồn, pha xăng E5)."
+    },
+    {
+      "id": "b26_mc19",
+      "lessonId": "b26",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Trong phản ứng giữa ethylic alcohol nguyên chất và kim loại Natri ($\\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}$), nguyên tử H nào trong phân tử $\\ce{CH3-CH2-OH}$ đã bị Na thay thế?",
+      "opts": [
+        "Cả 6 nguyên tử H trong phân tử",
+        "2 nguyên tử H trong nhóm $\\ce{-CH2-}$",
+        "Chỉ 1 nguyên tử H thuộc nhóm –OH",
+        "3 nguyên tử H trong nhóm $\\ce{-CH3}$"
+      ],
+      "ans": 2,
+      "exp": "Chỉ nguyên tử H liên kết trực tiếp với nguyên tử O trong nhóm –OH mới linh động và phản ứng với Na."
+    },
+    {
+      "id": "b26_mc20",
+      "lessonId": "b26",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi nhỏ một giọt dung dịch cồn sát khuẩn $70^\\circ$ lên mu bàn tay, ta thấy mát lạnh và cồn khô rất nhanh là do tính chất vật lí nào của ethylic alcohol?",
+      "opts": [
+        "Ethylic alcohol không tan trong nước",
+        "Ethylic alcohol có nhiệt độ đông đặc ở $25^\\circ\\text{C}$",
+        "Ethylic alcohol dễ bay hơi và khi bay hơi thu nhiệt từ da tay",
+        "Ethylic alcohol nặng hơn nước"
+      ],
+      "ans": 2,
+      "exp": "Nhiệt độ sôi thấp ($78,3^\\circ\\text{C}$) nên cồn bay hơi nhanh, thu nhiệt làm mát bề mặt da."
+    },
+    {
+      "id": "b26_mc21",
+      "lessonId": "b26",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Đốt cháy hoàn toàn $0,1\\text{ mol}$ ethylic alcohol ($\\ce{C2H5OH}$). Thể tích khí $\\ce{CO2}$ thu được ở đkc ($24,79\\text{ L/mol}$) là bao nhiêu?",
+      "opts": [
+        "$4,958\\text{ L}$",
+        "$2,479\\text{ L}$",
+        "$9,916\\text{ L}$",
+        "$7,437\\text{ L}$"
+      ],
+      "ans": 0,
+      "exp": "$\\ce{C2H5OH + 3O2 -> 2CO2 + 3H2O} \\Rightarrow n_{\\ce{CO2}} = 0,2\\text{ mol} \\Rightarrow V = 0,2 \\cdot 24,79 = 4,958\\text{ L}$."
     },
     {
       "id": "b26_tf01",
@@ -1054,7 +1204,7 @@
       "opts": [
         "Màu xanh lam",
         "Màu hồng đậm",
-        "Màu đỏ (đỏ nhạt)",
+        "Màu đỏ",
         "Không đổi màu"
       ],
       "ans": 2,
@@ -1113,7 +1263,7 @@
       "lvl": "NB",
       "q": "Trong dân gian và công nghiệp thực phẩm, giấm ăn được điều chế bằng phương pháp <strong>lên men giấm</strong> từ dung dịch nào?",
       "opts": [
-        "Dung dịch ethylic alcohol loãng (có men giấm và tiếp xúc oxygen không khí)",
+        "Dung dịch ethylic alcohol loãng",
         "Dung dịch đường glucose trong bình kín không có không khí",
         "Khí methane đốt cháy trong oxygen",
         "Dung dịch muối ăn bão hòa"
@@ -1129,7 +1279,7 @@
       "q": "Trong thí nghiệm điều chế ethyl acetate, chất <strong>$\\ce{H2SO4}$ đặc</strong> có hai vai trò quan trọng nào?",
       "opts": [
         "Chỉ làm chất tạo màu cho sản phẩm",
-        "Vừa làm chất xúc tác đẩy nhanh phản ứng vừa hút nước để tăng hiệu suất tạo ester",
+        "Vừa làm xúc tác vừa hút nước tăng hiệu suất",
         "Vừa làm dung môi hòa tan ester vừa làm lạnh ống nghiệm",
         "Chỉ để trung hòa acetic acid dư"
       ],
@@ -1144,7 +1294,7 @@
       "lvl": "TH",
       "q": "Sau khi đun cách thủy hỗn hợp phản ứng ester hóa, người ta đổ sản phẩm vào ống nghiệm chứa <strong>dung dịch NaCl bão hòa</strong> nhằm mục đích chính gì?",
       "opts": [
-        "Làm giảm độ tan của ester trong nước và tăng khối lượng riêng lớp nước, giúp lớp ester tách nổi rõ lên trên",
+        "Giảm độ tan của ester, giúp lớp ester nổi tách rõ",
         "Để khử hoàn toàn mùi thơm của ester",
         "Để làm đông cứng ethyl acetate thành chất rắn",
         "Để NaCl phản ứng tạo thêm ester mới"
@@ -1162,7 +1312,7 @@
         "Vì giấm ăn biến $\\ce{CaCO3}$ thành đá cứng hơn",
         "Vì giấm ăn hòa tan lớp kim loại nhôm của ấm",
         "Vì giấm ăn làm cặn vôi nóng chảy ở $25^\\circ\\text{C}$",
-        "Vì cặn ấm chứa chủ yếu $\\ce{CaCO3}$ bị acetic acid hòa tan thành muối tan và khí $\\ce{CO2}$"
+        "Acetic acid hòa tan cặn $\\ce{CaCO3}$ thành muối tan"
       ],
       "ans": 3,
       "exp": "$\\ce{2CH3COOH + CaCO3 -> (CH3COO)2Ca (tan) + CO2 ^ + H2O}$."
@@ -1189,7 +1339,7 @@
       "lvl": "TH",
       "q": "Vì sao rượu vang nhẹ (nồng độ cồn thấp) nếu mở nắp để lâu ngày ngoài không khí thường bị <strong>chua</strong>?",
       "opts": [
-        "Do ethylic alcohol bị oxi hóa bởi oxygen không khí dưới tác dụng của men giấm tạo thành acetic acid",
+        "Ethylic alcohol bị oxi hóa bởi men giấm tạo acetic acid",
         "Do rượu phản ứng với khí nitrogen trong không khí",
         "Do khí $\\ce{CO2}$ hòa tan vào rượu tạo thành đường",
         "Do rượu bay hơi hết chỉ còn lại muối ăn"
@@ -1241,6 +1391,81 @@
       ],
       "ans": 3,
       "exp": "$m_{\\ce{CH3COOH}} = 200 \\cdot 3\\% = 6\\text{ g} \\Rightarrow n_{\\text{acid}} = 0,1\\text{ mol}$. $\\ce{2CH3COOH + CaCO3 -> (CH3COO)2Ca + CO2 ^ + H2O} \\Rightarrow n_{\\ce{CO2}} = 0,05\\text{ mol} \\Rightarrow V = 0,05 \\cdot 24,79 = 1,2395\\text{ L}$."
+    },
+    {
+      "id": "b27_mc17",
+      "lessonId": "b27",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Tính chất vật lí nào sau đây là <strong>đúng</strong> với acetic acid ($\\ce{CH3COOH}$) ở điều kiện thường?",
+      "opts": [
+        "Chất khí có mùi thơm hoa quả",
+        "Lỏng không màu, vị chua, tan vô hạn trong nước",
+        "Chất rắn màu trắng, không tan trong nước",
+        "Chất lỏng màu xanh lam, nhẹ hơn dầu ăn"
+      ],
+      "ans": 1,
+      "exp": "Acetic acid lỏng không màu, vị chua (thành phần chính của giấm ăn), tan vô hạn trong nước."
+    },
+    {
+      "id": "b27_mc18",
+      "lessonId": "b27",
+      "type": "mc",
+      "lvl": "NB",
+      "q": "Khi cho dung dịch acetic acid tác dụng với dung dịch base <strong>NaOH</strong>, sản phẩm muối tạo thành có công thức là gì?",
+      "opts": [
+        "$\\ce{Na2CO3}$",
+        "$\\ce{C2H5ONa}$",
+        "$\\ce{CH3COONa}$",
+        "$\\ce{CH3COOC2H5}$"
+      ],
+      "ans": 2,
+      "exp": "PTHH trung hòa: $\\ce{CH3COOH + NaOH -> CH3COONa + H2O}$."
+    },
+    {
+      "id": "b27_mc19",
+      "lessonId": "b27",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Nhỏ dung dịch acetic acid vào ống nghiệm chứa bột <strong>đồng(II) oxide (CuO)</strong> màu đen rồi đun nhẹ, hiện tượng quan sát được là:",
+      "opts": [
+        "Có bọt khí $\\ce{H2}$ thoát ra mạnh",
+        "Xuất hiện lớp bạc sáng bóng",
+        "Bột CuO đen tan dần, dd chuyển màu xanh lam",
+        "Bột CuO không tan và không đổi màu"
+      ],
+      "ans": 2,
+      "exp": "PTHH: $\\ce{2CH3COOH + CuO -> (CH3COO)2Cu + H2O}$ (dung dịch muối đồng(II) màu xanh lam)."
+    },
+    {
+      "id": "b27_mc20",
+      "lessonId": "b27",
+      "type": "mc",
+      "lvl": "TH",
+      "q": "Khi làm món nộm hoặc nước chấm, người ta thường dùng giấm ăn (dung dịch $\\ce{CH3COOH}\\; 2\\text{–}5\\%$). Giấm ăn có thể tác dụng với vỏ trứng gà (chứa nhiều $\\ce{CaCO3}$) làm thoát ra khí nào?",
+      "opts": [
+        "Khí carbon dioxide ($\\ce{CO2}$)",
+        "Khí chlorine ($\\ce{Cl2}$)",
+        "Khí hydrogen ($\\ce{H2}$)",
+        "Khí oxygen ($\\ce{O2}$)"
+      ],
+      "ans": 0,
+      "exp": "$\\ce{2CH3COOH + CaCO3 -> (CH3COO)2Ca + CO2 ^ + H2O}$."
+    },
+    {
+      "id": "b27_mc21",
+      "lessonId": "b27",
+      "type": "mc",
+      "lvl": "VD",
+      "q": "Cho $6\\text{ g}$ acetic acid ($M = 60$) tác dụng hoàn toàn với bột $\\ce{CaCO3}$ dư. Thể tích khí $\\ce{CO2}$ thu được ở đkc ($24,79\\text{ L/mol}$) là bao nhiêu?",
+      "opts": [
+        "$4,9580\\text{ L}$",
+        "$1,2395\\text{ L}$",
+        "$0,6198\\text{ L}$",
+        "$2,4790\\text{ L}$"
+      ],
+      "ans": 1,
+      "exp": "$n_{\\text{acid}} = 6/60 = 0,1\\text{ mol} \\Rightarrow n_{\\ce{CO2}} = 0,05\\text{ mol} \\Rightarrow V = 0,05 \\cdot 24,79 = 1,2395\\text{ L}$."
     },
     {
       "id": "b27_tf01",
