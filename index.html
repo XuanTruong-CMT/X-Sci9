@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X-Sci 9 Pro | Sơ đồ tư duy, Mini-Lab &amp; 1.530 câu hỏi KHTN 9 (KNTT)</title>
+  <meta name="description" content="Ứng dụng học tập KHTN 9 Kết nối tri thức (X-Sci 9 Pro): 51 Sơ đồ tư duy có hình họa SVG, Toolkit 5 Tab, 6 Mini-Lab tương tác, 1.530 câu hỏi & 21 đề thi chuẩn CV 7991 hỗ trợ PWA Offline." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+
+  <!-- Fonts & Tailwind CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- KaTeX + mhchem (\ce{...}) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/mhchem.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+
+  <style>
+    body { font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif; }
+    .dark body { background: #0b1120; color: #e2e8f0; }
+    .dark .bg-white { background-color: #111827 !important; color: #e2e8f0; }
+    .dark .bg-slate-50 { background-color: #0f172a !important; }
+    .dark .bg-slate-100 { background-color: #1e293b !important; color: #e2e8f0; }
+    .dark .border-slate-200, .dark .border-slate-100 { border-color: #263244 !important; }
+    .dark .text-slate-900, .dark .text-slate-800 { color: #f1f5f9 !important; }
+    .dark .text-slate-700, .dark .text-slate-600 { color: #cbd5e1 !important; }
+    .dark .bg-blue-50, .dark .bg-blue-50\/40 { background-color: rgba(30,58,138,0.34) !important; border-color: rgba(59,130,246,0.4) !important; }
+    .dark .bg-emerald-50, .dark .bg-emerald-50\/40, .dark .bg-emerald-50\/20 { background-color: rgba(6,78,59,0.36) !important; border-color: rgba(16,185,129,0.4) !important; }
+    .dark .bg-amber-50, .dark .bg-amber-50\/40 { background-color: rgba(120,53,15,0.34) !important; border-color: rgba(245,158,11,0.4) !important; }
+    .dark .bg-rose-50, .dark .bg-rose-50\/40, .dark .bg-rose-50\/20 { background-color: rgba(136,19,55,0.34) !important; border-color: rgba(244,63,94,0.4) !important; }
+    .dark .bg-indigo-50 { background-color: rgba(49,46,129,0.36) !important; border-color: rgba(99,102,241,0.4) !important; }
+    .dark .bg-teal-50 { background-color: rgba(19,78,74,0.36) !important; border-color: rgba(20,184,166,0.4) !important; }
+    .dark .bg-violet-50, .dark .bg-violet-50\/40 { background-color: rgba(76,29,149,0.34) !important; border-color: rgba(139,92,246,0.4) !important; }
+    .dark .text-blue-950, .dark .text-blue-900, .dark .text-blue-800 { color: #bfdbfe !important; }
+    .dark .text-emerald-950, .dark .text-emerald-900, .dark .text-emerald-800 { color: #a7f3d0 !important; }
+    .dark .text-amber-950, .dark .text-amber-900 { color: #fde68a !important; }
+    .dark .text-rose-950, .dark .text-rose-900, .dark .text-rose-800 { color: #fecdd3 !important; }
+    .dark .text-indigo-950, .dark .text-indigo-900, .dark .text-indigo-800 { color: #c7d2fe !important; }
+    .dark .text-teal-900, .dark .text-teal-800 { color: #99f6e4 !important; }
+    .dark .text-violet-900 { color: #ddd6fe !important; }
+    .dark input, .dark select, .dark textarea { background-color: #0f172a !important; color: #f1f5f9 !important; border-color: #334155 !important; }
+    .katex-display { margin: 0.45rem 0 !important; overflow-x: auto; overflow-y: hidden; }
+    #print-exam-sheet { display: none; }
+    @media print {
+      body.printing-exam > *:not(#print-exam-sheet) { display: none !important; }
+      body.printing-exam #print-exam-sheet { display: block !important; background: #fff !important; color: #0f172a !important; }
+      .no-print { display: none !important; }
+      body { background: #fff !important; color: #0f172a !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+
+  <!-- TOP NAVIGATION BAR -->
+  <header class="no-print sticky top-0 z-40 bg-slate-900 text-white border-b border-slate-800 shadow-md">
+    <div class="max-w-[1520px] mx-auto px-3 py-2.5 flex items-center justify-between gap-2 flex-wrap">
+      <div class="flex items-center gap-2.5">
+        <button id="btn-menu" class="lg:hidden w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center font-black">☰</button>
+        <img src="./icon.svg" alt="X-Sci 9 Pro" class="w-9 h-9 rounded-xl shadow-sm" />
+        <div>
+          <div class="text-sm sm:text-base font-black tracking-tight flex items-center gap-1.5">
+            <span>X-Sci 9 Pro</span>
+            <span class="px-1.5 py-0.5 rounded-md bg-sky-500/20 text-sky-300 text-[10px] font-extrabold">KHTN 9 KNTT</span>
+          </div>
+          <div class="text-[10.5px] text-slate-400 font-semibold hidden sm:block">51 Sơ đồ tư duy SVG • 6 Mini-Lab • 1.530 câu &amp; 21 Đề CV 7991</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 flex-wrap">
+        <button id="btn-search" class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-extrabold flex items-center gap-1.5" title="Tìm kiếm nhanh (Ctrl+K)">
+          <span>🔍</span><span class="hidden md:inline">Tìm bài (Ctrl+K)</span>
+        </button>
+        <button id="btn-toolkit" class="px-2.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-xs font-extrabold">🧰 Toolkit 5 Tab</button>
+        <button id="btn-labs" class="px-2.5 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-xs font-extrabold">🔬 6 Mini-Lab</button>
+        <button id="btn-exam-room" class="px-2.5 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-xs font-extrabold shadow-sm">🏆 Phòng thi 21 Đề</button>
+        <button id="btn-qa" class="px-2.5 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-400/30 text-xs font-extrabold">📦 PWA &amp; QA</button>
+        <button id="btn-dark" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-sm font-bold" title="Bật/Tắt giao diện tối">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <div class="max-w-[1520px] w-full mx-auto flex-1 flex relative">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="no-print fixed lg:static inset-y-0 left-0 z-30 w-80 bg-white border-r border-slate-200 flex flex-col transform -translate-x-full lg:translate-x-0 transition-transform duration-200 pt-14 lg:pt-0">
+      <div class="p-3 border-b border-slate-200 space-y-2">
+        <div class="grid grid-cols-3 gap-1" id="sub-tabs">
+          <button data-sub="physics" class="sub-btn py-1.5 rounded-xl text-xs font-extrabold bg-blue-600 text-white">⚡ Vật lí</button>
+          <button data-sub="chemistry" class="sub-btn py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-700">⚗️ Hóa học</button>
+          <button data-sub="biology" class="sub-btn py-1.5 rounded-xl text-xs font-extrabold bg-slate-100 text-slate-700">🧬 Sinh học</button>
+        </div>
+        <input id="sidebar-filter" type="text" placeholder="Lọc nhanh bài học trong phân môn..." class="w-full px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold" />
+      </div>
+      <nav id="chapter-list" class="flex-1 overflow-y-auto p-2.5 space-y-2"></nav>
+      <div class="p-2.5 border-t border-slate-200 text-[10.5px] text-slate-500 font-semibold flex items-center justify-between">
+        <span id="sidebar-stats">51 bài • 14 chương</span>
+        <span class="text-emerald-700 font-extrabold">✨ X-Chem Edu</span>
+      </div>
+    </aside>
+    <div id="sidebar-backdrop" class="no-print fixed inset-0 z-20 bg-slate-900/50 hidden lg:hidden"></div>
+
+    <!-- CONTENT AREA -->
+    <main class="flex-1 min-w-0 p-3 sm:p-5 space-y-4">
+      <!-- Lesson Header -->
+      <section class="bg-white rounded-3xl border border-slate-200 p-4 sm:p-5 shadow-sm space-y-3">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div class="space-y-1 min-w-0">
+            <div id="ls-crumb" class="text-[11px] font-extrabold uppercase tracking-wider text-blue-700"></div>
+            <h1 id="ls-title" class="text-lg sm:text-2xl font-black text-slate-900 leading-tight"></h1>
+            <p id="ls-goal" class="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed"></p>
+          </div>
+          <div class="no-print flex flex-wrap items-center gap-1.5 shrink-0">
+            <button id="btn-prev" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-extrabold">← Trước</button>
+            <button id="btn-next" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-extrabold">Sau →</button>
+            <button id="btn-open-drawer" class="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 text-white text-xs font-black shadow-md">📝 Luyện 30 câu bài này</button>
+          </div>
+        </div>
+        <div id="ls-actions" class="no-print flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100"></div>
+      </section>
+
+      <!-- Mindmap Branches Grid -->
+      <section id="mindmap-stage" class="space-y-3">
+        <div id="mindmap-grid" class="grid grid-cols-1 xl:grid-cols-2 gap-3.5"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RIGHT EXERCISE DRAWER (Chặng 3A) -->
+  <div id="drawer-overlay" class="no-print fixed inset-0 z-50 hidden">
+    <div id="drawer-bg" class="fixed inset-0 bg-slate-900/60 backdrop-blur-[2px]"></div>
+    <div class="fixed inset-y-0 right-0 w-full max-w-3xl bg-slate-50 shadow-2xl flex flex-col border-l border-slate-200">
+      <div class="px-5 py-3.5 bg-slate-900 text-white flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div id="drawer-title" class="text-sm sm:text-base font-black truncate">📝 Bài tập chuẩn CV 7991</div>
+          <div id="drawer-sub" class="text-[11px] text-slate-300 font-semibold truncate">4 Dạng câu hỏi • Tự trộn đáp án &amp; ý Đúng/Sai</div>
+        </div>
+        <button id="drawer-close" class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 font-black shrink-0">✕</button>
+      </div>
+      <div id="drawer-body" class="flex-1 overflow-y-auto p-4"></div>
+    </div>
+  </div>
+
+  <!-- EXAM ROOM MODAL (Chặng 3B & 3C) -->
+  <div id="exam-room-modal" class="no-print fixed inset-0 z-50 hidden flex items-center justify-center p-2 sm:p-4">
+    <div id="exam-room-bg" class="fixed inset-0 bg-slate-900/70 backdrop-blur-[2px]"></div>
+    <div class="relative z-10 w-full max-w-6xl max-h-[94vh] bg-slate-50 rounded-3xl border border-slate-200 shadow-2xl flex flex-col overflow-hidden">
+      <div class="px-5 py-3.5 bg-rose-900 text-white flex items-center justify-between gap-2">
+        <div>
+          <div class="text-sm sm:text-base font-black">🏆 Phòng thi Chuẩn CV 7991 — X-Sci 9 Pro</div>
+          <div class="text-[11px] text-rose-200 font-semibold">14 Đề Chương • 7 Đề Học kì &amp; Vào 10 • Kho câu làm sai • Nạp/Xuất JSON</div>
+        </div>
+        <button id="exam-room-close" class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 font-black">✕</button>
+      </div>
+      <div id="exam-room-body" class="flex-1 overflow-y-auto p-4"></div>
+    </div>
+  </div>
+
+  <!-- GENERIC MODAL (Toolkit / Mini-Labs / Search / PWA & QA) -->
+  <div id="generic-modal" class="no-print fixed inset-0 z-[60] hidden flex items-center justify-center p-2 sm:p-4">
+    <div id="gm-bg" class="fixed inset-0 bg-slate-900/65 backdrop-blur-[2px]"></div>
+    <div class="relative z-10 w-full max-w-4xl max-h-[92vh] bg-slate-50 rounded-3xl border border-slate-200 shadow-2xl flex flex-col overflow-hidden">
+      <div id="gm-head" class="px-5 py-3.5 bg-slate-900 text-white flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div id="gm-title" class="text-sm sm:text-base font-black truncate"></div>
+          <div id="gm-sub" class="text-[11px] opacity-80 font-semibold truncate"></div>
+        </div>
+        <button id="gm-close" class="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 font-black shrink-0">✕</button>
+      </div>
+      <div id="gm-body" class="flex-1 overflow-y-auto p-4"></div>
+    </div>
+  </div>
+
+  <!-- SVG LIGHTBOX -->
+  <div id="svg-lightbox" class="no-print fixed inset-0 z-[80] hidden flex items-center justify-center p-3">
+    <div id="lb-bg" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm"></div>
+    <div class="relative z-10 w-full max-w-4xl bg-white rounded-3xl p-4 sm:p-6 shadow-2xl space-y-3">
+      <div class="flex items-center justify-between">
+        <div id="lb-cap" class="text-xs sm:text-sm font-black text-slate-900">Phóng to hình họa SVG</div>
+        <button id="lb-close" class="w-9 h-9 rounded-xl bg-slate-100 hover:bg-slate-200 font-black">✕</button>
+      </div>
+      <div id="lb-content" class="max-h-[75vh] overflow-auto"></div>
+    </div>
+  </div>
+
+  <!-- TOAST & PRINT SHEET -->
+  <div id="toast" class="no-print fixed bottom-4 left-1/2 -translate-x-1/2 z-[95] px-4 py-2.5 rounded-2xl bg-slate-900 text-white text-xs font-extrabold shadow-xl opacity-0 pointer-events-none transition-opacity duration-200"></div>
+  <div id="print-exam-sheet"></div>
+
+  <!-- CORE ENGINE -->
+  <script>
+  (function () {
+    const CURRICULUM = [
+      { id:'ch1', subId:'physics', subShort:'Vật lí 9', subIcon:'⚡', short:'Chương I', name:'Chương I: Năng lượng cơ học', lessons:[
+        ['b01','Bài 1: Nhận biết một số dụng cụ, hoá chất. Thuyết trình một vấn đề khoa học'],
+        ['b02','Bài 2: Động năng. Thế năng'],
+        ['b03','Bài 3: Cơ năng'],
+        ['b04','Bài 4: Công và công suất']
+      ]},
+      { id:'ch2', subId:'physics', subShort:'Vật lí 9', subIcon:'⚡', short:'Chương II', name:'Chương II: Ánh sáng', lessons:[
+        ['b05','Bài 5: Khúc xạ ánh sáng'],
+        ['b06','Bài 6: Phản xạ toàn phần'],
+        ['b07','Bài 7: Lăng kính'],
+        ['b08','Bài 8: Thấu kính'],
+        ['b09','Bài 9: Thực hành đo tiêu cự của thấu kính hội tụ'],
+        ['b10','Bài 10: Kính lúp. Bài tập thấu kính']
+      ]},
+      { id:'ch3', subId:'physics', subShort:'Vật lí 9', subIcon:'⚡', short:'Chương III', name:'Chương III: Điện', lessons:[
+        ['b11','Bài 11: Điện trở. Định luật Ohm'],
+        ['b12','Bài 12: Đoạn mạch nối tiếp, song song'],
+        ['b13','Bài 13: Năng lượng của dòng điện và công suất điện']
+      ]},
+      { id:'ch4', subId:'physics', subShort:'Vật lí 9', subIcon:'⚡', short:'Chương IV', name:'Chương IV: Điện từ', lessons:[
+        ['b14','Bài 14: Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chiều'],
+        ['b15','Bài 15: Tác dụng của dòng điện xoay chiều']
+      ]},
+      { id:'ch5', subId:'physics', subShort:'Vật lí 9', subIcon:'⚡', short:'Chương V', name:'Chương V: Năng lượng với cuộc sống', lessons:[
+        ['b16','Bài 16: Vòng năng lượng trên Trái Đất. Năng lượng hoá thạch'],
+        ['b17','Bài 17: Một số dạng năng lượng tái tạo']
+      ]},
+      { id:'ch6', subId:'chemistry', subShort:'Hóa học 9', subIcon:'⚗️', short:'Chương VI', name:'Chương VI: Kim loại & Phi kim', lessons:[
+        ['b18','Bài 18: Tính chất chung của kim loại'],
+        ['b19','Bài 19: Dãy hoạt động hoá học'],
+        ['b20','Bài 20: Tách kim loại và việc sử dụng hợp kim'],
+        ['b21','Bài 21: Sự khác nhau cơ bản giữa phi kim và kim loại']
+      ]},
+      { id:'ch7', subId:'chemistry', subShort:'Hóa học 9', subIcon:'⚗️', short:'Chương VII', name:'Chương VII: Chất hữu cơ & Hydrocarbon', lessons:[
+        ['b22','Bài 22: Giới thiệu về hợp chất hữu cơ'],
+        ['b23','Bài 23: Alkane'],
+        ['b24','Bài 24: Alkene'],
+        ['b25','Bài 25: Nguồn nhiên liệu']
+      ]},
+      { id:'ch8', subId:'chemistry', subShort:'Hóa học 9', subIcon:'⚗️', short:'Chương VIII', name:'Chương VIII: Ethylic alcohol & Acetic acid', lessons:[
+        ['b26','Bài 26: Ethylic alcohol'],
+        ['b27','Bài 27: Acetic acid']
+      ]},
+      { id:'ch9', subId:'chemistry', subShort:'Hóa học 9', subIcon:'⚗️', short:'Chương IX', name:'Chương IX: Lipid, Carbohydrate, Protein, Polymer', lessons:[
+        ['b28','Bài 28: Lipid'],
+        ['b29','Bài 29: Carbohydrate. Glucose và saccharose'],
+        ['b30','Bài 30: Tinh bột và cellulose'],
+        ['b31','Bài 31: Protein'],
+        ['b32','Bài 32: Polymer']
+      ]},
+      { id:'ch10', subId:'chemistry', subShort:'Hóa học 9', subIcon:'⚗️', short:'Chương X', name:'Chương X: Khai thác tài nguyên vỏ Trái Đất', lessons:[
+        ['b33','Bài 33: Sơ lược về hoá học vỏ Trái Đất và khai thác tài nguyên'],
+        ['b34','Bài 34: Khai thác đá vôi. Công nghiệp silicate'],
+        ['b35','Bài 35: Khai thác nhiên liệu hoá thạch. Chu trình carbon & Ấm lên toàn cầu']
+      ]},
+      { id:'ch11', subId:'biology', subShort:'Sinh học 9', subIcon:'🧬', short:'Chương XI', name:'Chương XI: Di truyền Mendel & Cơ sở phân tử', lessons:[
+        ['b36','Bài 36: Khái quát về di truyền học'],
+        ['b37','Bài 37: Các quy luật di truyền của Mendel'],
+        ['b38','Bài 38: Nucleic acid và gene'],
+        ['b39','Bài 39: Tái bản DNA và phiên mã tạo RNA'],
+        ['b40','Bài 40: Dịch mã và mối quan hệ từ gene đến tính trạng'],
+        ['b41','Bài 41: Đột biến gene']
+      ]},
+      { id:'ch12', subId:'biology', subShort:'Sinh học 9', subIcon:'🧬', short:'Chương XII', name:'Chương XII: Di truyền nhiễm sắc thể', lessons:[
+        ['b42','Bài 42: Nhiễm sắc thể và bộ nhiễm sắc thể'],
+        ['b43','Bài 43: Nguyên phân và giảm phân'],
+        ['b44','Bài 44: Nhiễm sắc thể giới tính và cơ chế xác định giới tính'],
+        ['b45','Bài 45: Di truyền liên kết'],
+        ['b46','Bài 46: Đột biến nhiễm sắc thể']
+      ]},
+      { id:'ch13', subId:'biology', subShort:'Sinh học 9', subIcon:'🧬', short:'Chương XIII', name:'Chương XIII: Di truyền học với con người', lessons:[
+        ['b47','Bài 47: Di truyền học với con người'],
+        ['b48','Bài 48: Ứng dụng công nghệ di truyền vào đời sống']
+      ]},
+      { id:'ch14', subId:'biology', subShort:'Sinh học 9', subIcon:'🧬', short:'Chương XIV', name:'Chương XIV: Tiến hoá', lessons:[
+        ['b49','Bài 49: Khái niệm tiến hoá và các hình thức chọn lọc'],
+        ['b50','Bài 50: Cơ chế tiến hoá'],
+        ['b51','Bài 51: Sự phát sinh và phát triển sự sống trên Trái Đất']
+      ]}
+    ];
+
+    const ALL_CHAPTERS = [];
+    const ALL_LESSONS = [];
+    const LESSON_MAP = {};
+
+    CURRICULUM.forEach(ch => {
+      const chObj = { ...ch, lessons: [] };
+      ch.lessons.forEach(([id, title]) => {
+        const ls = {
+          id, title, chId: ch.id, chName: ch.name, chShort: ch.short,
+          subId: ch.subId, subShort: ch.subShort, subIcon: ch.subIcon,
+          goal: `Trọng tâm kiến thức chuẩn SGK KHTN 9 KNTT — ${title}.`,
+          branches: [], upgraded: false
+        };
+        chObj.lessons.push(ls);
+        ALL_LESSONS.push(ls);
+        LESSON_MAP[id] = ls;
+      });
+      ALL_CHAPTERS.push(chObj);
+    });
+
+    const esc = s => String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    const normVi = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase().trim();
+    let toastTimer = null;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      if (!t) return;
+      t.textContent = msg;
+      t.classList.remove('opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('opacity-0'), 2600);
+    }
+    function renderMath(el) {
+      if (!el || typeof window.renderMathInElement !== 'function') return;
+      try {
+        window.renderMathInElement(el, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '$', right: '$', display: false }
+          ],
+          throwOnError: false
+        });
+      } catch (e) {}
+    }
+
+    const loadedPackPromises = {};
+    function getPackUrlForLesson(lid) {
+      const num = parseInt(String(lid).replace(/\D/g, ''), 10);
+      if (!num || num < 1 || num > 51) return null;
+      const start = Math.floor((num - 1) / 3) * 3 + 1;
+      const end = Math.min(51, start + 2);
+      const pad = n => String(n).padStart(2, '0');
+      return `./data/q-b${pad(start)}-b${pad(end)}.js`;
+    }
+
+    const XSCI9 = window.XSCI9 = {
+      ALL_CHAPTERS,
+      ALL_LESSONS,
+      SVGS: {},
+      QUESTIONS: {},
+      TRAPS_DATA: [],
+      LABS: {},
+      TOOLKIT: null,
+      EXAM_DRAWER: null,
+      EXAM_ROOM: null,
+      EXAM_TOOLS: null,
+      activeLessonId: 'b01',
+      activeSub: 'physics',
+      utils: { esc, normVi, showToast, renderMath },
+      esc, normVi, showToast, renderMath,
+
+      getLesson(id) { return LESSON_MAP[id] || null; },
+      getActiveLesson() { return LESSON_MAP[this.activeLessonId] || ALL_LESSONS[0]; },
+
+      registerSvgs(map) { Object.assign(this.SVGS, map || {}); },
+      registerToolkit(api) { this.TOOLKIT = api; },
+      registerLab(id, spec) { this.LABS[id] = spec; },
+      registerMindmap(map) {
+        Object.entries(map || {}).forEach(([id, data]) => {
+          if (LESSON_MAP[id]) {
+            Object.assign(LESSON_MAP[id], data, { upgraded: true });
+          }
+        });
+      },
+      registerMindmaps(map) { this.registerMindmap(map); },
+      registerExamDrawer(api) { this.EXAM_DRAWER = api; },
+      registerDrawer(fn) { if (!this.EXAM_DRAWER) this.EXAM_DRAWER = { open: (b, id, t, s) => fn(id, b, t, s) }; },
+      registerExamRoom(api) { this.EXAM_ROOM = api; },
+      registerExamTools(api) { this.EXAM_TOOLS = api; this.examTools = api; },
+      registerQuestionBatch(pack) {
+        Object.entries(pack || {}).forEach(([lid, arr]) => {
+          if (Array.isArray(arr)) this.QUESTIONS[lid] = arr;
+        });
+      },
+      registerQuestions(a, b) {
+        if (typeof a === 'string' && Array.isArray(b)) this.QUESTIONS[a] = b;
+        else if (a && typeof a === 'object') this.registerQuestionBatch(a);
+      },
+
+      async loadQuestionsForLesson(lid) {
+        if (Array.isArray(this.QUESTIONS[lid]) && this.QUESTIONS[lid].length) return this.QUESTIONS[lid];
+        const url = getPackUrlForLesson(lid);
+        if (!url) return [];
+        if (!loadedPackPromises[url]) {
+          loadedPackPromises[url] = new Promise(resolve => {
+            const sc = document.createElement('script');
+            sc.src = url;
+            sc.onload = () => resolve(true);
+            sc.onerror = () => resolve(false);
+            document.head.appendChild(sc);
+          });
+        }
+        await loadedPackPromises[url];
+        return this.QUESTIONS[lid] || [];
+      },
+
+      openLightbox(svgKey, caption) {
+        const entry = this.SVGS[svgKey];
+        if (!entry) return;
+        const svg = typeof entry === 'string' ? entry : (entry.svg || '');
+        document.getElementById('lb-cap').textContent = caption || `Hình họa minh họa: ${svgKey}`;
+        document.getElementById('lb-content').innerHTML = svg;
+        document.getElementById('svg-lightbox').classList.remove('hidden');
+      },
+      openSvgLightbox(svgKey, caption) { this.openLightbox(svgKey, caption); },
+
+      openModal(title, sub, html, headCls) {
+        document.getElementById('gm-title').textContent = title || '';
+        document.getElementById('gm-sub').textContent = sub || '';
+        document.getElementById('gm-head').className = `px-5 py-3.5 flex items-center justify-between gap-2 ${headCls || 'bg-slate-900 text-white'}`;
+        document.getElementById('gm-body').innerHTML = html || '';
+        document.getElementById('generic-modal').classList.remove('hidden');
+        renderMath(document.getElementById('gm-body'));
+      },
+
+      printExamHtml(html) {
+        const sheet = document.getElementById('print-exam-sheet');
+        sheet.innerHTML = html;
+        renderMath(sheet);
+        const wasDark = document.documentElement.classList.contains('dark');
+        if (wasDark) document.documentElement.classList.remove('dark');
+        document.body.classList.add('printing-exam');
+        setTimeout(() => {
+          window.print();
+          document.body.classList.remove('printing-exam');
+          if (wasDark) document.documentElement.classList.add('dark');
+        }, 240);
+      }
+    };
+  })();
+  </script>
+
+  <!-- LOAD ALL CORE MODULES (Groups 1–4) -->
+  <script src="./js/svg-phy.js"></script>
+  <script src="./js/svg-chem.js"></script>
+  <script src="./js/svg-bio.js"></script>
+  <script src="./js/toolkit.js"></script>
+  <script src="./js/lab-phy.js"></script>
+  <script src="./js/lab-chem.js"></script>
+  <script src="./js/lab-bio.js"></script>
+  <script src="./js/exam-drawer.js"></script>
+  <script src="./js/exam-room.js"></script>
+  <script src="./js/exam-tools.js"></script>
+  <script src="./data/mm-phy-1.js"></script>
+  <script src="./data/mm-phy-2.js"></script>
+  <script src="./data/mm-chem-1.js"></script>
+  <script src="./data/mm-chem-2.js"></script>
+  <script src="./data/mm-bio-1.js"></script>
+  <script src="./data/mm-bio-2.js"></script>
+
+  <!-- UI CONTROLLER & PWA BOOTSTRAP -->
+  <script>
+  (function () {
+    const X = window.XSCI9;
+    const LS_STATE = 'xsci9_ui_state_v1';
+
+    function loadState() { try { return JSON.parse(localStorage.getItem(LS_STATE) || '{}'); } catch (e) { return {}; } }
+    function saveState(patch) { try { localStorage.setItem(LS_STATE, JSON.stringify({ ...loadState(), ...patch })); } catch (e) {} }
+
+    // Restore Dark Mode & last lesson
+    const init = loadState();
+    if (init.dark) document.documentElement.classList.add('dark');
+    if (init.lessonId && X.getLesson(init.lessonId)) {
+      X.activeLessonId = init.lessonId;
+      X.activeSub = X.getLesson(init.lessonId).subId;
+    }
+
+    function renderSidebar() {
+      const q = X.normVi(document.getElementById('sidebar-filter').value);
+      const list = document.getElementById('chapter-list');
+      document.querySelectorAll('.sub-btn').forEach(b => {
+        const active = b.dataset.sub === X.activeSub;
+        const mapCls = { physics:'bg-blue-600 text-white', chemistry:'bg-emerald-600 text-white', biology:'bg-teal-600 text-white' };
+        b.className = `sub-btn py-1.5 rounded-xl text-xs font-extrabold transition ${active ? mapCls[b.dataset.sub] : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`;
+      });
+
+      const chs = X.ALL_CHAPTERS.filter(c => c.subId === X.activeSub);
+      list.innerHTML = chs.map(ch => {
+        const lessons = ch.lessons.filter(ls => !q || X.normVi(ls.title + ' ' + ls.goal).includes(q));
+        if (!lessons.length) return '';
+        return `
+          <div class="space-y-1">
+            <div class="px-2 py-1 text-[10.5px] font-black uppercase tracking-wide text-slate-500">${X.esc(ch.name)}</div>
+            <div class="space-y-1">${lessons.map(ls => {
+              const active = ls.id === X.activeLessonId;
+              return `<button data-lid="${ls.id}" class="ls-item w-full text-left px-3 py-2 rounded-xl text-xs font-bold transition flex items-start justify-between gap-2 ${active ? 'bg-slate-900 text-white shadow-sm' : 'bg-slate-50 hover:bg-slate-100 text-slate-800'}">
+                <span class="leading-snug">${X.esc(ls.title)}</span>
+                ${ls.upgraded ? '<span class="shrink-0 text-[10px]" title="Mindmap nâng cấp có SVG">✨</span>' : ''}
+              </button>`;
+            }).join('')}</div>
+          </div>`;
+      }).join('') || `<div class="p-4 text-center text-xs text-slate-400 font-bold">Không tìm thấy bài phù hợp</div>`;
+
+      list.querySelectorAll('.ls-item').forEach(b => b.addEventListener('click', () => {
+        selectLesson(b.dataset.lid);
+        closeMobileSidebar();
+      }));
+    }
+
+    function renderLesson() {
+      const ls = X.getActiveLesson();
+      if (!ls) return;
+      document.getElementById('ls-crumb').textContent = `${ls.subIcon} ${ls.subShort}  •  ${ls.chName}`;
+      document.getElementById('ls-title').textContent = ls.title;
+      document.getElementById('ls-goal').innerHTML = ls.goal;
+
+      const actions = [];
+      if (ls.labId && X.LABS[ls.labId]) {
+        actions.push(`<button id="act-lab" class="px-3 py-1.5 rounded-xl bg-teal-50 border border-teal-200 hover:bg-teal-100 text-teal-900 text-xs font-extrabold">🔬 Mở ${X.esc(X.LABS[ls.labId].title)}</button>`);
+      }
+      if (ls.toolkitTab && X.TOOLKIT) {
+        actions.push(`<button id="act-tk" class="px-3 py-1.5 rounded-xl bg-blue-50 border border-blue-200 hover:bg-blue-100 text-blue-900 text-xs font-extrabold">🧰 Tra cứu nhanh Toolkit</button>`);
+      }
+      actions.push(`<button id="act-print-mm" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-extrabold">🖨 In sơ đồ bài này</button>`);
+      document.getElementById('ls-actions').innerHTML = actions.join('');
+
+      const pal = [
+        'border-blue-200 bg-blue-50/40', 'border-emerald-200 bg-emerald-50/40',
+        'border-amber-200 bg-amber-50/40', 'border-violet-200 bg-violet-50/40',
+        'border-rose-200 bg-rose-50/40'
+      ];
+      const badgePal = ['bg-blue-600', 'bg-emerald-600', 'bg-amber-600', 'bg-violet-600', 'bg-rose-600'];
+
+      const grid = document.getElementById('mindmap-grid');
+      grid.innerHTML = (ls.branches || []).map((br, bi) => {
+        const itemsHtml = (br[1] || []).map(item => {
+          if (typeof item === 'object' && item.svg) {
+            const svgEntry = X.SVGS[item.svg];
+            const svgHtml = typeof svgEntry === 'string' ? svgEntry : (svgEntry && svgEntry.svg) || '';
+            const cap = item.caption || item.cap || '';
+            return `<li class="space-y-2">
+              <div>${item.text || item.t || ''}</div>
+              ${svgHtml ? `<div data-svg="${X.esc(item.svg)}" data-cap="${X.esc(cap)}" class="mm-svg-box p-2 rounded-2xl bg-white border border-slate-200 shadow-sm cursor-zoom-in hover:border-blue-400 transition">
+                ${svgHtml}
+                ${cap ? `<div class="text-[11px] text-center text-slate-500 font-bold mt-1.5">🔍 ${X.esc(cap)} (bấm để phóng to)</div>` : ''}
+              </div>` : ''}
+            </li>`;
+          }
+          return `<li>${typeof item === 'object' ? (item.text || item.t || '') : item}</li>`;
+        }).join('');
+
+        return `<article class="bg-white rounded-3xl border-2 p-4 shadow-sm space-y-2.5 ${pal[bi % pal.length]}">
+          <div class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-lg text-white text-xs font-black flex items-center justify-center shrink-0 ${badgePal[bi % badgePal.length]}">${bi + 1}</span>
+            <h2 class="text-sm sm:text-base font-black text-slate-900">${br[0]}</h2>
+          </div>
+          <ul class="space-y-2 text-xs sm:text-[13px] text-slate-800 leading-relaxed list-disc pl-5">${itemsHtml}</ul>
+        </article>`;
+      }).join('');
+
+      X.renderMath(document.getElementById('ls-goal'));
+      X.renderMath(grid);
+
+      grid.querySelectorAll('.mm-svg-box').forEach(box => box.addEventListener('click', () => {
+        X.openLightbox(box.dataset.svg, box.dataset.cap);
+      }));
+      const labBtn = document.getElementById('act-lab');
+      if (labBtn) labBtn.addEventListener('click', () => openLabsModal(ls.labId));
+      const tkBtn = document.getElementById('act-tk');
+      if (tkBtn) tkBtn.addEventListener('click', () => openToolkitModal(ls.toolkitTab));
+      const prBtn = document.getElementById('act-print-mm');
+      if (prBtn) prBtn.addEventListener('click', () => window.print());
+    }
+
+    function selectLesson(id) {
+      const ls = X.getLesson(id);
+      if (!ls) return;
+      X.activeLessonId = id;
+      X.activeSub = ls.subId;
+      saveState({ lessonId: id });
+      renderSidebar();
+      renderLesson();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Drawer Bài tập
+    function openExerciseDrawer() {
+      const ls = X.getActiveLesson();
+      document.getElementById('drawer-overlay').classList.remove('hidden');
+      if (X.EXAM_DRAWER && typeof X.EXAM_DRAWER.open === 'function') {
+        X.EXAM_DRAWER.open(
+          document.getElementById('drawer-body'),
+          ls.id,
+          document.getElementById('drawer-title'),
+          document.getElementById('drawer-sub')
+        );
+      }
+    }
+    function closeDrawer() { document.getElementById('drawer-overlay').classList.add('hidden'); }
+
+    // Toolkit & Labs
+    function openToolkitModal(tab) {
+      X.openModal('🧰 Bộ Công cụ Tra cứu KHTN 9 (5 Tab)', 'Vật lí • Hóa học • PTHH & Mol • Sinh học 64 Codon • 24 Bẫy đề', '<div id="tk-host"></div>', 'bg-blue-900 text-white');
+      if (X.TOOLKIT) X.TOOLKIT.render(document.getElementById('tk-host'), tab || 'phy');
+    }
+
+    function openLabsModal(activeId) {
+      const ids = ['refraction', 'lens', 'ohm', 'activity', 'punnett', 'dna'].filter(k => X.LABS[k]);
+      let cur = (activeId && X.LABS[activeId]) ? activeId : ids[0];
+      X.openModal('🔬 Phòng thí nghiệm ảo — 6 Mini-Lab Tương tác', 'Kéo thanh trượt & quan sát trực tiếp hiện tượng Vật lí – Hóa học – Sinh học', '<div id="labs-host"></div>', 'bg-teal-900 text-white');
+      function drawLabs() {
+        const host = document.getElementById('labs-host');
+        host.innerHTML = `<div class="space-y-3">
+          <div class="flex flex-wrap gap-1.5">${ids.map(k => `<button data-lk="${k}" class="lab-sw px-3 py-1.5 rounded-xl text-xs font-extrabold ${cur===k?'bg-teal-600 text-white':'bg-white border text-slate-700'}">${X.LABS[k].title}</button>`).join('')}</div>
+          <div id="lab-stage"></div>
+        </div>`;
+        host.querySelectorAll('.lab-sw').forEach(b => b.addEventListener('click', () => { cur = b.dataset.lk; drawLabs(); }));
+        if (X.LABS[cur]) X.LABS[cur].render(document.getElementById('lab-stage'));
+      }
+      drawLabs();
+    }
+
+    // Ctrl+K Search
+    function openSearchModal() {
+      X.openModal('🔍 Tìm kiếm nhanh toàn bộ 51 Bài học (Không dấu)', 'Gõ từ khóa (VD: khuc xa, ohm, alkene, trang bac, dna, dot bien...)', `
+        <div class="space-y-3 text-xs">
+          <input id="srch-in" type="text" placeholder="Nhập tên bài, công thức hoặc khái niệm..." class="w-full p-3 rounded-2xl border-2 border-blue-300 text-sm font-bold" />
+          <div id="srch-res" class="space-y-1.5 max-h-96 overflow-y-auto"></div>
+        </div>`, 'bg-slate-900 text-white');
+      const inp = document.getElementById('srch-in');
+      const resEl = document.getElementById('srch-res');
+      function run() {
+        const q = X.normVi(inp.value);
+        const hits = X.ALL_LESSONS.filter(ls => {
+          if (!q) return true;
+          const hay = X.normVi(ls.title + ' ' + ls.goal + ' ' + ls.chName + ' ' + JSON.stringify(ls.branches));
+          return hay.includes(q);
+        }).slice(0, 20);
+        resEl.innerHTML = hits.map(ls => `<button data-sid="${ls.id}" class="srch-hit w-full text-left p-3 rounded-xl bg-white border hover:border-blue-400 flex items-center justify-between gap-2">
+          <div><div class="font-black text-slate-900">${X.esc(ls.title)}</div><div class="text-[11px] text-slate-500">${ls.subIcon} ${X.esc(ls.chName)}</div></div>
+          <span class="text-blue-600 font-black">Mở →</span>
+        </button>`).join('') || '<div class="p-6 text-center text-slate-400 font-bold">Không tìm thấy kết quả phù hợp.</div>';
+        resEl.querySelectorAll('.srch-hit').forEach(b => b.addEventListener('click', () => {
+          document.getElementById('generic-modal').classList.add('hidden');
+          selectLesson(b.dataset.sid);
+        }));
+      }
+      inp.addEventListener('input', run);
+      run();
+      setTimeout(() => inp.focus(), 60);
+    }
+
+    // PWA & QA Diagnostic
+    function openQaModal() {
+      const svgCnt = Object.keys(X.SVGS).length;
+      const upCnt = X.ALL_LESSONS.filter(l => l.upgraded).length;
+      const labCnt = ['refraction','lens','ohm','activity','punnett','dna'].filter(k => X.LABS[k]).length;
+      const qLoaded = Object.values(X.QUESTIONS).reduce((s, a) => s + (Array.isArray(a) ? a.length : 0), 0);
+      const swOn = ('serviceWorker' in navigator && navigator.serviceWorker.controller);
+
+      const row = (label, ok, val) => `<div class="p-3 rounded-xl bg-white border flex items-center justify-between gap-2">
+        <span class="font-bold text-slate-800">${label}</span>
+        <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black ${ok?'bg-emerald-100 text-emerald-800':'bg-amber-100 text-amber-800'}">${ok?'PASS':'INFO'} • ${val}</span>
+      </div>`;
+
+      X.openModal('📦 Kiểm định Chất lượng (QA) &amp; PWA Offline', 'Kiểm tra tức thì toàn bộ module X-Sci 9 Pro v1.0.2', `
+        <div class="space-y-3 text-xs">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            ${row('Kho hình họa SVG (3 phân môn)', svgCnt >= 40, svgCnt + '/40 SVG')}
+            ${row('Sơ đồ tư duy nâng cấp SVG', upCnt === 51, upCnt + '/51 bài')}
+            ${row('Bộ công cụ Toolkit 5 Tab', !!X.TOOLKIT, X.TOOLKIT ? 'OK (24 bẫy)' : 'Thiếu')}
+            ${row('Phòng thí nghiệm Mini-Lab', labCnt === 6, labCnt + '/6 Lab')}
+            ${row('Drawer 4 dạng & Biến thể', !!X.EXAM_DRAWER, X.EXAM_DRAWER ? 'OK (Trộn TN+ĐS)' : 'Thiếu')}
+            ${row('Phòng thi 21 Đề CV 7991', !!X.EXAM_ROOM, X.EXAM_ROOM ? 'OK (21 đề)' : 'Thiếu')}
+            ${row('In A4 2 chế độ & JSON', !!X.EXAM_TOOLS, X.EXAM_TOOLS ? 'OK' : 'Thiếu')}
+            ${row('Câu hỏi đã nạp vào RAM (Lazy)', true, qLoaded + ' / 1.530 câu')}
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-900 text-white flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="font-black text-sm">📲 Trạng thái PWA Offline: ${swOn ? '✅ Service Worker đang hoạt động' : '⏳ Chạy trên HTTPS (Netlify/GitHub Pages) để kích hoạt SW'}</div>
+              <div class="text-[11px] text-slate-300 mt-0.5">Bấm nút bên cạnh để tải trước toàn bộ 17 gói ngân hàng 1.530 câu hỏi vào bộ nhớ đệm Offline.</div>
+            </div>
+            <button id="qa-cache-all" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black">⬇️ Tải Offline đủ 1.530 câu</button>
+          </div>
+          <div id="qa-cache-msg" class="text-center font-bold text-emerald-700"></div>
+        </div>`, 'bg-slate-900 text-white');
+
+      document.getElementById('qa-cache-all').addEventListener('click', async () => {
+        const msg = document.getElementById('qa-cache-msg');
+        if (navigator.serviceWorker && navigator.serviceWorker.controller) {
+          msg.textContent = '⏳ Đang gửi lệnh tải trước 17 gói câu hỏi vào Service Worker...';
+          navigator.serviceWorker.controller.postMessage({ type: 'CACHE_ALL_QUESTIONS' });
+        } else {
+          msg.textContent = '⏳ Đang nạp thử toàn bộ 17 gói câu hỏi vào RAM...';
+          let ok = 0;
+          for (let i = 1; i <= 51; i += 3) {
+            const lid = 'b' + String(i).padStart(2, '0');
+            const arr = await X.loadQuestionsForLesson(lid);
+            if (arr.length) ok++;
+          }
+          const tot = Object.values(X.QUESTIONS).reduce((s, a) => s + a.length, 0);
+          msg.textContent = `✅ Đã nạp thành công ${ok}/17 gói (${tot}/1.530 câu hỏi vào RAM)!`;
+        }
+      });
+    }
+
+    // Mobile sidebar helpers
+    function openMobileSidebar() {
+      document.getElementById('sidebar').classList.remove('-translate-x-full');
+      document.getElementById('sidebar-backdrop').classList.remove('hidden');
+    }
+    function closeMobileSidebar() {
+      document.getElementById('sidebar').classList.add('-translate-x-full');
+      document.getElementById('sidebar-backdrop').classList.add('hidden');
+    }
+
+    // Bind global UI events
+    document.getElementById('btn-menu').addEventListener('click', openMobileSidebar);
+    document.getElementById('sidebar-backdrop').addEventListener('click', closeMobileSidebar);
+    document.querySelectorAll('.sub-btn').forEach(b => b.addEventListener('click', () => {
+      X.activeSub = b.dataset.sub;
+      const first = X.ALL_CHAPTERS.find(c => c.subId === X.activeSub);
+      if (first && first.lessons[0]) X.activeLessonId = first.lessons[0].id;
+      saveState({ lessonId: X.activeLessonId });
+      renderSidebar(); renderLesson();
+    }));
+    document.getElementById('sidebar-filter').addEventListener('input', renderSidebar);
+    document.getElementById('btn-prev').addEventListener('click', () => {
+      const idx = X.ALL_LESSONS.findIndex(l => l.id === X.activeLessonId);
+      if (idx > 0) selectLesson(X.ALL_LESSONS[idx - 1].id);
+    });
+    document.getElementById('btn-next').addEventListener('click', () => {
+      const idx = X.ALL_LESSONS.findIndex(l => l.id === X.activeLessonId);
+      if (idx >= 0 && idx < X.ALL_LESSONS.length - 1) selectLesson(X.ALL_LESSONS[idx + 1].id);
+    });
+    document.getElementById('btn-open-drawer').addEventListener('click', openExerciseDrawer);
+    document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+    document.getElementById('drawer-bg').addEventListener('click', closeDrawer);
+
+    document.getElementById('btn-exam-room').addEventListener('click', () => { if (X.EXAM_ROOM) X.EXAM_ROOM(); });
+    const closeExamRoom = () => {
+      if (X.EXAM_ROOM && X.EXAM_ROOM.isRunning && X.EXAM_ROOM.isRunning()) {
+        if (!window.confirm('Bài thi đang chạy và chưa nộp. Bạn chắc chắn muốn đóng Phòng thi?')) return;
+      }
+      if (X.EXAM_ROOM && X.EXAM_ROOM.clearTimer) X.EXAM_ROOM.clearTimer();
+      document.getElementById('exam-room-modal').classList.add('hidden');
+    };
+    document.getElementById('exam-room-close').addEventListener('click', closeExamRoom);
+    document.getElementById('exam-room-bg').addEventListener('click', closeExamRoom);
+
+    document.getElementById('btn-toolkit').addEventListener('click', () => openToolkitModal('phy'));
+    document.getElementById('btn-labs').addEventListener('click', () => openLabsModal());
+    document.getElementById('btn-search').addEventListener('click', openSearchModal);
+    document.getElementById('btn-qa').addEventListener('click', openQaModal);
+
+    const closeGm = () => document.getElementById('generic-modal').classList.add('hidden');
+    document.getElementById('gm-close').addEventListener('click', closeGm);
+    document.getElementById('gm-bg').addEventListener('click', closeGm);
+
+    const closeLb = () => document.getElementById('svg-lightbox').classList.add('hidden');
+    document.getElementById('lb-close').addEventListener('click', closeLb);
+    document.getElementById('lb-bg').addEventListener('click', closeLb);
+
+    document.getElementById('btn-dark').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      saveState({ dark: isDark });
+    });
+
+    // Keyboard shortcuts: Ctrl+K & Esc
+    window.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearchModal(); }
+      if (e.key === 'Escape') {
+        if (!document.getElementById('svg-lightbox').classList.contains('hidden')) closeLb();
+        else if (!document.getElementById('generic-modal').classList.contains('hidden')) closeGm();
+        else if (!document.getElementById('drawer-overlay').classList.contains('hidden')) closeDrawer();
+        else if (!document.getElementById('exam-room-modal').classList.contains('hidden')) closeExamRoom();
+      }
+    });
+
+    // Register Service Worker
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      navigator.serviceWorker.addEventListener('message', e => {
+        if (e.data && e.data.type === 'CACHE_ALL_DONE') {
+          const el = document.getElementById('qa-cache-msg');
+          if (el) el.textContent = `✅ Service Worker đã lưu Offline ${e.data.okCount}/${e.data.total} gói câu hỏi!`;
+          X.showToast(`✅ Đã lưu Offline ${e.data.okCount}/${e.data.total} gói câu hỏi!`);
+        }
+      });
+    }
+
+    // Initial render & KaTeX hook
+    renderSidebar();
+    renderLesson();
+    window.addEventListener('load', () => { X.renderMath(document.body); });
+  })();
+  </script>
+</body>
+</html>

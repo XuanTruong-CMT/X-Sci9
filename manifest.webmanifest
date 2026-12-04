@@ -1,0 +1,43 @@
+{
+  "name": "X-Sci 9 Pro — Học & Ôn thi KHTN 9 (KNTT)",
+  "short_name": "X-Sci 9 Pro",
+  "description": "Ứng dụng học tập KHTN 9 Kết nối tri thức: 51 Sơ đồ tư duy SVG, Toolkit 5 Tab, 6 Mini-Lab tương tác, 1.530 câu hỏi & 21 đề thi chuẩn CV 7991 hoạt động Offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#1d4ed8",
+  "lang": "vi",
+  "categories": [
+    "education",
+    "books",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
